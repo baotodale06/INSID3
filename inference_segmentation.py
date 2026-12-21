@@ -2,6 +2,7 @@
 
 import argparse
 import datetime
+import json
 import os
 import random
 import sys
@@ -59,6 +60,10 @@ def evaluate(args: argparse.Namespace, model: torch.nn.Module, log_file: str) ->
     loader = DataLoader(ds, batch_size=1, shuffle=False, num_workers=args.num_workers,
                         collate_fn=lambda x: x[0])
     meter = AverageMeter(args.dataset, ds.class_ids, device=args.device)
+    diagnostics_path = join(args.output_dir, "prototype_diagnostics.jsonl")
+    if getattr(args, "experiment", "B0") != "B0":
+        with open(diagnostics_path, "w"):
+            pass
 
     # ──────── Evaluation loop ────────
     pbar = tqdm(loader, ncols=80)
@@ -76,6 +81,11 @@ def evaluate(args: argparse.Namespace, model: torch.nn.Module, log_file: str) ->
         model.set_target(tgt_img)
         # Segment
         pred_mask = model.segment()
+        if hasattr(model, "last_diagnostics"):
+            record = {"episode_id": idx, "class_id": batch["class_id"].item(),
+                      **model.last_diagnostics}
+            with open(diagnostics_path, "a") as fp:
+                fp.write(json.dumps(record) + "\n")
 
         tgt_mask = F.interpolate(
             tgt_mask.unsqueeze(0).unsqueeze(0).float(),
@@ -106,7 +116,13 @@ if __name__ == '__main__':
         'INSID3 inference on in-context segmentation',
         parents=[opts.get_args_parser()],
     )
+    parser.add_argument(
+        "--experiment", choices=["B0", "B1", "M2", "M4", "M8"], default="B0",
+        help="B0: official INSID3; B1: reimplementation; M2/M4/M8: multi-prototype INSID3",
+    )
     args = parser.parse_args()
+    if args.experiment != "B0" and args.shots != 1:
+        parser.error("B1, M2, M4 and M8 require --shots 1")
     timestamp = datetime.datetime.now().strftime('%m%d_%H%M')
     args.output_dir = join(args.output_dir, f'{args.exp_name}_{timestamp}')
     os.makedirs(args.output_dir, exist_ok=True)

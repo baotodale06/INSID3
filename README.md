@@ -273,6 +273,34 @@ PCA on low-semantic-content images reveals that this effect lives in a stable **
   <img src="assets/positional_subspace.png" alt="Dense DINOv3 features" width="80%">
 </p>
 
+
+## Datasets
+### 1. COCO
+Download COCO2014 train/val images and annotations:
+```bash
+wget http://images.cocodataset.org/zips/train2014.zip
+wget http://images.cocodataset.org/zips/val2014.zip
+wget http://images.cocodataset.org/annotations/annotations_trainval2014.zip
+```
+Download COCO2014 train/val annotated masks from this Google Drive: [train2014.zip](https://drive.google.com/file/d/1cwup51kcr4m7v9jO14ArpxKMA4O3-Uge/view), [val2014.zip](https://drive.google.com/file/d/1PNw4U3T2MhzAEBWGGgceXvYU3cZ7mJL1/view). (and locate both train2014/ and val2014/ under annotations/ directory).
+### 2. PASCAL Part (https://github.com/aim-uofa/Matcher/blob/main/datasets/README.md)
+``` bash
+wget http://roozbehm.info/pascal-parts/trainval.tar.gz
+wget http://host.robots.ox.ac.uk/pascal/VOC/voc2010/VOCtrainval_03-May-2010.tar
+```
+
+
+### 3. LVIS-92i
+
+Download COCO2017 train/val images:
+```bash
+wget http://images.cocodataset.org/zips/train2017.zip
+wget http://images.cocodataset.org/zips/val2017.zip
+```
+
+Download LVIS-92i extended mask annotations from our Google Drive: [lvis.zip](https://drive.google.com/file/d/1itJC119ikrZyjHB9yienUPD0iqV12_9y/view)
+
+
 ## Citation
 
 If you find this work useful in your research, please cite:
