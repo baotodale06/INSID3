@@ -1,0 +1,1000 @@
+{"episode_id": 0, "class_id": 30, "k_eff": 6, "foreground_patches": 24, "cluster_sizes": [10, 1, 6, 1, 5, 1], "heterogeneity": 0.07004863023757935, "quantization_error": 0.02810070477426052}
+{"episode_id": 1, "class_id": 47, "k_eff": 8, "foreground_patches": 75, "cluster_sizes": [17, 10, 3, 3, 18, 8, 1, 15], "heterogeneity": 0.1465308666229248, "quantization_error": 0.051936451345682144}
+{"episode_id": 2, "class_id": 30, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [8, 2, 4, 2], "heterogeneity": 0.16467827558517456, "quantization_error": 0.0461307130753994}
+{"episode_id": 3, "class_id": 61, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [6, 4, 3, 6], "heterogeneity": 0.1263706088066101, "quantization_error": 0.047344062477350235}
+{"episode_id": 4, "class_id": 32, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [8, 2, 4, 2], "heterogeneity": 0.05594778060913086, "quantization_error": 0.031157929450273514}
+{"episode_id": 5, "class_id": 6, "k_eff": 8, "foreground_patches": 688, "cluster_sizes": [185, 21, 66, 15, 151, 16, 173, 61], "heterogeneity": 0.25955700874328613, "quantization_error": 0.12541460990905762}
+{"episode_id": 6, "class_id": 64, "k_eff": 8, "foreground_patches": 62, "cluster_sizes": [21, 1, 4, 2, 3, 14, 12, 5], "heterogeneity": 0.0749940276145935, "quantization_error": 0.02616818994283676}
+{"episode_id": 7, "class_id": 52, "k_eff": 8, "foreground_patches": 63, "cluster_sizes": [9, 1, 9, 17, 7, 2, 10, 8], "heterogeneity": 0.20735925436019897, "quantization_error": 0.0555683970451355}
+{"episode_id": 8, "class_id": 59, "k_eff": 8, "foreground_patches": 607, "cluster_sizes": [277, 26, 14, 224, 14, 13, 8, 31], "heterogeneity": 0.2551562190055847, "quantization_error": 0.1150977611541748}
+{"episode_id": 9, "class_id": 49, "k_eff": 8, "foreground_patches": 79, "cluster_sizes": [42, 1, 3, 2, 1, 11, 1, 18], "heterogeneity": 0.05395627021789551, "quantization_error": 0.022558197379112244}
+{"episode_id": 10, "class_id": 14, "k_eff": 8, "foreground_patches": 73, "cluster_sizes": [31, 1, 23, 2, 7, 1, 6, 2], "heterogeneity": 0.14473849534988403, "quantization_error": 0.04201751947402954}
+{"episode_id": 11, "class_id": 9, "k_eff": 8, "foreground_patches": 239, "cluster_sizes": [89, 4, 11, 26, 1, 21, 8, 79], "heterogeneity": 0.10027867555618286, "quantization_error": 0.05291692912578583}
+{"episode_id": 12, "class_id": 13, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.037298500537872314, "quantization_error": 0.030290544033050537}
+{"episode_id": 13, "class_id": 76, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.04975467920303345, "quantization_error": 0.049754731357097626}
+{"episode_id": 14, "class_id": 25, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [13, 1, 1, 1, 4], "heterogeneity": 0.11219096183776855, "quantization_error": 0.03922766074538231}
+{"episode_id": 15, "class_id": 77, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [10, 1, 1], "heterogeneity": 0.09704482555389404, "quantization_error": 0.05485165864229202}
+{"episode_id": 16, "class_id": 32, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [7, 4, 1, 3, 5], "heterogeneity": 0.071766197681427, "quantization_error": 0.028346408158540726}
+{"episode_id": 17, "class_id": 26, "k_eff": 5, "foreground_patches": 23, "cluster_sizes": [9, 2, 4, 7, 1], "heterogeneity": 0.1311156153678894, "quantization_error": 0.03842189535498619}
+{"episode_id": 18, "class_id": 69, "k_eff": 8, "foreground_patches": 161, "cluster_sizes": [74, 1, 7, 4, 4, 43, 21, 7], "heterogeneity": 0.09911727905273438, "quantization_error": 0.05294279754161835}
+{"episode_id": 19, "class_id": 28, "k_eff": 8, "foreground_patches": 52, "cluster_sizes": [23, 9, 2, 9, 2, 2, 3, 2], "heterogeneity": 0.20194196701049805, "quantization_error": 0.04273656755685806}
+{"episode_id": 20, "class_id": 26, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.1523432731628418, "quantization_error": 0.15234334766864777}
+{"episode_id": 21, "class_id": 43, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [7, 4], "heterogeneity": 0.07511299848556519, "quantization_error": 0.038252782076597214}
+{"episode_id": 22, "class_id": 68, "k_eff": 8, "foreground_patches": 110, "cluster_sizes": [18, 14, 8, 10, 26, 10, 10, 14], "heterogeneity": 0.13812285661697388, "quantization_error": 0.050657227635383606}
+{"episode_id": 23, "class_id": 21, "k_eff": 8, "foreground_patches": 264, "cluster_sizes": [69, 9, 9, 16, 41, 36, 41, 43], "heterogeneity": 0.19699794054031372, "quantization_error": 0.07737807929515839}
+{"episode_id": 24, "class_id": 74, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [4, 5, 3], "heterogeneity": 0.06566071510314941, "quantization_error": 0.02088017389178276}
+{"episode_id": 25, "class_id": 32, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.03608590364456177, "quantization_error": 0.036085885018110275}
+{"episode_id": 26, "class_id": 10, "k_eff": 8, "foreground_patches": 375, "cluster_sizes": [176, 3, 23, 49, 12, 1, 91, 20], "heterogeneity": 0.18988656997680664, "quantization_error": 0.1075100302696228}
+{"episode_id": 27, "class_id": 50, "k_eff": 8, "foreground_patches": 607, "cluster_sizes": [182, 3, 22, 9, 6, 126, 186, 73], "heterogeneity": 0.14991915225982666, "quantization_error": 0.08678683638572693}
+{"episode_id": 28, "class_id": 76, "k_eff": 5, "foreground_patches": 23, "cluster_sizes": [11, 1, 1, 7, 3], "heterogeneity": 0.13898324966430664, "quantization_error": 0.04309580847620964}
+{"episode_id": 29, "class_id": 26, "k_eff": 8, "foreground_patches": 82, "cluster_sizes": [37, 4, 1, 1, 3, 3, 1, 32], "heterogeneity": 0.1780683994293213, "quantization_error": 0.07236051559448242}
+{"episode_id": 30, "class_id": 68, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [7, 3, 3], "heterogeneity": 0.04866272211074829, "quantization_error": 0.02816588245332241}
+{"episode_id": 31, "class_id": 53, "k_eff": 8, "foreground_patches": 745, "cluster_sizes": [108, 11, 127, 161, 86, 123, 86, 43], "heterogeneity": 0.18701517581939697, "quantization_error": 0.0822286382317543}
+{"episode_id": 32, "class_id": 70, "k_eff": 8, "foreground_patches": 70, "cluster_sizes": [16, 5, 4, 13, 3, 15, 12, 2], "heterogeneity": 0.13361823558807373, "quantization_error": 0.040231578052043915}
+{"episode_id": 33, "class_id": 2, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [16, 1, 2, 13, 4, 4, 4, 4], "heterogeneity": 0.2212732434272766, "quantization_error": 0.09781849384307861}
+{"episode_id": 34, "class_id": 16, "k_eff": 8, "foreground_patches": 512, "cluster_sizes": [110, 74, 54, 28, 53, 67, 81, 45], "heterogeneity": 0.26416075229644775, "quantization_error": 0.11736539751291275}
+{"episode_id": 35, "class_id": 24, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [5, 4], "heterogeneity": 0.13023710250854492, "quantization_error": 0.03973712399601936}
+{"episode_id": 36, "class_id": 71, "k_eff": 8, "foreground_patches": 512, "cluster_sizes": [78, 40, 42, 153, 1, 27, 29, 142], "heterogeneity": 0.2200995683670044, "quantization_error": 0.08908815681934357}
+{"episode_id": 37, "class_id": 13, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [6, 3], "heterogeneity": 0.05819028615951538, "quantization_error": 0.03311232104897499}
+{"episode_id": 38, "class_id": 16, "k_eff": 8, "foreground_patches": 227, "cluster_sizes": [45, 27, 20, 34, 15, 41, 27, 18], "heterogeneity": 0.22532135248184204, "quantization_error": 0.09848183393478394}
+{"episode_id": 39, "class_id": 54, "k_eff": 8, "foreground_patches": 35, "cluster_sizes": [24, 2, 1, 1, 2, 1, 1, 3], "heterogeneity": 0.11596173048019409, "quantization_error": 0.03515997529029846}
+{"episode_id": 40, "class_id": 10, "k_eff": 8, "foreground_patches": 200, "cluster_sizes": [79, 3, 10, 11, 3, 4, 25, 65], "heterogeneity": 0.16788381338119507, "quantization_error": 0.07162439823150635}
+{"episode_id": 41, "class_id": 48, "k_eff": 8, "foreground_patches": 107, "cluster_sizes": [29, 1, 20, 6, 26, 20, 3, 2], "heterogeneity": 0.1802811622619629, "quantization_error": 0.06758805364370346}
+{"episode_id": 42, "class_id": 25, "k_eff": 8, "foreground_patches": 57, "cluster_sizes": [41, 1, 4, 1, 1, 3, 1, 5], "heterogeneity": 0.13143593072891235, "quantization_error": 0.037362076342105865}
+{"episode_id": 43, "class_id": 62, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [14, 1, 1, 2, 2], "heterogeneity": 0.07625764608383179, "quantization_error": 0.031120846047997475}
+{"episode_id": 44, "class_id": 56, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [10, 1, 3, 4, 4], "heterogeneity": 0.11973744630813599, "quantization_error": 0.038798753172159195}
+{"episode_id": 45, "class_id": 6, "k_eff": 8, "foreground_patches": 86, "cluster_sizes": [9, 6, 10, 22, 7, 14, 14, 4], "heterogeneity": 0.23820537328720093, "quantization_error": 0.057300593703985214}
+{"episode_id": 46, "class_id": 63, "k_eff": 8, "foreground_patches": 90, "cluster_sizes": [53, 2, 4, 12, 3, 3, 6, 7], "heterogeneity": 0.144428551197052, "quantization_error": 0.06276203691959381}
+{"episode_id": 47, "class_id": 10, "k_eff": 8, "foreground_patches": 142, "cluster_sizes": [69, 8, 5, 3, 9, 8, 22, 18], "heterogeneity": 0.1336628794670105, "quantization_error": 0.060192402452230453}
+{"episode_id": 48, "class_id": 68, "k_eff": 8, "foreground_patches": 33, "cluster_sizes": [9, 2, 5, 1, 3, 4, 3, 6], "heterogeneity": 0.11063462495803833, "quantization_error": 0.02547023631632328}
+{"episode_id": 49, "class_id": 8, "k_eff": 8, "foreground_patches": 127, "cluster_sizes": [40, 8, 4, 13, 10, 7, 17, 28], "heterogeneity": 0.2299237847328186, "quantization_error": 0.10782571136951447}
+{"episode_id": 50, "class_id": 47, "k_eff": 8, "foreground_patches": 115, "cluster_sizes": [58, 5, 2, 3, 16, 1, 2, 28], "heterogeneity": 0.1277174949645996, "quantization_error": 0.06264729052782059}
+{"episode_id": 51, "class_id": 11, "k_eff": 8, "foreground_patches": 38, "cluster_sizes": [17, 4, 2, 5, 2, 2, 3, 3], "heterogeneity": 0.08812624216079712, "quantization_error": 0.029167747125029564}
+{"episode_id": 52, "class_id": 42, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [8, 1, 4], "heterogeneity": 0.028138279914855957, "quantization_error": 0.013137432746589184}
+{"episode_id": 53, "class_id": 18, "k_eff": 6, "foreground_patches": 24, "cluster_sizes": [6, 4, 4, 5, 1, 4], "heterogeneity": 0.09250432252883911, "quantization_error": 0.023592915385961533}
+{"episode_id": 54, "class_id": 50, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [5, 3, 4], "heterogeneity": 0.1432950496673584, "quantization_error": 0.07826897501945496}
+{"episode_id": 55, "class_id": 27, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.06659382581710815, "quantization_error": 0.05382385849952698}
+{"episode_id": 56, "class_id": 42, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.030931532382965088, "quantization_error": 0.019857235252857208}
+{"episode_id": 57, "class_id": 10, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.04594689607620239, "quantization_error": 0.04594693332910538}
+{"episode_id": 58, "class_id": 63, "k_eff": 8, "foreground_patches": 43, "cluster_sizes": [8, 2, 2, 5, 6, 11, 3, 6], "heterogeneity": 0.07390177249908447, "quantization_error": 0.025614535436034203}
+{"episode_id": 59, "class_id": 59, "k_eff": 8, "foreground_patches": 510, "cluster_sizes": [135, 29, 32, 3, 66, 61, 116, 68], "heterogeneity": 0.18984931707382202, "quantization_error": 0.08056966960430145}
+{"episode_id": 60, "class_id": 42, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [7, 2, 3], "heterogeneity": 0.11612612009048462, "quantization_error": 0.02360750362277031}
+{"episode_id": 61, "class_id": 48, "k_eff": 8, "foreground_patches": 72, "cluster_sizes": [39, 1, 2, 1, 1, 4, 7, 17], "heterogeneity": 0.09835785627365112, "quantization_error": 0.03969551995396614}
+{"episode_id": 62, "class_id": 77, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [13, 1, 3, 1, 2, 7], "heterogeneity": 0.22795069217681885, "quantization_error": 0.08572196215391159}
+{"episode_id": 63, "class_id": 36, "k_eff": 5, "foreground_patches": 23, "cluster_sizes": [8, 3, 2, 6, 4], "heterogeneity": 0.12050461769104004, "quantization_error": 0.05575793981552124}
+{"episode_id": 64, "class_id": 70, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [11, 1, 2, 2], "heterogeneity": 0.123629629611969, "quantization_error": 0.05110033228993416}
+{"episode_id": 65, "class_id": 32, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [11, 1, 4, 1], "heterogeneity": 0.05079084634780884, "quantization_error": 0.022466080263257027}
+{"episode_id": 66, "class_id": 17, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [5, 4, 3, 3, 3, 8], "heterogeneity": 0.12162280082702637, "quantization_error": 0.04688706994056702}
+{"episode_id": 67, "class_id": 31, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [17, 1, 2, 1, 2, 2], "heterogeneity": 0.09250253438949585, "quantization_error": 0.04326324537396431}
+{"episode_id": 68, "class_id": 26, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [8, 3], "heterogeneity": 0.08534407615661621, "quantization_error": 0.051354262977838516}
+{"episode_id": 69, "class_id": 14, "k_eff": 8, "foreground_patches": 208, "cluster_sizes": [64, 1, 10, 25, 46, 35, 26, 1], "heterogeneity": 0.28199243545532227, "quantization_error": 0.12339691817760468}
+{"episode_id": 70, "class_id": 39, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.10023534297943115, "quantization_error": 0.06761123239994049}
+{"episode_id": 71, "class_id": 36, "k_eff": 7, "foreground_patches": 29, "cluster_sizes": [5, 3, 6, 8, 3, 2, 2], "heterogeneity": 0.14689606428146362, "quantization_error": 0.037863221019506454}
+{"episode_id": 72, "class_id": 58, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.08485400676727295, "quantization_error": 0.08485403656959534}
+{"episode_id": 73, "class_id": 35, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [11, 1, 1], "heterogeneity": 0.04549109935760498, "quantization_error": 0.026718122884631157}
+{"episode_id": 74, "class_id": 39, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.19257569313049316, "quantization_error": 0.19257566332817078}
+{"episode_id": 75, "class_id": 74, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [11, 2, 2], "heterogeneity": 0.06567537784576416, "quantization_error": 0.03479103744029999}
+{"episode_id": 76, "class_id": 41, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [7, 5, 1], "heterogeneity": 0.1923009753227234, "quantization_error": 0.10726717859506607}
+{"episode_id": 77, "class_id": 72, "k_eff": 8, "foreground_patches": 77, "cluster_sizes": [38, 1, 5, 4, 1, 11, 15, 2], "heterogeneity": 0.15557754039764404, "quantization_error": 0.06304731220006943}
+{"episode_id": 78, "class_id": 54, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [13, 3, 1, 1], "heterogeneity": 0.08867710828781128, "quantization_error": 0.03366345912218094}
+{"episode_id": 79, "class_id": 43, "k_eff": 8, "foreground_patches": 40, "cluster_sizes": [16, 1, 3, 4, 2, 2, 1, 11], "heterogeneity": 0.1067049503326416, "quantization_error": 0.0361965112388134}
+{"episode_id": 80, "class_id": 65, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [9, 2, 2], "heterogeneity": 0.10689419507980347, "quantization_error": 0.06408949941396713}
+{"episode_id": 81, "class_id": 23, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [6, 3, 5, 4], "heterogeneity": 0.1495102047920227, "quantization_error": 0.04937148466706276}
+{"episode_id": 82, "class_id": 26, "k_eff": 8, "foreground_patches": 53, "cluster_sizes": [17, 4, 1, 2, 2, 4, 6, 17], "heterogeneity": 0.10522568225860596, "quantization_error": 0.0405728854238987}
+{"episode_id": 83, "class_id": 51, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [10, 1], "heterogeneity": 0.06277209520339966, "quantization_error": 0.04223860427737236}
+{"episode_id": 84, "class_id": 16, "k_eff": 8, "foreground_patches": 312, "cluster_sizes": [74, 44, 30, 28, 27, 45, 14, 50], "heterogeneity": 0.26864415407180786, "quantization_error": 0.0943639948964119}
+{"episode_id": 85, "class_id": 44, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [8, 1, 5], "heterogeneity": 0.06889992952346802, "quantization_error": 0.026366354897618294}
+{"episode_id": 86, "class_id": 72, "k_eff": 8, "foreground_patches": 45, "cluster_sizes": [16, 4, 1, 3, 5, 3, 7, 6], "heterogeneity": 0.18708473443984985, "quantization_error": 0.07581278681755066}
+{"episode_id": 87, "class_id": 3, "k_eff": 8, "foreground_patches": 172, "cluster_sizes": [62, 2, 5, 2, 11, 11, 48, 31], "heterogeneity": 0.18886232376098633, "quantization_error": 0.08920342475175858}
+{"episode_id": 88, "class_id": 11, "k_eff": 5, "foreground_patches": 21, "cluster_sizes": [6, 2, 4, 4, 5], "heterogeneity": 0.11077308654785156, "quantization_error": 0.030687585473060608}
+{"episode_id": 89, "class_id": 44, "k_eff": 8, "foreground_patches": 38, "cluster_sizes": [3, 3, 3, 8, 6, 5, 4, 6], "heterogeneity": 0.13819563388824463, "quantization_error": 0.02367686666548252}
+{"episode_id": 90, "class_id": 57, "k_eff": 8, "foreground_patches": 59, "cluster_sizes": [10, 1, 3, 11, 14, 12, 7, 1], "heterogeneity": 0.11819946765899658, "quantization_error": 0.04123120382428169}
+{"episode_id": 91, "class_id": 25, "k_eff": 8, "foreground_patches": 75, "cluster_sizes": [23, 1, 1, 1, 10, 13, 18, 8], "heterogeneity": 0.0852346420288086, "quantization_error": 0.03230413421988487}
+{"episode_id": 92, "class_id": 57, "k_eff": 8, "foreground_patches": 165, "cluster_sizes": [58, 25, 6, 1, 15, 19, 16, 25], "heterogeneity": 0.23327946662902832, "quantization_error": 0.09262499958276749}
+{"episode_id": 93, "class_id": 47, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [19, 1, 2, 3, 1, 2, 3], "heterogeneity": 0.05215245485305786, "quantization_error": 0.019742155447602272}
+{"episode_id": 94, "class_id": 41, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [10, 1], "heterogeneity": 0.056761085987091064, "quantization_error": 0.04342256858944893}
+{"episode_id": 95, "class_id": 55, "k_eff": 8, "foreground_patches": 273, "cluster_sizes": [107, 9, 27, 2, 5, 30, 50, 43], "heterogeneity": 0.19909954071044922, "quantization_error": 0.09206079691648483}
+{"episode_id": 96, "class_id": 54, "k_eff": 8, "foreground_patches": 275, "cluster_sizes": [156, 5, 16, 16, 6, 58, 9, 9], "heterogeneity": 0.2574559450149536, "quantization_error": 0.15802952647209167}
+{"episode_id": 97, "class_id": 29, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [10, 1, 8, 4, 3, 1], "heterogeneity": 0.0807344913482666, "quantization_error": 0.031493742018938065}
+{"episode_id": 98, "class_id": 5, "k_eff": 8, "foreground_patches": 111, "cluster_sizes": [35, 2, 2, 10, 21, 20, 19, 2], "heterogeneity": 0.1898861527442932, "quantization_error": 0.08484240621328354}
+{"episode_id": 99, "class_id": 61, "k_eff": 8, "foreground_patches": 411, "cluster_sizes": [98, 24, 37, 38, 113, 54, 40, 7], "heterogeneity": 0.2269389033317566, "quantization_error": 0.0892258882522583}
+{"episode_id": 100, "class_id": 34, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [13, 2, 2, 4, 1], "heterogeneity": 0.12106990814208984, "quantization_error": 0.042802464216947556}
+{"episode_id": 101, "class_id": 57, "k_eff": 8, "foreground_patches": 87, "cluster_sizes": [32, 1, 1, 36, 1, 7, 6, 3], "heterogeneity": 0.08685922622680664, "quantization_error": 0.038419343531131744}
+{"episode_id": 102, "class_id": 68, "k_eff": 8, "foreground_patches": 56, "cluster_sizes": [7, 4, 12, 9, 3, 8, 5, 8], "heterogeneity": 0.15559202432632446, "quantization_error": 0.04047909006476402}
+{"episode_id": 103, "class_id": 8, "k_eff": 8, "foreground_patches": 363, "cluster_sizes": [92, 11, 27, 58, 38, 35, 46, 56], "heterogeneity": 0.2665383219718933, "quantization_error": 0.1163010448217392}
+{"episode_id": 104, "class_id": 70, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [8, 1, 6, 5, 4, 7, 10, 7], "heterogeneity": 0.10321277379989624, "quantization_error": 0.03588351234793663}
+{"episode_id": 105, "class_id": 46, "k_eff": 8, "foreground_patches": 62, "cluster_sizes": [29, 2, 2, 2, 3, 1, 22, 1], "heterogeneity": 0.05851149559020996, "quantization_error": 0.0258242879062891}
+{"episode_id": 106, "class_id": 43, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [9, 1], "heterogeneity": 0.07859653234481812, "quantization_error": 0.0458080880343914}
+{"episode_id": 107, "class_id": 40, "k_eff": 8, "foreground_patches": 147, "cluster_sizes": [29, 10, 14, 6, 13, 26, 15, 34], "heterogeneity": 0.23946112394332886, "quantization_error": 0.08232992142438889}
+{"episode_id": 108, "class_id": 38, "k_eff": 8, "foreground_patches": 50, "cluster_sizes": [6, 1, 10, 2, 4, 10, 8, 9], "heterogeneity": 0.18285489082336426, "quantization_error": 0.043107494711875916}
+{"episode_id": 109, "class_id": 32, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [9, 1], "heterogeneity": 0.06399589776992798, "quantization_error": 0.053142696619033813}
+{"episode_id": 110, "class_id": 13, "k_eff": 8, "foreground_patches": 142, "cluster_sizes": [14, 6, 1, 19, 31, 20, 9, 42], "heterogeneity": 0.2994101047515869, "quantization_error": 0.0550834983587265}
+{"episode_id": 111, "class_id": 47, "k_eff": 8, "foreground_patches": 147, "cluster_sizes": [49, 2, 2, 24, 23, 14, 13, 20], "heterogeneity": 0.12998706102371216, "quantization_error": 0.056231141090393066}
+{"episode_id": 112, "class_id": 61, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [10, 5, 1, 1, 3, 7, 3], "heterogeneity": 0.16012650728225708, "quantization_error": 0.04356886073946953}
+{"episode_id": 113, "class_id": 54, "k_eff": 8, "foreground_patches": 311, "cluster_sizes": [112, 29, 17, 5, 89, 30, 3, 26], "heterogeneity": 0.21772116422653198, "quantization_error": 0.06950108706951141}
+{"episode_id": 114, "class_id": 21, "k_eff": 8, "foreground_patches": 424, "cluster_sizes": [108, 7, 103, 44, 29, 31, 53, 49], "heterogeneity": 0.2806868553161621, "quantization_error": 0.09410037845373154}
+{"episode_id": 115, "class_id": 1, "k_eff": 8, "foreground_patches": 565, "cluster_sizes": [160, 10, 33, 95, 56, 47, 44, 120], "heterogeneity": 0.3302071690559387, "quantization_error": 0.1359618604183197}
+{"episode_id": 116, "class_id": 21, "k_eff": 8, "foreground_patches": 424, "cluster_sizes": [108, 7, 103, 44, 29, 31, 53, 49], "heterogeneity": 0.2806868553161621, "quantization_error": 0.09410037845373154}
+{"episode_id": 117, "class_id": 26, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [15, 1, 1, 1, 4, 6, 2], "heterogeneity": 0.1614004373550415, "quantization_error": 0.04210967570543289}
+{"episode_id": 118, "class_id": 61, "k_eff": 8, "foreground_patches": 151, "cluster_sizes": [43, 26, 11, 2, 4, 32, 29, 4], "heterogeneity": 0.1660659909248352, "quantization_error": 0.04912790656089783}
+{"episode_id": 119, "class_id": 9, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.08248651027679443, "quantization_error": 0.06007479876279831}
+{"episode_id": 120, "class_id": 62, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [7, 2, 3, 5, 8, 2, 1], "heterogeneity": 0.18397963047027588, "quantization_error": 0.046710800379514694}
+{"episode_id": 121, "class_id": 38, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [10, 3, 1, 6, 2], "heterogeneity": 0.10091549158096313, "quantization_error": 0.022519556805491447}
+{"episode_id": 122, "class_id": 41, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [5, 4, 4], "heterogeneity": 0.12208878993988037, "quantization_error": 0.05353216826915741}
+{"episode_id": 123, "class_id": 79, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [5, 3, 5], "heterogeneity": 0.06874781847000122, "quantization_error": 0.027512766420841217}
+{"episode_id": 124, "class_id": 13, "k_eff": 8, "foreground_patches": 92, "cluster_sizes": [38, 1, 6, 3, 4, 24, 7, 9], "heterogeneity": 0.17437702417373657, "quantization_error": 0.05504680797457695}
+{"episode_id": 125, "class_id": 4, "k_eff": 8, "foreground_patches": 73, "cluster_sizes": [14, 3, 14, 8, 9, 10, 10, 5], "heterogeneity": 0.20024055242538452, "quantization_error": 0.08269497752189636}
+{"episode_id": 126, "class_id": 77, "k_eff": 8, "foreground_patches": 81, "cluster_sizes": [40, 1, 4, 3, 10, 3, 10, 10], "heterogeneity": 0.20184946060180664, "quantization_error": 0.09785216301679611}
+{"episode_id": 127, "class_id": 8, "k_eff": 8, "foreground_patches": 40, "cluster_sizes": [12, 1, 3, 3, 1, 5, 2, 13], "heterogeneity": 0.20307791233062744, "quantization_error": 0.08241722732782364}
+{"episode_id": 128, "class_id": 57, "k_eff": 8, "foreground_patches": 250, "cluster_sizes": [135, 4, 12, 11, 20, 6, 25, 37], "heterogeneity": 0.24067389965057373, "quantization_error": 0.11863860487937927}
+{"episode_id": 129, "class_id": 78, "k_eff": 8, "foreground_patches": 35, "cluster_sizes": [21, 1, 3, 3, 3, 2, 1, 1], "heterogeneity": 0.09690672159194946, "quantization_error": 0.03623348847031593}
+{"episode_id": 130, "class_id": 26, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [6, 3], "heterogeneity": 0.142628014087677, "quantization_error": 0.08273859322071075}
+{"episode_id": 131, "class_id": 78, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [13, 2, 4, 2, 1, 4, 5], "heterogeneity": 0.10834473371505737, "quantization_error": 0.029314259067177773}
+{"episode_id": 132, "class_id": 8, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [8, 3, 1, 1, 6, 6, 5], "heterogeneity": 0.21424013376235962, "quantization_error": 0.07075881212949753}
+{"episode_id": 133, "class_id": 40, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [5, 3, 3, 4, 6, 3, 7], "heterogeneity": 0.16192328929901123, "quantization_error": 0.04058007150888443}
+{"episode_id": 134, "class_id": 71, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.023711204528808594, "quantization_error": 0.0237113069742918}
+{"episode_id": 135, "class_id": 2, "k_eff": 8, "foreground_patches": 103, "cluster_sizes": [32, 1, 17, 5, 8, 19, 11, 10], "heterogeneity": 0.2540845274925232, "quantization_error": 0.12936612963676453}
+{"episode_id": 136, "class_id": 30, "k_eff": 6, "foreground_patches": 24, "cluster_sizes": [10, 1, 3, 3, 3, 4], "heterogeneity": 0.09108281135559082, "quantization_error": 0.02613532356917858}
+{"episode_id": 137, "class_id": 19, "k_eff": 8, "foreground_patches": 128, "cluster_sizes": [45, 8, 13, 4, 13, 18, 7, 20], "heterogeneity": 0.17899155616760254, "quantization_error": 0.08319784700870514}
+{"episode_id": 138, "class_id": 22, "k_eff": 8, "foreground_patches": 228, "cluster_sizes": [32, 5, 20, 5, 74, 21, 26, 45], "heterogeneity": 0.17486411333084106, "quantization_error": 0.07125964760780334}
+{"episode_id": 139, "class_id": 3, "k_eff": 8, "foreground_patches": 205, "cluster_sizes": [42, 47, 5, 10, 15, 37, 44, 5], "heterogeneity": 0.19775521755218506, "quantization_error": 0.09122762829065323}
+{"episode_id": 140, "class_id": 52, "k_eff": 8, "foreground_patches": 237, "cluster_sizes": [42, 10, 20, 17, 28, 36, 61, 23], "heterogeneity": 0.22203075885772705, "quantization_error": 0.08850223571062088}
+{"episode_id": 141, "class_id": 42, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.10854882001876831, "quantization_error": 0.10854879021644592}
+{"episode_id": 142, "class_id": 36, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [4, 2, 7], "heterogeneity": 0.09798002243041992, "quantization_error": 0.04521494358778}
+{"episode_id": 143, "class_id": 44, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.07381027936935425, "quantization_error": 0.07381033897399902}
+{"episode_id": 144, "class_id": 47, "k_eff": 8, "foreground_patches": 94, "cluster_sizes": [30, 9, 7, 4, 1, 14, 10, 19], "heterogeneity": 0.20041126012802124, "quantization_error": 0.0755256786942482}
+{"episode_id": 145, "class_id": 36, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [16, 2, 1, 3, 3, 1], "heterogeneity": 0.14046043157577515, "quantization_error": 0.04047650843858719}
+{"episode_id": 146, "class_id": 60, "k_eff": 8, "foreground_patches": 944, "cluster_sizes": [237, 105, 80, 66, 30, 150, 85, 191], "heterogeneity": 0.45984208583831787, "quantization_error": 0.18570831418037415}
+{"episode_id": 147, "class_id": 2, "k_eff": 8, "foreground_patches": 47, "cluster_sizes": [11, 7, 2, 7, 3, 6, 3, 8], "heterogeneity": 0.20445013046264648, "quantization_error": 0.07405543327331543}
+{"episode_id": 148, "class_id": 52, "k_eff": 8, "foreground_patches": 222, "cluster_sizes": [48, 22, 41, 12, 17, 22, 38, 22], "heterogeneity": 0.18457716703414917, "quantization_error": 0.06422875076532364}
+{"episode_id": 149, "class_id": 42, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [9, 2, 3], "heterogeneity": 0.08293455839157104, "quantization_error": 0.02558286301791668}
+{"episode_id": 150, "class_id": 8, "k_eff": 8, "foreground_patches": 305, "cluster_sizes": [64, 5, 47, 25, 2, 72, 52, 38], "heterogeneity": 0.25151264667510986, "quantization_error": 0.12893010675907135}
+{"episode_id": 151, "class_id": 79, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [7, 3], "heterogeneity": 0.1548694372177124, "quantization_error": 0.09561408311128616}
+{"episode_id": 152, "class_id": 76, "k_eff": 8, "foreground_patches": 274, "cluster_sizes": [109, 19, 7, 20, 6, 57, 28, 28], "heterogeneity": 0.1891700029373169, "quantization_error": 0.07469510287046432}
+{"episode_id": 153, "class_id": 29, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [7, 2], "heterogeneity": 0.07005178928375244, "quantization_error": 0.04157325252890587}
+{"episode_id": 154, "class_id": 61, "k_eff": 8, "foreground_patches": 83, "cluster_sizes": [11, 5, 7, 13, 3, 11, 7, 26], "heterogeneity": 0.1570376753807068, "quantization_error": 0.04570048302412033}
+{"episode_id": 155, "class_id": 59, "k_eff": 8, "foreground_patches": 313, "cluster_sizes": [85, 6, 36, 73, 26, 39, 46, 2], "heterogeneity": 0.20857858657836914, "quantization_error": 0.07216775417327881}
+{"episode_id": 156, "class_id": 58, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.20457178354263306, "quantization_error": 0.20457184314727783}
+{"episode_id": 157, "class_id": 54, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.09088599681854248, "quantization_error": 0.09088608622550964}
+{"episode_id": 158, "class_id": 1, "k_eff": 8, "foreground_patches": 34, "cluster_sizes": [11, 1, 7, 5, 1, 3, 2, 4], "heterogeneity": 0.12160414457321167, "quantization_error": 0.0455094613134861}
+{"episode_id": 159, "class_id": 73, "k_eff": 8, "foreground_patches": 402, "cluster_sizes": [136, 21, 11, 9, 54, 68, 52, 51], "heterogeneity": 0.3234332203865051, "quantization_error": 0.17160789668560028}
+{"episode_id": 160, "class_id": 75, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [9, 1, 2], "heterogeneity": 0.05651426315307617, "quantization_error": 0.02792605385184288}
+{"episode_id": 161, "class_id": 19, "k_eff": 8, "foreground_patches": 37, "cluster_sizes": [15, 2, 2, 2, 1, 4, 3, 8], "heterogeneity": 0.15809088945388794, "quantization_error": 0.052569519728422165}
+{"episode_id": 162, "class_id": 66, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [8, 1, 1, 8], "heterogeneity": 0.050483644008636475, "quantization_error": 0.017803754657506943}
+{"episode_id": 163, "class_id": 18, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [21, 1, 1, 1, 1, 1], "heterogeneity": 0.10448729991912842, "quantization_error": 0.03848535567522049}
+{"episode_id": 164, "class_id": 52, "k_eff": 8, "foreground_patches": 173, "cluster_sizes": [42, 2, 30, 28, 12, 38, 3, 18], "heterogeneity": 0.20368081331253052, "quantization_error": 0.08383555710315704}
+{"episode_id": 165, "class_id": 57, "k_eff": 8, "foreground_patches": 151, "cluster_sizes": [35, 4, 1, 12, 3, 39, 9, 48], "heterogeneity": 0.17635560035705566, "quantization_error": 0.06714582443237305}
+{"episode_id": 166, "class_id": 23, "k_eff": 8, "foreground_patches": 77, "cluster_sizes": [19, 7, 6, 5, 3, 3, 22, 12], "heterogeneity": 0.14774936437606812, "quantization_error": 0.05394500866532326}
+{"episode_id": 167, "class_id": 69, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [7, 1, 1, 3, 5, 7, 4], "heterogeneity": 0.08652138710021973, "quantization_error": 0.02035493031144142}
+{"episode_id": 168, "class_id": 42, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [3, 2, 9, 1, 8, 3], "heterogeneity": 0.12739312648773193, "quantization_error": 0.02357720211148262}
+{"episode_id": 169, "class_id": 1, "k_eff": 8, "foreground_patches": 50, "cluster_sizes": [20, 1, 1, 6, 7, 9, 3, 3], "heterogeneity": 0.09590768814086914, "quantization_error": 0.039601776748895645}
+{"episode_id": 170, "class_id": 31, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [11, 1, 2, 4], "heterogeneity": 0.06990969181060791, "quantization_error": 0.041207604110240936}
+{"episode_id": 171, "class_id": 54, "k_eff": 8, "foreground_patches": 559, "cluster_sizes": [208, 2, 43, 50, 16, 88, 41, 111], "heterogeneity": 0.20386987924575806, "quantization_error": 0.08840584754943848}
+{"episode_id": 172, "class_id": 56, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [7, 6, 3, 1, 3], "heterogeneity": 0.23600995540618896, "quantization_error": 0.060354914516210556}
+{"episode_id": 173, "class_id": 17, "k_eff": 8, "foreground_patches": 288, "cluster_sizes": [63, 1, 18, 20, 49, 84, 13, 40], "heterogeneity": 0.2158898115158081, "quantization_error": 0.1102430522441864}
+{"episode_id": 174, "class_id": 10, "k_eff": 8, "foreground_patches": 304, "cluster_sizes": [92, 9, 29, 9, 11, 58, 39, 57], "heterogeneity": 0.2301592230796814, "quantization_error": 0.12041447311639786}
+{"episode_id": 175, "class_id": 25, "k_eff": 8, "foreground_patches": 56, "cluster_sizes": [25, 3, 5, 2, 1, 8, 9, 3], "heterogeneity": 0.2107965350151062, "quantization_error": 0.049748219549655914}
+{"episode_id": 176, "class_id": 58, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [12, 1, 1, 8, 2, 3], "heterogeneity": 0.09493190050125122, "quantization_error": 0.033682931214571}
+{"episode_id": 177, "class_id": 17, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [9, 1, 2, 4], "heterogeneity": 0.16449666023254395, "quantization_error": 0.061238814145326614}
+{"episode_id": 178, "class_id": 67, "k_eff": 8, "foreground_patches": 420, "cluster_sizes": [222, 27, 5, 53, 69, 28, 14, 2], "heterogeneity": 0.3082468509674072, "quantization_error": 0.11931362003087997}
+{"episode_id": 179, "class_id": 68, "k_eff": 8, "foreground_patches": 33, "cluster_sizes": [9, 2, 5, 1, 3, 4, 3, 6], "heterogeneity": 0.11063462495803833, "quantization_error": 0.02547023631632328}
+{"episode_id": 180, "class_id": 60, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [7, 3, 2], "heterogeneity": 0.13887006044387817, "quantization_error": 0.048608191311359406}
+{"episode_id": 181, "class_id": 34, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [13, 2, 2, 1, 1, 7, 4], "heterogeneity": 0.0765845775604248, "quantization_error": 0.024795034900307655}
+{"episode_id": 182, "class_id": 10, "k_eff": 8, "foreground_patches": 145, "cluster_sizes": [61, 2, 6, 16, 4, 18, 25, 13], "heterogeneity": 0.09332334995269775, "quantization_error": 0.037592507898807526}
+{"episode_id": 183, "class_id": 47, "k_eff": 8, "foreground_patches": 76, "cluster_sizes": [11, 5, 4, 2, 13, 3, 9, 29], "heterogeneity": 0.11821603775024414, "quantization_error": 0.04238263517618179}
+{"episode_id": 184, "class_id": 60, "k_eff": 8, "foreground_patches": 1004, "cluster_sizes": [236, 75, 103, 97, 127, 58, 268, 40], "heterogeneity": 0.40859341621398926, "quantization_error": 0.19246384501457214}
+{"episode_id": 185, "class_id": 25, "k_eff": 8, "foreground_patches": 356, "cluster_sizes": [173, 1, 4, 2, 28, 2, 85, 61], "heterogeneity": 0.1163557767868042, "quantization_error": 0.06460998952388763}
+{"episode_id": 186, "class_id": 52, "k_eff": 8, "foreground_patches": 62, "cluster_sizes": [12, 2, 12, 10, 1, 1, 15, 9], "heterogeneity": 0.188592791557312, "quantization_error": 0.04815713316202164}
+{"episode_id": 187, "class_id": 61, "k_eff": 8, "foreground_patches": 71, "cluster_sizes": [46, 1, 1, 1, 2, 14, 4, 2], "heterogeneity": 0.09860849380493164, "quantization_error": 0.045918356627225876}
+{"episode_id": 188, "class_id": 33, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [9, 2, 3], "heterogeneity": 0.11053889989852905, "quantization_error": 0.05664503946900368}
+{"episode_id": 189, "class_id": 9, "k_eff": 8, "foreground_patches": 36, "cluster_sizes": [14, 1, 3, 3, 4, 7, 3, 1], "heterogeneity": 0.07137143611907959, "quantization_error": 0.022004233673214912}
+{"episode_id": 190, "class_id": 9, "k_eff": 8, "foreground_patches": 161, "cluster_sizes": [64, 2, 10, 7, 51, 11, 9, 7], "heterogeneity": 0.13863670825958252, "quantization_error": 0.06194183602929115}
+{"episode_id": 191, "class_id": 64, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.02682560682296753, "quantization_error": 0.0171283558011055}
+{"episode_id": 192, "class_id": 16, "k_eff": 8, "foreground_patches": 66, "cluster_sizes": [15, 4, 2, 4, 12, 4, 19, 6], "heterogeneity": 0.14912617206573486, "quantization_error": 0.058071743696928024}
+{"episode_id": 193, "class_id": 7, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [13, 2, 1, 1, 6, 3], "heterogeneity": 0.14730238914489746, "quantization_error": 0.040415894240140915}
+{"episode_id": 194, "class_id": 6, "k_eff": 8, "foreground_patches": 133, "cluster_sizes": [57, 2, 26, 8, 11, 4, 5, 20], "heterogeneity": 0.17319011688232422, "quantization_error": 0.0827486589550972}
+{"episode_id": 195, "class_id": 39, "k_eff": 5, "foreground_patches": 23, "cluster_sizes": [11, 1, 4, 4, 3], "heterogeneity": 0.12890475988388062, "quantization_error": 0.0487767718732357}
+{"episode_id": 196, "class_id": 60, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [14, 3, 3, 12, 3, 3, 5, 5], "heterogeneity": 0.2787051200866699, "quantization_error": 0.09895285218954086}
+{"episode_id": 197, "class_id": 52, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.04368501901626587, "quantization_error": 0.04368499666452408}
+{"episode_id": 198, "class_id": 73, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [10, 1, 4], "heterogeneity": 0.029544353485107422, "quantization_error": 0.017666248604655266}
+{"episode_id": 199, "class_id": 32, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [13, 1, 1, 2], "heterogeneity": 0.06488049030303955, "quantization_error": 0.032597098499536514}
+{"episode_id": 200, "class_id": 34, "k_eff": 8, "foreground_patches": 85, "cluster_sizes": [30, 7, 10, 2, 8, 7, 20, 1], "heterogeneity": 0.1996639370918274, "quantization_error": 0.07983092218637466}
+{"episode_id": 201, "class_id": 10, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.03752559423446655, "quantization_error": 0.02614711970090866}
+{"episode_id": 202, "class_id": 73, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [11, 1, 1], "heterogeneity": 0.06397944688796997, "quantization_error": 0.043713584542274475}
+{"episode_id": 203, "class_id": 75, "k_eff": 8, "foreground_patches": 46, "cluster_sizes": [5, 2, 8, 6, 16, 2, 6, 1], "heterogeneity": 0.14490044116973877, "quantization_error": 0.0372900553047657}
+{"episode_id": 204, "class_id": 16, "k_eff": 8, "foreground_patches": 106, "cluster_sizes": [18, 5, 3, 15, 7, 5, 8, 45], "heterogeneity": 0.19658410549163818, "quantization_error": 0.10088049620389938}
+{"episode_id": 205, "class_id": 2, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [10, 1, 3], "heterogeneity": 0.1027059555053711, "quantization_error": 0.06709715723991394}
+{"episode_id": 206, "class_id": 23, "k_eff": 8, "foreground_patches": 97, "cluster_sizes": [41, 2, 5, 3, 22, 12, 4, 8], "heterogeneity": 0.19887566566467285, "quantization_error": 0.08461295813322067}
+{"episode_id": 207, "class_id": 18, "k_eff": 8, "foreground_patches": 145, "cluster_sizes": [42, 8, 5, 19, 3, 36, 31, 1], "heterogeneity": 0.17249971628189087, "quantization_error": 0.08226341009140015}
+{"episode_id": 208, "class_id": 29, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [14, 1, 5, 1, 1, 5], "heterogeneity": 0.08369231224060059, "quantization_error": 0.03816935047507286}
+{"episode_id": 209, "class_id": 78, "k_eff": 8, "foreground_patches": 61, "cluster_sizes": [10, 1, 11, 2, 3, 4, 14, 16], "heterogeneity": 0.12858301401138306, "quantization_error": 0.04500584304332733}
+{"episode_id": 210, "class_id": 51, "k_eff": 8, "foreground_patches": 137, "cluster_sizes": [83, 6, 2, 3, 8, 5, 14, 16], "heterogeneity": 0.11694920063018799, "quantization_error": 0.05484500154852867}
+{"episode_id": 211, "class_id": 52, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [9, 1, 4, 2], "heterogeneity": 0.084503173828125, "quantization_error": 0.03178337216377258}
+{"episode_id": 212, "class_id": 6, "k_eff": 8, "foreground_patches": 161, "cluster_sizes": [21, 14, 8, 16, 32, 16, 44, 10], "heterogeneity": 0.23581773042678833, "quantization_error": 0.08834929764270782}
+{"episode_id": 213, "class_id": 69, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [10, 1, 2], "heterogeneity": 0.04936540126800537, "quantization_error": 0.029661770910024643}
+{"episode_id": 214, "class_id": 62, "k_eff": 8, "foreground_patches": 502, "cluster_sizes": [124, 25, 36, 90, 66, 25, 76, 60], "heterogeneity": 0.3631213307380676, "quantization_error": 0.10663651674985886}
+{"episode_id": 215, "class_id": 28, "k_eff": 8, "foreground_patches": 81, "cluster_sizes": [12, 1, 5, 1, 32, 28, 1, 1], "heterogeneity": 0.24694931507110596, "quantization_error": 0.07784157991409302}
+{"episode_id": 216, "class_id": 13, "k_eff": 8, "foreground_patches": 74, "cluster_sizes": [37, 2, 3, 15, 1, 8, 5, 3], "heterogeneity": 0.196577250957489, "quantization_error": 0.06045641377568245}
+{"episode_id": 217, "class_id": 20, "k_eff": 8, "foreground_patches": 587, "cluster_sizes": [97, 2, 80, 12, 145, 87, 61, 103], "heterogeneity": 0.17604535818099976, "quantization_error": 0.08984953165054321}
+{"episode_id": 218, "class_id": 43, "k_eff": 8, "foreground_patches": 33, "cluster_sizes": [9, 1, 3, 4, 5, 6, 2, 3], "heterogeneity": 0.08613908290863037, "quantization_error": 0.028614582493901253}
+{"episode_id": 219, "class_id": 29, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [12, 3, 1, 2], "heterogeneity": 0.13449013233184814, "quantization_error": 0.037032146006822586}
+{"episode_id": 220, "class_id": 0, "k_eff": 8, "foreground_patches": 162, "cluster_sizes": [33, 2, 19, 40, 46, 2, 16, 4], "heterogeneity": 0.16119199991226196, "quantization_error": 0.07367661595344543}
+{"episode_id": 221, "class_id": 53, "k_eff": 8, "foreground_patches": 306, "cluster_sizes": [68, 6, 59, 40, 26, 31, 70, 6], "heterogeneity": 0.19280242919921875, "quantization_error": 0.08845477551221848}
+{"episode_id": 222, "class_id": 47, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [7, 1, 6, 2, 6, 3], "heterogeneity": 0.0640987753868103, "quantization_error": 0.017253823578357697}
+{"episode_id": 223, "class_id": 43, "k_eff": 8, "foreground_patches": 34, "cluster_sizes": [3, 3, 8, 9, 6, 2, 2, 1], "heterogeneity": 0.13405615091323853, "quantization_error": 0.025916026905179024}
+{"episode_id": 224, "class_id": 14, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [16, 1, 1, 1, 3], "heterogeneity": 0.14889562129974365, "quantization_error": 0.06899116188287735}
+{"episode_id": 225, "class_id": 7, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [9, 4, 4, 3, 2], "heterogeneity": 0.09885036945343018, "quantization_error": 0.025748049840331078}
+{"episode_id": 226, "class_id": 77, "k_eff": 8, "foreground_patches": 143, "cluster_sizes": [106, 4, 3, 2, 17, 4, 5, 2], "heterogeneity": 0.1785902976989746, "quantization_error": 0.10314936190843582}
+{"episode_id": 227, "class_id": 60, "k_eff": 7, "foreground_patches": 29, "cluster_sizes": [6, 6, 1, 1, 2, 7, 6], "heterogeneity": 0.24780327081680298, "quantization_error": 0.07609451562166214}
+{"episode_id": 228, "class_id": 2, "k_eff": 8, "foreground_patches": 373, "cluster_sizes": [68, 40, 64, 46, 37, 47, 16, 55], "heterogeneity": 0.2434152364730835, "quantization_error": 0.10369247198104858}
+{"episode_id": 229, "class_id": 24, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.029016435146331787, "quantization_error": 0.02294035814702511}
+{"episode_id": 230, "class_id": 79, "k_eff": 5, "foreground_patches": 21, "cluster_sizes": [7, 3, 7, 3, 1], "heterogeneity": 0.09212887287139893, "quantization_error": 0.028788678348064423}
+{"episode_id": 231, "class_id": 64, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [6, 5, 5, 5, 2, 2], "heterogeneity": 0.09115397930145264, "quantization_error": 0.018597671762108803}
+{"episode_id": 232, "class_id": 16, "k_eff": 8, "foreground_patches": 32, "cluster_sizes": [12, 3, 1, 3, 4, 4, 2, 3], "heterogeneity": 0.14314967393875122, "quantization_error": 0.04734078794717789}
+{"episode_id": 233, "class_id": 38, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [9, 2, 1], "heterogeneity": 0.09767460823059082, "quantization_error": 0.029989730566740036}
+{"episode_id": 234, "class_id": 4, "k_eff": 8, "foreground_patches": 220, "cluster_sizes": [45, 15, 26, 30, 14, 29, 29, 32], "heterogeneity": 0.22348755598068237, "quantization_error": 0.10173613578081131}
+{"episode_id": 235, "class_id": 76, "k_eff": 8, "foreground_patches": 47, "cluster_sizes": [7, 4, 2, 6, 4, 16, 5, 3], "heterogeneity": 0.08932048082351685, "quantization_error": 0.025342078879475594}
+{"episode_id": 236, "class_id": 79, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.024196386337280273, "quantization_error": 0.024196386337280273}
+{"episode_id": 237, "class_id": 57, "k_eff": 8, "foreground_patches": 54, "cluster_sizes": [19, 1, 8, 4, 12, 3, 2, 5], "heterogeneity": 0.1520577073097229, "quantization_error": 0.05841395631432533}
+{"episode_id": 238, "class_id": 44, "k_eff": 8, "foreground_patches": 41, "cluster_sizes": [14, 10, 1, 4, 2, 5, 2, 3], "heterogeneity": 0.17247003316879272, "quantization_error": 0.03169560432434082}
+{"episode_id": 239, "class_id": 69, "k_eff": 8, "foreground_patches": 185, "cluster_sizes": [37, 2, 16, 9, 20, 36, 51, 14], "heterogeneity": 0.21328753232955933, "quantization_error": 0.06836811453104019}
+{"episode_id": 240, "class_id": 65, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [6, 2], "heterogeneity": 0.035819411277770996, "quantization_error": 0.02438795566558838}
+{"episode_id": 241, "class_id": 30, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [10, 2, 1], "heterogeneity": 0.0736997127532959, "quantization_error": 0.032313860952854156}
+{"episode_id": 242, "class_id": 11, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [5, 5], "heterogeneity": 0.058279573917388916, "quantization_error": 0.020649034529924393}
+{"episode_id": 243, "class_id": 79, "k_eff": 1, "foreground_patches": 5, "cluster_sizes": [5], "heterogeneity": 0.11134272813796997, "quantization_error": 0.11134278029203415}
+{"episode_id": 244, "class_id": 7, "k_eff": 8, "foreground_patches": 138, "cluster_sizes": [31, 7, 24, 10, 8, 20, 23, 15], "heterogeneity": 0.28299272060394287, "quantization_error": 0.09439361095428467}
+{"episode_id": 245, "class_id": 14, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [8, 1, 3, 9, 2, 5, 2], "heterogeneity": 0.08235114812850952, "quantization_error": 0.034017641097307205}
+{"episode_id": 246, "class_id": 59, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [12, 7, 7, 5, 3, 7, 5, 2], "heterogeneity": 0.20500516891479492, "quantization_error": 0.05033815652132034}
+{"episode_id": 247, "class_id": 58, "k_eff": 8, "foreground_patches": 145, "cluster_sizes": [64, 9, 13, 5, 8, 29, 15, 2], "heterogeneity": 0.12654823064804077, "quantization_error": 0.06289488822221756}
+{"episode_id": 248, "class_id": 73, "k_eff": 8, "foreground_patches": 217, "cluster_sizes": [40, 5, 17, 29, 22, 21, 64, 19], "heterogeneity": 0.18321412801742554, "quantization_error": 0.08657301962375641}
+{"episode_id": 249, "class_id": 8, "k_eff": 8, "foreground_patches": 49, "cluster_sizes": [12, 2, 4, 7, 7, 6, 1, 10], "heterogeneity": 0.1699897050857544, "quantization_error": 0.056681666523218155}
+{"episode_id": 250, "class_id": 34, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [7, 3], "heterogeneity": 0.13716953992843628, "quantization_error": 0.09652503579854965}
+{"episode_id": 251, "class_id": 40, "k_eff": 8, "foreground_patches": 47, "cluster_sizes": [16, 3, 2, 1, 11, 2, 2, 10], "heterogeneity": 0.1194230318069458, "quantization_error": 0.040847014635801315}
+{"episode_id": 252, "class_id": 6, "k_eff": 8, "foreground_patches": 434, "cluster_sizes": [150, 30, 22, 82, 55, 8, 39, 48], "heterogeneity": 0.27540093660354614, "quantization_error": 0.13000881671905518}
+{"episode_id": 253, "class_id": 77, "k_eff": 8, "foreground_patches": 71, "cluster_sizes": [15, 1, 3, 4, 14, 12, 14, 8], "heterogeneity": 0.10742455720901489, "quantization_error": 0.047231242060661316}
+{"episode_id": 254, "class_id": 5, "k_eff": 8, "foreground_patches": 68, "cluster_sizes": [17, 5, 7, 4, 5, 11, 12, 7], "heterogeneity": 0.1876261830329895, "quantization_error": 0.08157260715961456}
+{"episode_id": 255, "class_id": 23, "k_eff": 8, "foreground_patches": 156, "cluster_sizes": [49, 19, 2, 3, 22, 37, 6, 18], "heterogeneity": 0.16849052906036377, "quantization_error": 0.07199100404977798}
+{"episode_id": 256, "class_id": 2, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [9, 2, 4], "heterogeneity": 0.06948596239089966, "quantization_error": 0.043580856174230576}
+{"episode_id": 257, "class_id": 65, "k_eff": 8, "foreground_patches": 45, "cluster_sizes": [21, 2, 1, 1, 9, 1, 3, 7], "heterogeneity": 0.13183939456939697, "quantization_error": 0.05126362666487694}
+{"episode_id": 258, "class_id": 49, "k_eff": 8, "foreground_patches": 179, "cluster_sizes": [78, 1, 25, 10, 15, 8, 40, 2], "heterogeneity": 0.14770501852035522, "quantization_error": 0.04454747214913368}
+{"episode_id": 259, "class_id": 42, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.19076097011566162, "quantization_error": 0.190760999917984}
+{"episode_id": 260, "class_id": 72, "k_eff": 8, "foreground_patches": 217, "cluster_sizes": [36, 19, 23, 4, 33, 30, 38, 34], "heterogeneity": 0.21023333072662354, "quantization_error": 0.0784168541431427}
+{"episode_id": 261, "class_id": 7, "k_eff": 8, "foreground_patches": 339, "cluster_sizes": [62, 60, 35, 61, 33, 32, 8, 48], "heterogeneity": 0.3110942244529724, "quantization_error": 0.12586383521556854}
+{"episode_id": 262, "class_id": 43, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [4, 1, 4, 4, 1, 7, 10], "heterogeneity": 0.11766713857650757, "quantization_error": 0.024248821660876274}
+{"episode_id": 263, "class_id": 37, "k_eff": 8, "foreground_patches": 170, "cluster_sizes": [46, 1, 8, 5, 1, 45, 16, 48], "heterogeneity": 0.1458684802055359, "quantization_error": 0.06772878766059875}
+{"episode_id": 264, "class_id": 51, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [5, 1, 1, 4, 11, 5], "heterogeneity": 0.0466386079788208, "quantization_error": 0.015488450415432453}
+{"episode_id": 265, "class_id": 26, "k_eff": 8, "foreground_patches": 56, "cluster_sizes": [30, 2, 1, 4, 7, 2, 4, 6], "heterogeneity": 0.07920670509338379, "quantization_error": 0.030686328187584877}
+{"episode_id": 266, "class_id": 58, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [12, 2, 1, 5, 2], "heterogeneity": 0.1268022060394287, "quantization_error": 0.05826990306377411}
+{"episode_id": 267, "class_id": 55, "k_eff": 8, "foreground_patches": 115, "cluster_sizes": [71, 2, 8, 17, 5, 5, 2, 5], "heterogeneity": 0.15272873640060425, "quantization_error": 0.05749775841832161}
+{"episode_id": 268, "class_id": 55, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [10, 2, 3, 2], "heterogeneity": 0.13810408115386963, "quantization_error": 0.06994883716106415}
+{"episode_id": 269, "class_id": 68, "k_eff": 7, "foreground_patches": 29, "cluster_sizes": [9, 1, 3, 2, 4, 7, 3], "heterogeneity": 0.05971020460128784, "quantization_error": 0.019045459106564522}
+{"episode_id": 270, "class_id": 54, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [10, 1, 2], "heterogeneity": 0.11191666126251221, "quantization_error": 0.053735267370939255}
+{"episode_id": 271, "class_id": 70, "k_eff": 8, "foreground_patches": 342, "cluster_sizes": [132, 35, 10, 5, 32, 24, 20, 84], "heterogeneity": 0.21894603967666626, "quantization_error": 0.09738810360431671}
+{"episode_id": 272, "class_id": 14, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [8, 2], "heterogeneity": 0.11042702198028564, "quantization_error": 0.05276532843708992}
+{"episode_id": 273, "class_id": 8, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [11, 2, 2], "heterogeneity": 0.138394296169281, "quantization_error": 0.07783380150794983}
+{"episode_id": 274, "class_id": 34, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [10, 1, 3], "heterogeneity": 0.123485267162323, "quantization_error": 0.06688670814037323}
+{"episode_id": 275, "class_id": 15, "k_eff": 8, "foreground_patches": 444, "cluster_sizes": [115, 8, 13, 55, 111, 68, 31, 43], "heterogeneity": 0.24664241075515747, "quantization_error": 0.11172844469547272}
+{"episode_id": 276, "class_id": 53, "k_eff": 8, "foreground_patches": 397, "cluster_sizes": [84, 12, 53, 20, 115, 33, 50, 30], "heterogeneity": 0.20083141326904297, "quantization_error": 0.0833803340792656}
+{"episode_id": 277, "class_id": 30, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [10, 2, 2, 3], "heterogeneity": 0.11889100074768066, "quantization_error": 0.05836065486073494}
+{"episode_id": 278, "class_id": 65, "k_eff": 8, "foreground_patches": 49, "cluster_sizes": [20, 8, 1, 2, 5, 3, 8, 2], "heterogeneity": 0.1794297695159912, "quantization_error": 0.04106118530035019}
+{"episode_id": 279, "class_id": 37, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [8, 1, 5, 6, 2], "heterogeneity": 0.12795734405517578, "quantization_error": 0.03724556788802147}
+{"episode_id": 280, "class_id": 42, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [10, 1, 5, 2], "heterogeneity": 0.08751362562179565, "quantization_error": 0.040520913898944855}
+{"episode_id": 281, "class_id": 26, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.18616652488708496, "quantization_error": 0.18616649508476257}
+{"episode_id": 282, "class_id": 75, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [13, 2, 2, 4, 3, 3], "heterogeneity": 0.14552241563796997, "quantization_error": 0.04274706542491913}
+{"episode_id": 283, "class_id": 35, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [15, 1, 1, 5, 2, 3], "heterogeneity": 0.08520287275314331, "quantization_error": 0.025676248595118523}
+{"episode_id": 284, "class_id": 7, "k_eff": 8, "foreground_patches": 173, "cluster_sizes": [71, 4, 14, 27, 27, 12, 17, 1], "heterogeneity": 0.2592265009880066, "quantization_error": 0.11357811093330383}
+{"episode_id": 285, "class_id": 45, "k_eff": 8, "foreground_patches": 131, "cluster_sizes": [21, 2, 4, 17, 21, 50, 14, 2], "heterogeneity": 0.16577661037445068, "quantization_error": 0.04644054174423218}
+{"episode_id": 286, "class_id": 33, "k_eff": 8, "foreground_patches": 57, "cluster_sizes": [38, 1, 5, 1, 1, 6, 1, 4], "heterogeneity": 0.09246832132339478, "quantization_error": 0.04988295957446098}
+{"episode_id": 287, "class_id": 78, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [10, 3, 3, 1, 3, 7, 4], "heterogeneity": 0.12382763624191284, "quantization_error": 0.033574335277080536}
+{"episode_id": 288, "class_id": 49, "k_eff": 8, "foreground_patches": 179, "cluster_sizes": [78, 1, 25, 10, 15, 8, 40, 2], "heterogeneity": 0.14770501852035522, "quantization_error": 0.04454747214913368}
+{"episode_id": 289, "class_id": 77, "k_eff": 8, "foreground_patches": 78, "cluster_sizes": [23, 3, 2, 16, 1, 8, 17, 8], "heterogeneity": 0.15794605016708374, "quantization_error": 0.05976489931344986}
+{"episode_id": 290, "class_id": 26, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [8, 1, 3], "heterogeneity": 0.13504189252853394, "quantization_error": 0.05742305517196655}
+{"episode_id": 291, "class_id": 49, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [6, 4], "heterogeneity": 0.02592092752456665, "quantization_error": 0.014244496822357178}
+{"episode_id": 292, "class_id": 62, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [15, 1, 2, 1], "heterogeneity": 0.10559123754501343, "quantization_error": 0.05675800144672394}
+{"episode_id": 293, "class_id": 63, "k_eff": 8, "foreground_patches": 165, "cluster_sizes": [47, 7, 2, 18, 24, 27, 19, 21], "heterogeneity": 0.10703468322753906, "quantization_error": 0.044183071702718735}
+{"episode_id": 294, "class_id": 1, "k_eff": 8, "foreground_patches": 43, "cluster_sizes": [17, 1, 7, 4, 5, 1, 7, 1], "heterogeneity": 0.09623479843139648, "quantization_error": 0.038053181022405624}
+{"episode_id": 295, "class_id": 24, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [10, 4, 1], "heterogeneity": 0.09274309873580933, "quantization_error": 0.04758131876587868}
+{"episode_id": 296, "class_id": 42, "k_eff": 8, "foreground_patches": 33, "cluster_sizes": [14, 6, 1, 1, 3, 3, 2, 3], "heterogeneity": 0.1651310920715332, "quantization_error": 0.033689405769109726}
+{"episode_id": 297, "class_id": 68, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [10, 3, 2, 3, 3, 2, 5], "heterogeneity": 0.09378445148468018, "quantization_error": 0.026648633182048798}
+{"episode_id": 298, "class_id": 43, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [10, 5, 3, 1], "heterogeneity": 0.10521489381790161, "quantization_error": 0.032558076083660126}
+{"episode_id": 299, "class_id": 25, "k_eff": 8, "foreground_patches": 97, "cluster_sizes": [40, 2, 1, 1, 2, 17, 4, 30], "heterogeneity": 0.06977146863937378, "quantization_error": 0.034478772431612015}
+{"episode_id": 300, "class_id": 74, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.04851919412612915, "quantization_error": 0.04851921275258064}
+{"episode_id": 301, "class_id": 70, "k_eff": 8, "foreground_patches": 273, "cluster_sizes": [100, 2, 51, 7, 33, 16, 44, 20], "heterogeneity": 0.21073198318481445, "quantization_error": 0.09905724972486496}
+{"episode_id": 302, "class_id": 26, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [15, 1, 2, 3, 3, 2, 2], "heterogeneity": 0.23874789476394653, "quantization_error": 0.05413520336151123}
+{"episode_id": 303, "class_id": 48, "k_eff": 8, "foreground_patches": 471, "cluster_sizes": [93, 29, 54, 52, 113, 2, 57, 71], "heterogeneity": 0.25816595554351807, "quantization_error": 0.09959210455417633}
+{"episode_id": 304, "class_id": 8, "k_eff": 8, "foreground_patches": 314, "cluster_sizes": [83, 3, 44, 4, 21, 27, 68, 64], "heterogeneity": 0.17571818828582764, "quantization_error": 0.08286146074533463}
+{"episode_id": 305, "class_id": 56, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [5, 3], "heterogeneity": 0.2055799961090088, "quantization_error": 0.13866867125034332}
+{"episode_id": 306, "class_id": 9, "k_eff": 8, "foreground_patches": 35, "cluster_sizes": [15, 1, 5, 1, 1, 4, 2, 6], "heterogeneity": 0.09471839666366577, "quantization_error": 0.023839769884943962}
+{"episode_id": 307, "class_id": 3, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [7, 2, 4], "heterogeneity": 0.09268838167190552, "quantization_error": 0.038701191544532776}
+{"episode_id": 308, "class_id": 72, "k_eff": 8, "foreground_patches": 762, "cluster_sizes": [303, 21, 84, 117, 40, 21, 106, 70], "heterogeneity": 0.23046672344207764, "quantization_error": 0.10075434297323227}
+{"episode_id": 309, "class_id": 37, "k_eff": 8, "foreground_patches": 68, "cluster_sizes": [17, 1, 7, 1, 1, 20, 17, 4], "heterogeneity": 0.09450137615203857, "quantization_error": 0.03725060448050499}
+{"episode_id": 310, "class_id": 78, "k_eff": 8, "foreground_patches": 84, "cluster_sizes": [45, 6, 4, 4, 10, 6, 4, 5], "heterogeneity": 0.1538441777229309, "quantization_error": 0.0565258227288723}
+{"episode_id": 311, "class_id": 47, "k_eff": 8, "foreground_patches": 325, "cluster_sizes": [117, 2, 20, 2, 24, 29, 30, 101], "heterogeneity": 0.1154106855392456, "quantization_error": 0.06504364311695099}
+{"episode_id": 312, "class_id": 27, "k_eff": 8, "foreground_patches": 158, "cluster_sizes": [86, 3, 3, 4, 7, 32, 6, 17], "heterogeneity": 0.10269951820373535, "quantization_error": 0.05800143629312515}
+{"episode_id": 313, "class_id": 73, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [9, 1, 6, 1, 3, 5, 6], "heterogeneity": 0.16815733909606934, "quantization_error": 0.05500444024801254}
+{"episode_id": 314, "class_id": 36, "k_eff": 8, "foreground_patches": 53, "cluster_sizes": [20, 1, 1, 7, 1, 4, 2, 17], "heterogeneity": 0.0998009443283081, "quantization_error": 0.03949591889977455}
+{"episode_id": 315, "class_id": 61, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.07436633110046387, "quantization_error": 0.05501615256071091}
+{"episode_id": 316, "class_id": 48, "k_eff": 8, "foreground_patches": 239, "cluster_sizes": [41, 15, 16, 10, 19, 53, 71, 14], "heterogeneity": 0.18723446130752563, "quantization_error": 0.06877736002206802}
+{"episode_id": 317, "class_id": 46, "k_eff": 8, "foreground_patches": 118, "cluster_sizes": [27, 1, 1, 3, 22, 20, 27, 17], "heterogeneity": 0.056657254695892334, "quantization_error": 0.0267568901181221}
+{"episode_id": 318, "class_id": 7, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [7, 3, 4], "heterogeneity": 0.1311129927635193, "quantization_error": 0.07587800174951553}
+{"episode_id": 319, "class_id": 43, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [9, 2], "heterogeneity": 0.061456263065338135, "quantization_error": 0.03571270406246185}
+{"episode_id": 320, "class_id": 71, "k_eff": 8, "foreground_patches": 78, "cluster_sizes": [35, 5, 3, 6, 1, 8, 12, 8], "heterogeneity": 0.0848354697227478, "quantization_error": 0.03901476040482521}
+{"episode_id": 321, "class_id": 22, "k_eff": 8, "foreground_patches": 421, "cluster_sizes": [93, 26, 83, 4, 69, 53, 50, 43], "heterogeneity": 0.20897775888442993, "quantization_error": 0.09846176207065582}
+{"episode_id": 322, "class_id": 70, "k_eff": 8, "foreground_patches": 140, "cluster_sizes": [89, 1, 1, 17, 1, 3, 24, 4], "heterogeneity": 0.11755090951919556, "quantization_error": 0.05564695969223976}
+{"episode_id": 323, "class_id": 7, "k_eff": 8, "foreground_patches": 47, "cluster_sizes": [8, 2, 3, 4, 9, 1, 11, 9], "heterogeneity": 0.23105430603027344, "quantization_error": 0.0684923455119133}
+{"episode_id": 324, "class_id": 39, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [9, 2], "heterogeneity": 0.17510956525802612, "quantization_error": 0.09821107238531113}
+{"episode_id": 325, "class_id": 23, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [15, 2, 1, 3, 2, 3, 5], "heterogeneity": 0.16935473680496216, "quantization_error": 0.0639481395483017}
+{"episode_id": 326, "class_id": 27, "k_eff": 8, "foreground_patches": 94, "cluster_sizes": [22, 2, 15, 1, 11, 23, 7, 13], "heterogeneity": 0.06785404682159424, "quantization_error": 0.029437672346830368}
+{"episode_id": 327, "class_id": 37, "k_eff": 6, "foreground_patches": 24, "cluster_sizes": [14, 1, 1, 1, 5, 2], "heterogeneity": 0.1198846697807312, "quantization_error": 0.04382427781820297}
+{"episode_id": 328, "class_id": 56, "k_eff": 8, "foreground_patches": 516, "cluster_sizes": [284, 31, 75, 6, 23, 52, 17, 28], "heterogeneity": 0.3147237300872803, "quantization_error": 0.1192902997136116}
+{"episode_id": 329, "class_id": 77, "k_eff": 8, "foreground_patches": 469, "cluster_sizes": [175, 44, 9, 37, 101, 28, 32, 43], "heterogeneity": 0.21506690979003906, "quantization_error": 0.09201262891292572}
+{"episode_id": 330, "class_id": 0, "k_eff": 8, "foreground_patches": 81, "cluster_sizes": [27, 2, 6, 15, 3, 3, 6, 19], "heterogeneity": 0.19299083948135376, "quantization_error": 0.06986481696367264}
+{"episode_id": 331, "class_id": 63, "k_eff": 8, "foreground_patches": 252, "cluster_sizes": [108, 1, 19, 37, 27, 14, 26, 20], "heterogeneity": 0.15354132652282715, "quantization_error": 0.0487319678068161}
+{"episode_id": 332, "class_id": 26, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.08228570222854614, "quantization_error": 0.054228730499744415}
+{"episode_id": 333, "class_id": 18, "k_eff": 8, "foreground_patches": 40, "cluster_sizes": [22, 3, 1, 2, 2, 1, 3, 6], "heterogeneity": 0.18194234371185303, "quantization_error": 0.05791270732879639}
+{"episode_id": 334, "class_id": 73, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [10, 1], "heterogeneity": 0.024740874767303467, "quantization_error": 0.017183450981974602}
+{"episode_id": 335, "class_id": 26, "k_eff": 8, "foreground_patches": 57, "cluster_sizes": [42, 1, 1, 3, 2, 1, 4, 3], "heterogeneity": 0.13243669271469116, "quantization_error": 0.05163423717021942}
+{"episode_id": 336, "class_id": 69, "k_eff": 8, "foreground_patches": 120, "cluster_sizes": [22, 6, 4, 18, 18, 16, 10, 26], "heterogeneity": 0.2015032172203064, "quantization_error": 0.05849695950746536}
+{"episode_id": 337, "class_id": 19, "k_eff": 8, "foreground_patches": 42, "cluster_sizes": [9, 1, 2, 7, 8, 2, 1, 12], "heterogeneity": 0.130820631980896, "quantization_error": 0.040862396359443665}
+{"episode_id": 338, "class_id": 50, "k_eff": 8, "foreground_patches": 110, "cluster_sizes": [64, 1, 27, 2, 4, 1, 6, 5], "heterogeneity": 0.11110895872116089, "quantization_error": 0.04196740686893463}
+{"episode_id": 339, "class_id": 10, "k_eff": 8, "foreground_patches": 51, "cluster_sizes": [20, 1, 1, 6, 13, 1, 5, 4], "heterogeneity": 0.08742088079452515, "quantization_error": 0.03016619384288788}
+{"episode_id": 340, "class_id": 20, "k_eff": 8, "foreground_patches": 339, "cluster_sizes": [65, 4, 60, 3, 41, 26, 87, 53], "heterogeneity": 0.20539098978042603, "quantization_error": 0.0958055704832077}
+{"episode_id": 341, "class_id": 6, "k_eff": 8, "foreground_patches": 361, "cluster_sizes": [62, 25, 38, 40, 58, 13, 35, 90], "heterogeneity": 0.24169176816940308, "quantization_error": 0.09615084528923035}
+{"episode_id": 342, "class_id": 4, "k_eff": 8, "foreground_patches": 72, "cluster_sizes": [12, 11, 5, 11, 11, 17, 3, 2], "heterogeneity": 0.20590025186538696, "quantization_error": 0.0692860558629036}
+{"episode_id": 343, "class_id": 64, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [9, 1, 2], "heterogeneity": 0.043282389640808105, "quantization_error": 0.020467668771743774}
+{"episode_id": 344, "class_id": 66, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.03886234760284424, "quantization_error": 0.038862328976392746}
+{"episode_id": 345, "class_id": 45, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [7, 2, 3], "heterogeneity": 0.18857604265213013, "quantization_error": 0.09844428300857544}
+{"episode_id": 346, "class_id": 22, "k_eff": 8, "foreground_patches": 300, "cluster_sizes": [76, 8, 72, 22, 38, 7, 21, 56], "heterogeneity": 0.18011879920959473, "quantization_error": 0.08149634301662445}
+{"episode_id": 347, "class_id": 20, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [9, 2], "heterogeneity": 0.10302722454071045, "quantization_error": 0.07133790850639343}
+{"episode_id": 348, "class_id": 3, "k_eff": 8, "foreground_patches": 175, "cluster_sizes": [69, 3, 7, 45, 7, 7, 22, 15], "heterogeneity": 0.22655808925628662, "quantization_error": 0.12165157496929169}
+{"episode_id": 349, "class_id": 31, "k_eff": 8, "foreground_patches": 40, "cluster_sizes": [9, 1, 9, 1, 2, 2, 13, 3], "heterogeneity": 0.1411195993423462, "quantization_error": 0.047183454036712646}
+{"episode_id": 350, "class_id": 25, "k_eff": 8, "foreground_patches": 102, "cluster_sizes": [31, 3, 2, 2, 14, 17, 31, 2], "heterogeneity": 0.10427820682525635, "quantization_error": 0.040752846747636795}
+{"episode_id": 351, "class_id": 34, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [7, 3], "heterogeneity": 0.09293150901794434, "quantization_error": 0.06003141030669212}
+{"episode_id": 352, "class_id": 9, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.055281758308410645, "quantization_error": 0.03895719349384308}
+{"episode_id": 353, "class_id": 4, "k_eff": 8, "foreground_patches": 248, "cluster_sizes": [70, 4, 6, 20, 18, 80, 42, 8], "heterogeneity": 0.19621819257736206, "quantization_error": 0.08712362498044968}
+{"episode_id": 354, "class_id": 37, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [7, 3], "heterogeneity": 0.07696336507797241, "quantization_error": 0.055081214755773544}
+{"episode_id": 355, "class_id": 50, "k_eff": 8, "foreground_patches": 217, "cluster_sizes": [86, 11, 2, 20, 2, 4, 28, 64], "heterogeneity": 0.1169094443321228, "quantization_error": 0.06349772214889526}
+{"episode_id": 356, "class_id": 15, "k_eff": 8, "foreground_patches": 136, "cluster_sizes": [27, 2, 7, 16, 19, 10, 32, 23], "heterogeneity": 0.23007428646087646, "quantization_error": 0.1041007936000824}
+{"episode_id": 357, "class_id": 1, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [8, 2], "heterogeneity": 0.1101650595664978, "quantization_error": 0.07297598570585251}
+{"episode_id": 358, "class_id": 63, "k_eff": 8, "foreground_patches": 163, "cluster_sizes": [111, 4, 4, 2, 4, 11, 17, 10], "heterogeneity": 0.14190047979354858, "quantization_error": 0.06015002727508545}
+{"episode_id": 359, "class_id": 54, "k_eff": 8, "foreground_patches": 310, "cluster_sizes": [47, 13, 10, 51, 49, 50, 44, 46], "heterogeneity": 0.1867874264717102, "quantization_error": 0.08151927590370178}
+{"episode_id": 360, "class_id": 42, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [8, 2, 3], "heterogeneity": 0.09489941596984863, "quantization_error": 0.026106175035238266}
+{"episode_id": 361, "class_id": 37, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [11, 2, 2, 4], "heterogeneity": 0.1763395071029663, "quantization_error": 0.06745557487010956}
+{"episode_id": 362, "class_id": 56, "k_eff": 8, "foreground_patches": 70, "cluster_sizes": [10, 2, 15, 2, 21, 5, 6, 9], "heterogeneity": 0.15925490856170654, "quantization_error": 0.04177327826619148}
+{"episode_id": 363, "class_id": 1, "k_eff": 8, "foreground_patches": 58, "cluster_sizes": [22, 1, 4, 2, 2, 5, 20, 2], "heterogeneity": 0.16696858406066895, "quantization_error": 0.07549645751714706}
+{"episode_id": 364, "class_id": 7, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [6, 4], "heterogeneity": 0.1047092080116272, "quantization_error": 0.061691176146268845}
+{"episode_id": 365, "class_id": 18, "k_eff": 8, "foreground_patches": 148, "cluster_sizes": [66, 7, 1, 6, 24, 2, 25, 17], "heterogeneity": 0.16682690382003784, "quantization_error": 0.08453921973705292}
+{"episode_id": 366, "class_id": 28, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [5, 1, 2, 2, 11, 4, 7, 7], "heterogeneity": 0.10179418325424194, "quantization_error": 0.03881937637925148}
+{"episode_id": 367, "class_id": 12, "k_eff": 8, "foreground_patches": 267, "cluster_sizes": [83, 18, 4, 11, 19, 41, 12, 79], "heterogeneity": 0.13573765754699707, "quantization_error": 0.05475429445505142}
+{"episode_id": 368, "class_id": 39, "k_eff": 8, "foreground_patches": 438, "cluster_sizes": [44, 73, 64, 102, 67, 20, 34, 34], "heterogeneity": 0.28696465492248535, "quantization_error": 0.1075081005692482}
+{"episode_id": 369, "class_id": 33, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [9, 3, 2], "heterogeneity": 0.039279043674468994, "quantization_error": 0.02368302084505558}
+{"episode_id": 370, "class_id": 48, "k_eff": 5, "foreground_patches": 21, "cluster_sizes": [10, 2, 2, 4, 3], "heterogeneity": 0.17109811305999756, "quantization_error": 0.04966333881020546}
+{"episode_id": 371, "class_id": 50, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [15, 1, 1, 2, 1, 7, 1], "heterogeneity": 0.042464256286621094, "quantization_error": 0.014037484303116798}
+{"episode_id": 372, "class_id": 12, "k_eff": 8, "foreground_patches": 37, "cluster_sizes": [17, 1, 3, 2, 3, 9, 1, 1], "heterogeneity": 0.06537789106369019, "quantization_error": 0.022573569789528847}
+{"episode_id": 373, "class_id": 48, "k_eff": 8, "foreground_patches": 245, "cluster_sizes": [153, 2, 2, 51, 4, 9, 9, 15], "heterogeneity": 0.1952587366104126, "quantization_error": 0.07388154417276382}
+{"episode_id": 374, "class_id": 79, "k_eff": 8, "foreground_patches": 56, "cluster_sizes": [18, 1, 5, 11, 5, 12, 1, 3], "heterogeneity": 0.18422281742095947, "quantization_error": 0.0475778765976429}
+{"episode_id": 375, "class_id": 38, "k_eff": 8, "foreground_patches": 82, "cluster_sizes": [36, 1, 6, 3, 19, 7, 7, 3], "heterogeneity": 0.15475136041641235, "quantization_error": 0.06903930008411407}
+{"episode_id": 376, "class_id": 41, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [5, 3], "heterogeneity": 0.12907016277313232, "quantization_error": 0.032250046730041504}
+{"episode_id": 377, "class_id": 65, "k_eff": 8, "foreground_patches": 254, "cluster_sizes": [51, 33, 22, 15, 42, 16, 32, 43], "heterogeneity": 0.26565229892730713, "quantization_error": 0.10681548714637756}
+{"episode_id": 378, "class_id": 20, "k_eff": 8, "foreground_patches": 230, "cluster_sizes": [60, 44, 16, 12, 24, 28, 7, 39], "heterogeneity": 0.18782180547714233, "quantization_error": 0.0809972956776619}
+{"episode_id": 379, "class_id": 14, "k_eff": 8, "foreground_patches": 181, "cluster_sizes": [43, 4, 11, 17, 30, 38, 26, 12], "heterogeneity": 0.26865971088409424, "quantization_error": 0.09660305827856064}
+{"episode_id": 380, "class_id": 63, "k_eff": 8, "foreground_patches": 159, "cluster_sizes": [99, 8, 11, 5, 2, 9, 14, 11], "heterogeneity": 0.1900821328163147, "quantization_error": 0.06326516717672348}
+{"episode_id": 381, "class_id": 31, "k_eff": 8, "foreground_patches": 55, "cluster_sizes": [19, 2, 2, 1, 10, 6, 4, 11], "heterogeneity": 0.1165536642074585, "quantization_error": 0.04475029185414314}
+{"episode_id": 382, "class_id": 39, "k_eff": 8, "foreground_patches": 49, "cluster_sizes": [14, 2, 4, 6, 4, 11, 5, 3], "heterogeneity": 0.26714348793029785, "quantization_error": 0.10858340561389923}
+{"episode_id": 383, "class_id": 20, "k_eff": 8, "foreground_patches": 440, "cluster_sizes": [133, 15, 24, 93, 75, 14, 80, 6], "heterogeneity": 0.18401169776916504, "quantization_error": 0.09217263758182526}
+{"episode_id": 384, "class_id": 74, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [8, 3, 3, 3], "heterogeneity": 0.04823821783065796, "quantization_error": 0.02525203675031662}
+{"episode_id": 385, "class_id": 48, "k_eff": 8, "foreground_patches": 101, "cluster_sizes": [25, 2, 16, 18, 5, 8, 4, 23], "heterogeneity": 0.16491299867630005, "quantization_error": 0.061889126896858215}
+{"episode_id": 386, "class_id": 37, "k_eff": 8, "foreground_patches": 196, "cluster_sizes": [72, 4, 1, 4, 17, 28, 46, 24], "heterogeneity": 0.09149342775344849, "quantization_error": 0.05255085602402687}
+{"episode_id": 387, "class_id": 63, "k_eff": 7, "foreground_patches": 29, "cluster_sizes": [9, 1, 4, 1, 9, 3, 2], "heterogeneity": 0.1206396222114563, "quantization_error": 0.02752223052084446}
+{"episode_id": 388, "class_id": 16, "k_eff": 8, "foreground_patches": 57, "cluster_sizes": [29, 4, 3, 4, 3, 3, 3, 8], "heterogeneity": 0.20306915044784546, "quantization_error": 0.10955003648996353}
+{"episode_id": 389, "class_id": 48, "k_eff": 8, "foreground_patches": 104, "cluster_sizes": [41, 1, 3, 8, 2, 3, 14, 32], "heterogeneity": 0.23430615663528442, "quantization_error": 0.08712887763977051}
+{"episode_id": 390, "class_id": 22, "k_eff": 8, "foreground_patches": 251, "cluster_sizes": [61, 8, 45, 19, 31, 4, 62, 21], "heterogeneity": 0.19492393732070923, "quantization_error": 0.08739709109067917}
+{"episode_id": 391, "class_id": 45, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [8, 3, 2, 3], "heterogeneity": 0.1370527744293213, "quantization_error": 0.06934940814971924}
+{"episode_id": 392, "class_id": 29, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [5, 5, 4], "heterogeneity": 0.07217532396316528, "quantization_error": 0.022683652117848396}
+{"episode_id": 393, "class_id": 61, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [6, 2, 6, 5], "heterogeneity": 0.14525336027145386, "quantization_error": 0.047924790531396866}
+{"episode_id": 394, "class_id": 29, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [7, 2], "heterogeneity": 0.030032753944396973, "quantization_error": 0.022947655990719795}
+{"episode_id": 395, "class_id": 31, "k_eff": 8, "foreground_patches": 34, "cluster_sizes": [9, 2, 1, 5, 4, 2, 7, 4], "heterogeneity": 0.08222818374633789, "quantization_error": 0.02425008825957775}
+{"episode_id": 396, "class_id": 60, "k_eff": 8, "foreground_patches": 72, "cluster_sizes": [18, 3, 1, 5, 16, 16, 9, 4], "heterogeneity": 0.1761094331741333, "quantization_error": 0.061944007873535156}
+{"episode_id": 397, "class_id": 2, "k_eff": 8, "foreground_patches": 365, "cluster_sizes": [149, 6, 33, 8, 13, 112, 36, 8], "heterogeneity": 0.2164599895477295, "quantization_error": 0.10573878884315491}
+{"episode_id": 398, "class_id": 57, "k_eff": 8, "foreground_patches": 45, "cluster_sizes": [17, 4, 1, 8, 7, 3, 2, 3], "heterogeneity": 0.16230547428131104, "quantization_error": 0.0414573960006237}
+{"episode_id": 399, "class_id": 16, "k_eff": 8, "foreground_patches": 205, "cluster_sizes": [40, 31, 16, 17, 26, 14, 39, 22], "heterogeneity": 0.34472477436065674, "quantization_error": 0.11189106106758118}
+{"episode_id": 400, "class_id": 21, "k_eff": 8, "foreground_patches": 145, "cluster_sizes": [19, 17, 8, 19, 13, 26, 27, 16], "heterogeneity": 0.16642284393310547, "quantization_error": 0.05844426527619362}
+{"episode_id": 401, "class_id": 43, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [10, 2, 1], "heterogeneity": 0.046007513999938965, "quantization_error": 0.026489749550819397}
+{"episode_id": 402, "class_id": 48, "k_eff": 8, "foreground_patches": 286, "cluster_sizes": [119, 3, 7, 48, 21, 4, 46, 38], "heterogeneity": 0.20586246252059937, "quantization_error": 0.10724211484193802}
+{"episode_id": 403, "class_id": 24, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [7, 3, 2], "heterogeneity": 0.18264663219451904, "quantization_error": 0.029524177312850952}
+{"episode_id": 404, "class_id": 6, "k_eff": 8, "foreground_patches": 160, "cluster_sizes": [12, 10, 24, 24, 15, 29, 17, 29], "heterogeneity": 0.2187187671661377, "quantization_error": 0.1009632870554924}
+{"episode_id": 405, "class_id": 70, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [10, 1], "heterogeneity": 0.09345179796218872, "quantization_error": 0.06444025039672852}
+{"episode_id": 406, "class_id": 4, "k_eff": 8, "foreground_patches": 680, "cluster_sizes": [414, 2, 49, 45, 101, 31, 7, 31], "heterogeneity": 0.24751341342926025, "quantization_error": 0.10680487006902695}
+{"episode_id": 407, "class_id": 7, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [11, 2, 2, 4, 1], "heterogeneity": 0.1275038719177246, "quantization_error": 0.037400417029857635}
+{"episode_id": 408, "class_id": 46, "k_eff": 8, "foreground_patches": 297, "cluster_sizes": [108, 6, 7, 6, 29, 66, 1, 74], "heterogeneity": 0.07954585552215576, "quantization_error": 0.054500628262758255}
+{"episode_id": 409, "class_id": 67, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [9, 1, 4], "heterogeneity": 0.0900530219078064, "quantization_error": 0.03990481048822403}
+{"episode_id": 410, "class_id": 53, "k_eff": 8, "foreground_patches": 66, "cluster_sizes": [20, 1, 5, 3, 4, 1, 30, 2], "heterogeneity": 0.1474825143814087, "quantization_error": 0.04725862294435501}
+{"episode_id": 411, "class_id": 41, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [5, 3], "heterogeneity": 0.06735259294509888, "quantization_error": 0.035969801247119904}
+{"episode_id": 412, "class_id": 72, "k_eff": 8, "foreground_patches": 445, "cluster_sizes": [92, 10, 14, 49, 42, 35, 149, 54], "heterogeneity": 0.21411514282226562, "quantization_error": 0.10182113200426102}
+{"episode_id": 413, "class_id": 53, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [8, 1, 2, 5, 5, 5], "heterogeneity": 0.07138800621032715, "quantization_error": 0.024961505085229874}
+{"episode_id": 414, "class_id": 5, "k_eff": 8, "foreground_patches": 445, "cluster_sizes": [100, 38, 39, 23, 100, 26, 49, 70], "heterogeneity": 0.30429381132125854, "quantization_error": 0.150170236825943}
+{"episode_id": 415, "class_id": 13, "k_eff": 8, "foreground_patches": 118, "cluster_sizes": [48, 2, 6, 5, 1, 17, 13, 26], "heterogeneity": 0.13091617822647095, "quantization_error": 0.05711233988404274}
+{"episode_id": 416, "class_id": 43, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [8, 7, 1, 1], "heterogeneity": 0.14207667112350464, "quantization_error": 0.051366161555051804}
+{"episode_id": 417, "class_id": 2, "k_eff": 8, "foreground_patches": 115, "cluster_sizes": [21, 3, 24, 26, 13, 3, 11, 14], "heterogeneity": 0.21115785837173462, "quantization_error": 0.09594239294528961}
+{"episode_id": 418, "class_id": 37, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [9, 3, 3, 3], "heterogeneity": 0.17442435026168823, "quantization_error": 0.05979659780859947}
+{"episode_id": 419, "class_id": 78, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [9, 1, 2], "heterogeneity": 0.06626677513122559, "quantization_error": 0.03762593865394592}
+{"episode_id": 420, "class_id": 74, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [7, 6, 2], "heterogeneity": 0.06198585033416748, "quantization_error": 0.03865773603320122}
+{"episode_id": 421, "class_id": 27, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [6, 4], "heterogeneity": 0.04143399000167847, "quantization_error": 0.024077797308564186}
+{"episode_id": 422, "class_id": 43, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [6, 2, 4, 7, 1], "heterogeneity": 0.10545819997787476, "quantization_error": 0.030396778136491776}
+{"episode_id": 423, "class_id": 32, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [8, 2], "heterogeneity": 0.04580974578857422, "quantization_error": 0.030462486669421196}
+{"episode_id": 424, "class_id": 74, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.048188626766204834, "quantization_error": 0.04818863794207573}
+{"episode_id": 425, "class_id": 5, "k_eff": 8, "foreground_patches": 568, "cluster_sizes": [131, 32, 59, 56, 62, 64, 54, 110], "heterogeneity": 0.305131733417511, "quantization_error": 0.15441717207431793}
+{"episode_id": 426, "class_id": 69, "k_eff": 8, "foreground_patches": 114, "cluster_sizes": [15, 3, 17, 3, 19, 21, 14, 22], "heterogeneity": 0.13140332698822021, "quantization_error": 0.04869527742266655}
+{"episode_id": 427, "class_id": 45, "k_eff": 1, "foreground_patches": 5, "cluster_sizes": [5], "heterogeneity": 0.08167946338653564, "quantization_error": 0.08167948573827744}
+{"episode_id": 428, "class_id": 24, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [13, 1, 1], "heterogeneity": 0.04603773355484009, "quantization_error": 0.027820779010653496}
+{"episode_id": 429, "class_id": 0, "k_eff": 8, "foreground_patches": 128, "cluster_sizes": [34, 4, 3, 2, 2, 48, 14, 21], "heterogeneity": 0.24052411317825317, "quantization_error": 0.08359470963478088}
+{"episode_id": 430, "class_id": 72, "k_eff": 8, "foreground_patches": 51, "cluster_sizes": [11, 3, 4, 2, 19, 2, 9, 1], "heterogeneity": 0.12591880559921265, "quantization_error": 0.04848453402519226}
+{"episode_id": 431, "class_id": 37, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [4, 4], "heterogeneity": 0.11706417798995972, "quantization_error": 0.07599865645170212}
+{"episode_id": 432, "class_id": 37, "k_eff": 8, "foreground_patches": 54, "cluster_sizes": [19, 4, 1, 2, 8, 5, 7, 8], "heterogeneity": 0.11649739742279053, "quantization_error": 0.046372536569833755}
+{"episode_id": 433, "class_id": 55, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [8, 2, 1, 4, 4, 6], "heterogeneity": 0.16425901651382446, "quantization_error": 0.0498507022857666}
+{"episode_id": 434, "class_id": 70, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [11, 1, 1], "heterogeneity": 0.060938477516174316, "quantization_error": 0.03649154305458069}
+{"episode_id": 435, "class_id": 45, "k_eff": 8, "foreground_patches": 43, "cluster_sizes": [9, 1, 1, 1, 5, 15, 10, 1], "heterogeneity": 0.0983625054359436, "quantization_error": 0.03648598864674568}
+{"episode_id": 436, "class_id": 0, "k_eff": 8, "foreground_patches": 161, "cluster_sizes": [31, 12, 14, 9, 6, 15, 33, 41], "heterogeneity": 0.3387433886528015, "quantization_error": 0.14520268142223358}
+{"episode_id": 437, "class_id": 37, "k_eff": 8, "foreground_patches": 93, "cluster_sizes": [34, 2, 1, 10, 8, 4, 29, 5], "heterogeneity": 0.09360724687576294, "quantization_error": 0.04358877241611481}
+{"episode_id": 438, "class_id": 51, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [9, 1, 1, 1, 10, 2, 9, 6], "heterogeneity": 0.04905658960342407, "quantization_error": 0.018922654911875725}
+{"episode_id": 439, "class_id": 14, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [14, 1, 4, 1, 2], "heterogeneity": 0.1370561718940735, "quantization_error": 0.08082964271306992}
+{"episode_id": 440, "class_id": 25, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [19, 1, 1, 2, 1, 1, 6], "heterogeneity": 0.14359712600708008, "quantization_error": 0.06424134224653244}
+{"episode_id": 441, "class_id": 52, "k_eff": 8, "foreground_patches": 140, "cluster_sizes": [55, 6, 24, 1, 14, 17, 4, 19], "heterogeneity": 0.2235419750213623, "quantization_error": 0.08935613930225372}
+{"episode_id": 442, "class_id": 76, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [6, 2], "heterogeneity": 0.11154311895370483, "quantization_error": 0.05679992586374283}
+{"episode_id": 443, "class_id": 28, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [16, 4, 1, 4, 5, 4, 2, 3], "heterogeneity": 0.09508240222930908, "quantization_error": 0.04331357777118683}
+{"episode_id": 444, "class_id": 59, "k_eff": 8, "foreground_patches": 97, "cluster_sizes": [69, 3, 2, 1, 5, 2, 5, 10], "heterogeneity": 0.15215933322906494, "quantization_error": 0.08539647608995438}
+{"episode_id": 445, "class_id": 14, "k_eff": 8, "foreground_patches": 54, "cluster_sizes": [7, 2, 5, 5, 9, 5, 13, 8], "heterogeneity": 0.29220932722091675, "quantization_error": 0.06988150626420975}
+{"episode_id": 446, "class_id": 29, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [10, 1, 8, 4, 3, 1], "heterogeneity": 0.0807344913482666, "quantization_error": 0.031493742018938065}
+{"episode_id": 447, "class_id": 12, "k_eff": 8, "foreground_patches": 78, "cluster_sizes": [27, 1, 2, 2, 20, 14, 6, 6], "heterogeneity": 0.14889085292816162, "quantization_error": 0.06210003048181534}
+{"episode_id": 448, "class_id": 28, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.06241577863693237, "quantization_error": 0.03891732916235924}
+{"episode_id": 449, "class_id": 3, "k_eff": 7, "foreground_patches": 29, "cluster_sizes": [14, 1, 3, 2, 5, 1, 3], "heterogeneity": 0.11240684986114502, "quantization_error": 0.04854375869035721}
+{"episode_id": 450, "class_id": 79, "k_eff": 1, "foreground_patches": 5, "cluster_sizes": [5], "heterogeneity": 0.04072678089141846, "quantization_error": 0.040726758539676666}
+{"episode_id": 451, "class_id": 25, "k_eff": 8, "foreground_patches": 51, "cluster_sizes": [15, 1, 6, 1, 1, 10, 7, 10], "heterogeneity": 0.060800135135650635, "quantization_error": 0.02514088712632656}
+{"episode_id": 452, "class_id": 36, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [8, 2, 2, 6], "heterogeneity": 0.11881214380264282, "quantization_error": 0.04068203270435333}
+{"episode_id": 453, "class_id": 59, "k_eff": 8, "foreground_patches": 405, "cluster_sizes": [100, 2, 66, 21, 24, 27, 24, 141], "heterogeneity": 0.2732957601547241, "quantization_error": 0.09450337290763855}
+{"episode_id": 454, "class_id": 52, "k_eff": 8, "foreground_patches": 420, "cluster_sizes": [129, 2, 51, 38, 91, 41, 8, 60], "heterogeneity": 0.24394303560256958, "quantization_error": 0.07291453331708908}
+{"episode_id": 455, "class_id": 35, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [12, 3, 1, 2], "heterogeneity": 0.09585428237915039, "quantization_error": 0.041440244764089584}
+{"episode_id": 456, "class_id": 7, "k_eff": 5, "foreground_patches": 21, "cluster_sizes": [5, 4, 3, 4, 5], "heterogeneity": 0.13742834329605103, "quantization_error": 0.05151813477277756}
+{"episode_id": 457, "class_id": 21, "k_eff": 8, "foreground_patches": 260, "cluster_sizes": [32, 12, 13, 39, 34, 32, 43, 55], "heterogeneity": 0.17054909467697144, "quantization_error": 0.08176548033952713}
+{"episode_id": 458, "class_id": 76, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [6, 1, 6, 6, 1], "heterogeneity": 0.12502723932266235, "quantization_error": 0.03789641335606575}
+{"episode_id": 459, "class_id": 39, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [7, 2, 1, 5, 8, 1, 4], "heterogeneity": 0.12667423486709595, "quantization_error": 0.02368311956524849}
+{"episode_id": 460, "class_id": 30, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [7, 2], "heterogeneity": 0.052637338638305664, "quantization_error": 0.030462542548775673}
+{"episode_id": 461, "class_id": 14, "k_eff": 5, "foreground_patches": 23, "cluster_sizes": [10, 1, 1, 5, 6], "heterogeneity": 0.14437931776046753, "quantization_error": 0.06350917369127274}
+{"episode_id": 462, "class_id": 13, "k_eff": 8, "foreground_patches": 65, "cluster_sizes": [30, 1, 5, 9, 2, 4, 4, 10], "heterogeneity": 0.12421983480453491, "quantization_error": 0.06282801926136017}
+{"episode_id": 463, "class_id": 1, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [9, 2], "heterogeneity": 0.1327759027481079, "quantization_error": 0.09906326979398727}
+{"episode_id": 464, "class_id": 49, "k_eff": 8, "foreground_patches": 402, "cluster_sizes": [110, 2, 2, 17, 28, 4, 84, 155], "heterogeneity": 0.10356956720352173, "quantization_error": 0.07231844961643219}
+{"episode_id": 465, "class_id": 77, "k_eff": 8, "foreground_patches": 146, "cluster_sizes": [85, 1, 4, 6, 38, 9, 1, 2], "heterogeneity": 0.14084041118621826, "quantization_error": 0.08114303648471832}
+{"episode_id": 466, "class_id": 7, "k_eff": 8, "foreground_patches": 59, "cluster_sizes": [19, 1, 1, 6, 4, 13, 6, 9], "heterogeneity": 0.19462138414382935, "quantization_error": 0.08312002569437027}
+{"episode_id": 467, "class_id": 35, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [9, 1, 2], "heterogeneity": 0.06879127025604248, "quantization_error": 0.03835994005203247}
+{"episode_id": 468, "class_id": 46, "k_eff": 8, "foreground_patches": 104, "cluster_sizes": [85, 1, 7, 1, 5, 1, 2, 2], "heterogeneity": 0.10811138153076172, "quantization_error": 0.06852030754089355}
+{"episode_id": 469, "class_id": 7, "k_eff": 8, "foreground_patches": 329, "cluster_sizes": [47, 26, 2, 33, 20, 67, 40, 94], "heterogeneity": 0.26248055696487427, "quantization_error": 0.12215045839548111}
+{"episode_id": 470, "class_id": 30, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.044467926025390625, "quantization_error": 0.026759956032037735}
+{"episode_id": 471, "class_id": 10, "k_eff": 8, "foreground_patches": 116, "cluster_sizes": [83, 2, 2, 4, 5, 10, 8, 2], "heterogeneity": 0.1687535047531128, "quantization_error": 0.08585387468338013}
+{"episode_id": 472, "class_id": 78, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [11, 1, 2, 4, 6, 1], "heterogeneity": 0.09457939863204956, "quantization_error": 0.03521161153912544}
+{"episode_id": 473, "class_id": 72, "k_eff": 8, "foreground_patches": 44, "cluster_sizes": [10, 2, 2, 10, 7, 8, 2, 3], "heterogeneity": 0.12740182876586914, "quantization_error": 0.035287488251924515}
+{"episode_id": 474, "class_id": 0, "k_eff": 8, "foreground_patches": 229, "cluster_sizes": [70, 1, 11, 33, 15, 64, 33, 2], "heterogeneity": 0.1921798586845398, "quantization_error": 0.07091255486011505}
+{"episode_id": 475, "class_id": 32, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [9, 1, 4], "heterogeneity": 0.05804789066314697, "quantization_error": 0.03183925896883011}
+{"episode_id": 476, "class_id": 46, "k_eff": 6, "foreground_patches": 24, "cluster_sizes": [14, 1, 1, 6, 1, 1], "heterogeneity": 0.10960006713867188, "quantization_error": 0.024242818355560303}
+{"episode_id": 477, "class_id": 70, "k_eff": 8, "foreground_patches": 63, "cluster_sizes": [26, 1, 3, 4, 2, 9, 6, 12], "heterogeneity": 0.10328686237335205, "quantization_error": 0.042065124958753586}
+{"episode_id": 478, "class_id": 21, "k_eff": 8, "foreground_patches": 58, "cluster_sizes": [11, 1, 2, 14, 7, 6, 12, 5], "heterogeneity": 0.14713138341903687, "quantization_error": 0.056043002754449844}
+{"episode_id": 479, "class_id": 34, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [8, 1, 4], "heterogeneity": 0.12391132116317749, "quantization_error": 0.04510805755853653}
+{"episode_id": 480, "class_id": 19, "k_eff": 5, "foreground_patches": 23, "cluster_sizes": [10, 2, 6, 1, 4], "heterogeneity": 0.15620774030685425, "quantization_error": 0.08036539703607559}
+{"episode_id": 481, "class_id": 64, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.04887890815734863, "quantization_error": 0.04887896031141281}
+{"episode_id": 482, "class_id": 65, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [6, 2], "heterogeneity": 0.04486757516860962, "quantization_error": 0.024323157966136932}
+{"episode_id": 483, "class_id": 59, "k_eff": 8, "foreground_patches": 473, "cluster_sizes": [164, 4, 71, 58, 11, 111, 2, 52], "heterogeneity": 0.2536088824272156, "quantization_error": 0.1014116033911705}
+{"episode_id": 484, "class_id": 25, "k_eff": 8, "foreground_patches": 79, "cluster_sizes": [45, 1, 5, 5, 3, 5, 9, 6], "heterogeneity": 0.1436305046081543, "quantization_error": 0.06723708659410477}
+{"episode_id": 485, "class_id": 69, "k_eff": 8, "foreground_patches": 1018, "cluster_sizes": [112, 130, 65, 96, 283, 111, 75, 146], "heterogeneity": 0.350555419921875, "quantization_error": 0.10878732800483704}
+{"episode_id": 486, "class_id": 32, "k_eff": 8, "foreground_patches": 56, "cluster_sizes": [9, 5, 8, 4, 11, 12, 5, 2], "heterogeneity": 0.07109802961349487, "quantization_error": 0.02471853978931904}
+{"episode_id": 487, "class_id": 56, "k_eff": 8, "foreground_patches": 37, "cluster_sizes": [17, 1, 1, 1, 4, 1, 7, 5], "heterogeneity": 0.09122788906097412, "quantization_error": 0.02979135513305664}
+{"episode_id": 488, "class_id": 77, "k_eff": 8, "foreground_patches": 472, "cluster_sizes": [87, 2, 32, 31, 57, 56, 96, 111], "heterogeneity": 0.19419026374816895, "quantization_error": 0.08782345056533813}
+{"episode_id": 489, "class_id": 63, "k_eff": 8, "foreground_patches": 33, "cluster_sizes": [11, 1, 1, 3, 2, 5, 1, 9], "heterogeneity": 0.05777686834335327, "quantization_error": 0.015783805400133133}
+{"episode_id": 490, "class_id": 48, "k_eff": 8, "foreground_patches": 263, "cluster_sizes": [9, 12, 4, 106, 95, 12, 20, 5], "heterogeneity": 0.310266375541687, "quantization_error": 0.10305552184581757}
+{"episode_id": 491, "class_id": 6, "k_eff": 8, "foreground_patches": 391, "cluster_sizes": [138, 34, 13, 37, 58, 81, 2, 28], "heterogeneity": 0.2774825692176819, "quantization_error": 0.14664959907531738}
+{"episode_id": 492, "class_id": 7, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [10, 3, 1, 2], "heterogeneity": 0.21458899974822998, "quantization_error": 0.09380519390106201}
+{"episode_id": 493, "class_id": 9, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [7, 2, 6, 5, 1, 6], "heterogeneity": 0.09706884622573853, "quantization_error": 0.027100933715701103}
+{"episode_id": 494, "class_id": 27, "k_eff": 8, "foreground_patches": 72, "cluster_sizes": [39, 1, 7, 2, 1, 2, 3, 17], "heterogeneity": 0.10499686002731323, "quantization_error": 0.048898883163928986}
+{"episode_id": 495, "class_id": 21, "k_eff": 8, "foreground_patches": 503, "cluster_sizes": [87, 10, 74, 123, 90, 22, 42, 55], "heterogeneity": 0.19590318202972412, "quantization_error": 0.08965997397899628}
+{"episode_id": 496, "class_id": 44, "k_eff": 8, "foreground_patches": 89, "cluster_sizes": [38, 5, 10, 17, 4, 4, 10, 1], "heterogeneity": 0.15996265411376953, "quantization_error": 0.057966265827417374}
+{"episode_id": 497, "class_id": 59, "k_eff": 8, "foreground_patches": 160, "cluster_sizes": [33, 1, 12, 5, 64, 29, 7, 9], "heterogeneity": 0.1372830867767334, "quantization_error": 0.052531518042087555}
+{"episode_id": 498, "class_id": 71, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [10, 1], "heterogeneity": 0.037835896015167236, "quantization_error": 0.026718005537986755}
+{"episode_id": 499, "class_id": 1, "k_eff": 8, "foreground_patches": 68, "cluster_sizes": [37, 2, 5, 1, 8, 2, 12, 1], "heterogeneity": 0.16490137577056885, "quantization_error": 0.08134569972753525}
+{"episode_id": 500, "class_id": 59, "k_eff": 8, "foreground_patches": 372, "cluster_sizes": [99, 3, 56, 3, 83, 2, 93, 33], "heterogeneity": 0.21482938528060913, "quantization_error": 0.08136547356843948}
+{"episode_id": 501, "class_id": 46, "k_eff": 8, "foreground_patches": 246, "cluster_sizes": [162, 2, 1, 2, 13, 58, 3, 5], "heterogeneity": 0.08862435817718506, "quantization_error": 0.06021099165081978}
+{"episode_id": 502, "class_id": 76, "k_eff": 8, "foreground_patches": 179, "cluster_sizes": [69, 2, 4, 13, 12, 28, 16, 35], "heterogeneity": 0.17715537548065186, "quantization_error": 0.07508771866559982}
+{"episode_id": 503, "class_id": 46, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [25, 1, 2, 3, 1, 3, 2, 11], "heterogeneity": 0.07345658540725708, "quantization_error": 0.024534955620765686}
+{"episode_id": 504, "class_id": 10, "k_eff": 8, "foreground_patches": 272, "cluster_sizes": [103, 7, 12, 27, 38, 37, 28, 20], "heterogeneity": 0.21131563186645508, "quantization_error": 0.09182274341583252}
+{"episode_id": 505, "class_id": 5, "k_eff": 8, "foreground_patches": 72, "cluster_sizes": [11, 5, 8, 4, 8, 13, 12, 11], "heterogeneity": 0.20453274250030518, "quantization_error": 0.07164233177900314}
+{"episode_id": 506, "class_id": 26, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [8, 2, 4], "heterogeneity": 0.0830947756767273, "quantization_error": 0.03557906672358513}
+{"episode_id": 507, "class_id": 26, "k_eff": 8, "foreground_patches": 146, "cluster_sizes": [35, 1, 2, 5, 25, 30, 1, 47], "heterogeneity": 0.12533080577850342, "quantization_error": 0.05949458107352257}
+{"episode_id": 508, "class_id": 3, "k_eff": 8, "foreground_patches": 407, "cluster_sizes": [49, 70, 35, 64, 8, 45, 50, 86], "heterogeneity": 0.28097909688949585, "quantization_error": 0.13166393339633942}
+{"episode_id": 509, "class_id": 63, "k_eff": 8, "foreground_patches": 245, "cluster_sizes": [44, 78, 9, 16, 22, 7, 55, 14], "heterogeneity": 0.3250783085823059, "quantization_error": 0.11974620819091797}
+{"episode_id": 510, "class_id": 17, "k_eff": 8, "foreground_patches": 178, "cluster_sizes": [34, 1, 43, 14, 16, 16, 22, 32], "heterogeneity": 0.2423015832901001, "quantization_error": 0.08197785913944244}
+{"episode_id": 511, "class_id": 11, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [13, 1, 1], "heterogeneity": 0.055090487003326416, "quantization_error": 0.03178856521844864}
+{"episode_id": 512, "class_id": 61, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [8, 1, 7, 10, 6, 1, 5, 1], "heterogeneity": 0.12670081853866577, "quantization_error": 0.03537342697381973}
+{"episode_id": 513, "class_id": 2, "k_eff": 8, "foreground_patches": 57, "cluster_sizes": [20, 1, 1, 7, 13, 7, 4, 4], "heterogeneity": 0.17814725637435913, "quantization_error": 0.07866647839546204}
+{"episode_id": 514, "class_id": 26, "k_eff": 8, "foreground_patches": 306, "cluster_sizes": [72, 2, 7, 51, 6, 55, 58, 55], "heterogeneity": 0.130545973777771, "quantization_error": 0.06206781789660454}
+{"episode_id": 515, "class_id": 74, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [7, 4], "heterogeneity": 0.06255745887756348, "quantization_error": 0.029959246516227722}
+{"episode_id": 516, "class_id": 45, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.1432785987854004, "quantization_error": 0.1432785987854004}
+{"episode_id": 517, "class_id": 19, "k_eff": 8, "foreground_patches": 438, "cluster_sizes": [112, 4, 72, 72, 15, 40, 33, 90], "heterogeneity": 0.2660040259361267, "quantization_error": 0.14527997374534607}
+{"episode_id": 518, "class_id": 42, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.13295978307724, "quantization_error": 0.13295991718769073}
+{"episode_id": 519, "class_id": 51, "k_eff": 8, "foreground_patches": 35, "cluster_sizes": [25, 2, 1, 2, 1, 2, 1, 1], "heterogeneity": 0.07815641164779663, "quantization_error": 0.02350751869380474}
+{"episode_id": 520, "class_id": 19, "k_eff": 8, "foreground_patches": 151, "cluster_sizes": [36, 8, 23, 15, 22, 27, 8, 12], "heterogeneity": 0.22405320405960083, "quantization_error": 0.08498401194810867}
+{"episode_id": 521, "class_id": 60, "k_eff": 8, "foreground_patches": 348, "cluster_sizes": [133, 24, 2, 30, 78, 22, 23, 36], "heterogeneity": 0.2584245204925537, "quantization_error": 0.10350906848907471}
+{"episode_id": 522, "class_id": 60, "k_eff": 8, "foreground_patches": 818, "cluster_sizes": [409, 107, 39, 131, 66, 35, 14, 17], "heterogeneity": 0.35697364807128906, "quantization_error": 0.11993403732776642}
+{"episode_id": 523, "class_id": 5, "k_eff": 8, "foreground_patches": 684, "cluster_sizes": [127, 49, 51, 45, 98, 122, 84, 108], "heterogeneity": 0.32917875051498413, "quantization_error": 0.16225272417068481}
+{"episode_id": 524, "class_id": 51, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [14, 2, 2, 3, 2, 3], "heterogeneity": 0.08061927556991577, "quantization_error": 0.021600140258669853}
+{"episode_id": 525, "class_id": 25, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [10, 2, 2], "heterogeneity": 0.05681484937667847, "quantization_error": 0.033652834594249725}
+{"episode_id": 526, "class_id": 34, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.12250834703445435, "quantization_error": 0.0662980005145073}
+{"episode_id": 527, "class_id": 58, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [9, 2, 2], "heterogeneity": 0.15438342094421387, "quantization_error": 0.029331281781196594}
+{"episode_id": 528, "class_id": 39, "k_eff": 8, "foreground_patches": 81, "cluster_sizes": [13, 10, 11, 14, 7, 22, 1, 3], "heterogeneity": 0.1761239767074585, "quantization_error": 0.05068058520555496}
+{"episode_id": 529, "class_id": 66, "k_eff": 8, "foreground_patches": 91, "cluster_sizes": [30, 1, 1, 6, 15, 14, 12, 12], "heterogeneity": 0.07935118675231934, "quantization_error": 0.029528429731726646}
+{"episode_id": 530, "class_id": 16, "k_eff": 8, "foreground_patches": 149, "cluster_sizes": [45, 1, 10, 19, 15, 4, 20, 35], "heterogeneity": 0.23221808671951294, "quantization_error": 0.10316614806652069}
+{"episode_id": 531, "class_id": 74, "k_eff": 8, "foreground_patches": 395, "cluster_sizes": [129, 62, 35, 13, 50, 63, 26, 17], "heterogeneity": 0.22954827547073364, "quantization_error": 0.11693853884935379}
+{"episode_id": 532, "class_id": 31, "k_eff": 8, "foreground_patches": 33, "cluster_sizes": [9, 1, 2, 5, 6, 1, 5, 4], "heterogeneity": 0.13579398393630981, "quantization_error": 0.04284930229187012}
+{"episode_id": 533, "class_id": 68, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [11, 1, 3, 1, 4, 6], "heterogeneity": 0.08185768127441406, "quantization_error": 0.02572479099035263}
+{"episode_id": 534, "class_id": 16, "k_eff": 8, "foreground_patches": 114, "cluster_sizes": [29, 8, 29, 10, 4, 16, 9, 9], "heterogeneity": 0.25563299655914307, "quantization_error": 0.10820776969194412}
+{"episode_id": 535, "class_id": 48, "k_eff": 8, "foreground_patches": 63, "cluster_sizes": [12, 2, 3, 7, 19, 1, 7, 12], "heterogeneity": 0.16111451387405396, "quantization_error": 0.04067307710647583}
+{"episode_id": 536, "class_id": 71, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [12, 1, 1, 4, 2, 6, 4], "heterogeneity": 0.07752031087875366, "quantization_error": 0.026634570211172104}
+{"episode_id": 537, "class_id": 21, "k_eff": 8, "foreground_patches": 64, "cluster_sizes": [27, 2, 12, 6, 8, 2, 6, 1], "heterogeneity": 0.21487033367156982, "quantization_error": 0.055077314376831055}
+{"episode_id": 538, "class_id": 15, "k_eff": 8, "foreground_patches": 59, "cluster_sizes": [12, 1, 5, 2, 8, 14, 16, 1], "heterogeneity": 0.15681880712509155, "quantization_error": 0.055181849747896194}
+{"episode_id": 539, "class_id": 2, "k_eff": 8, "foreground_patches": 121, "cluster_sizes": [26, 3, 12, 11, 15, 12, 11, 31], "heterogeneity": 0.2273862361907959, "quantization_error": 0.10074538737535477}
+{"episode_id": 540, "class_id": 38, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [7, 1, 4], "heterogeneity": 0.04659557342529297, "quantization_error": 0.02242814563214779}
+{"episode_id": 541, "class_id": 44, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [8, 4, 1], "heterogeneity": 0.14124399423599243, "quantization_error": 0.05338594317436218}
+{"episode_id": 542, "class_id": 21, "k_eff": 8, "foreground_patches": 58, "cluster_sizes": [11, 1, 8, 4, 13, 13, 2, 6], "heterogeneity": 0.13636881113052368, "quantization_error": 0.0456986278295517}
+{"episode_id": 543, "class_id": 50, "k_eff": 8, "foreground_patches": 365, "cluster_sizes": [141, 8, 17, 58, 40, 16, 70, 15], "heterogeneity": 0.11903512477874756, "quantization_error": 0.067036934196949}
+{"episode_id": 544, "class_id": 2, "k_eff": 8, "foreground_patches": 359, "cluster_sizes": [129, 44, 4, 13, 38, 76, 41, 14], "heterogeneity": 0.24121743440628052, "quantization_error": 0.10193584859371185}
+{"episode_id": 545, "class_id": 28, "k_eff": 8, "foreground_patches": 243, "cluster_sizes": [132, 19, 5, 2, 12, 2, 15, 56], "heterogeneity": 0.202417254447937, "quantization_error": 0.11525062471628189}
+{"episode_id": 546, "class_id": 62, "k_eff": 8, "foreground_patches": 83, "cluster_sizes": [17, 9, 16, 4, 5, 15, 9, 8], "heterogeneity": 0.17296403646469116, "quantization_error": 0.049560971558094025}
+{"episode_id": 547, "class_id": 74, "k_eff": 7, "foreground_patches": 29, "cluster_sizes": [6, 1, 1, 7, 7, 4, 3], "heterogeneity": 0.06221163272857666, "quantization_error": 0.02448391728103161}
+{"episode_id": 548, "class_id": 35, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [9, 4, 2], "heterogeneity": 0.08277636766433716, "quantization_error": 0.036960575729608536}
+{"episode_id": 549, "class_id": 18, "k_eff": 8, "foreground_patches": 93, "cluster_sizes": [14, 6, 8, 10, 9, 19, 22, 5], "heterogeneity": 0.20830559730529785, "quantization_error": 0.07244686782360077}
+{"episode_id": 550, "class_id": 28, "k_eff": 8, "foreground_patches": 235, "cluster_sizes": [82, 7, 6, 8, 16, 44, 31, 41], "heterogeneity": 0.16236728429794312, "quantization_error": 0.0730433389544487}
+{"episode_id": 551, "class_id": 0, "k_eff": 8, "foreground_patches": 140, "cluster_sizes": [25, 7, 13, 11, 17, 32, 13, 22], "heterogeneity": 0.3300876021385193, "quantization_error": 0.13608351349830627}
+{"episode_id": 552, "class_id": 23, "k_eff": 8, "foreground_patches": 64, "cluster_sizes": [28, 1, 8, 12, 5, 1, 5, 4], "heterogeneity": 0.18681097030639648, "quantization_error": 0.07016594707965851}
+{"episode_id": 553, "class_id": 69, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [11, 1, 2, 4, 2, 4, 7], "heterogeneity": 0.1208236813545227, "quantization_error": 0.03681190684437752}
+{"episode_id": 554, "class_id": 55, "k_eff": 8, "foreground_patches": 169, "cluster_sizes": [43, 10, 3, 18, 20, 17, 3, 55], "heterogeneity": 0.1687450408935547, "quantization_error": 0.06133967265486717}
+{"episode_id": 555, "class_id": 56, "k_eff": 8, "foreground_patches": 89, "cluster_sizes": [24, 1, 9, 7, 4, 11, 17, 16], "heterogeneity": 0.11669862270355225, "quantization_error": 0.036917123943567276}
+{"episode_id": 556, "class_id": 37, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [20, 1, 1, 1, 3, 1, 3], "heterogeneity": 0.08933866024017334, "quantization_error": 0.0383237861096859}
+{"episode_id": 557, "class_id": 19, "k_eff": 8, "foreground_patches": 236, "cluster_sizes": [52, 17, 29, 28, 52, 9, 33, 16], "heterogeneity": 0.24167513847351074, "quantization_error": 0.12387993931770325}
+{"episode_id": 558, "class_id": 39, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [8, 2], "heterogeneity": 0.10019248723983765, "quantization_error": 0.07190964370965958}
+{"episode_id": 559, "class_id": 12, "k_eff": 8, "foreground_patches": 45, "cluster_sizes": [13, 6, 1, 4, 3, 3, 12, 3], "heterogeneity": 0.167103111743927, "quantization_error": 0.02772252820432186}
+{"episode_id": 560, "class_id": 34, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [11, 1, 1, 3, 2, 5, 5], "heterogeneity": 0.11513018608093262, "quantization_error": 0.03142191097140312}
+{"episode_id": 561, "class_id": 40, "k_eff": 8, "foreground_patches": 727, "cluster_sizes": [118, 76, 29, 72, 138, 133, 54, 107], "heterogeneity": 0.3049868941307068, "quantization_error": 0.15674516558647156}
+{"episode_id": 562, "class_id": 56, "k_eff": 8, "foreground_patches": 61, "cluster_sizes": [15, 4, 3, 7, 6, 12, 4, 10], "heterogeneity": 0.23972249031066895, "quantization_error": 0.08097875118255615}
+{"episode_id": 563, "class_id": 50, "k_eff": 8, "foreground_patches": 614, "cluster_sizes": [283, 2, 2, 14, 256, 4, 11, 42], "heterogeneity": 0.0530436635017395, "quantization_error": 0.03274606540799141}
+{"episode_id": 564, "class_id": 16, "k_eff": 8, "foreground_patches": 47, "cluster_sizes": [13, 2, 5, 1, 9, 7, 4, 6], "heterogeneity": 0.12364989519119263, "quantization_error": 0.041013203561306}
+{"episode_id": 565, "class_id": 54, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [7, 4], "heterogeneity": 0.0878404974937439, "quantization_error": 0.036810800433158875}
+{"episode_id": 566, "class_id": 28, "k_eff": 8, "foreground_patches": 322, "cluster_sizes": [104, 12, 49, 14, 3, 24, 66, 50], "heterogeneity": 0.2437952160835266, "quantization_error": 0.08945542573928833}
+{"episode_id": 567, "class_id": 31, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [12, 2, 2, 3], "heterogeneity": 0.11141443252563477, "quantization_error": 0.0693158209323883}
+{"episode_id": 568, "class_id": 21, "k_eff": 8, "foreground_patches": 135, "cluster_sizes": [46, 15, 18, 15, 1, 16, 20, 4], "heterogeneity": 0.18283063173294067, "quantization_error": 0.08531968295574188}
+{"episode_id": 569, "class_id": 18, "k_eff": 8, "foreground_patches": 81, "cluster_sizes": [27, 4, 7, 15, 10, 5, 1, 12], "heterogeneity": 0.19575512409210205, "quantization_error": 0.07455708831548691}
+{"episode_id": 570, "class_id": 77, "k_eff": 8, "foreground_patches": 49, "cluster_sizes": [17, 1, 1, 2, 5, 11, 1, 11], "heterogeneity": 0.13163983821868896, "quantization_error": 0.04741333797574043}
+{"episode_id": 571, "class_id": 67, "k_eff": 8, "foreground_patches": 33, "cluster_sizes": [8, 1, 1, 8, 4, 5, 3, 3], "heterogeneity": 0.11804652214050293, "quantization_error": 0.0224464014172554}
+{"episode_id": 572, "class_id": 40, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.07184112071990967, "quantization_error": 0.07184111326932907}
+{"episode_id": 573, "class_id": 46, "k_eff": 8, "foreground_patches": 41, "cluster_sizes": [12, 1, 6, 7, 4, 4, 5, 2], "heterogeneity": 0.07617557048797607, "quantization_error": 0.020661603659391403}
+{"episode_id": 574, "class_id": 23, "k_eff": 8, "foreground_patches": 38, "cluster_sizes": [9, 1, 3, 3, 11, 7, 1, 3], "heterogeneity": 0.15605735778808594, "quantization_error": 0.04397425428032875}
+{"episode_id": 575, "class_id": 50, "k_eff": 8, "foreground_patches": 320, "cluster_sizes": [93, 2, 16, 80, 12, 102, 11, 4], "heterogeneity": 0.10770541429519653, "quantization_error": 0.061737753450870514}
+{"episode_id": 576, "class_id": 78, "k_eff": 8, "foreground_patches": 87, "cluster_sizes": [46, 1, 10, 6, 4, 1, 3, 16], "heterogeneity": 0.17132419347763062, "quantization_error": 0.06147183105349541}
+{"episode_id": 577, "class_id": 29, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [13, 1, 1, 2], "heterogeneity": 0.045869410037994385, "quantization_error": 0.020669957622885704}
+{"episode_id": 578, "class_id": 57, "k_eff": 5, "foreground_patches": 21, "cluster_sizes": [6, 5, 1, 7, 2], "heterogeneity": 0.10824984312057495, "quantization_error": 0.03256453946232796}
+{"episode_id": 579, "class_id": 25, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [13, 1, 2, 2, 2], "heterogeneity": 0.04032069444656372, "quantization_error": 0.018929461017251015}
+{"episode_id": 580, "class_id": 16, "k_eff": 8, "foreground_patches": 169, "cluster_sizes": [53, 10, 18, 1, 11, 17, 36, 23], "heterogeneity": 0.23070716857910156, "quantization_error": 0.10300447791814804}
+{"episode_id": 581, "class_id": 16, "k_eff": 8, "foreground_patches": 47, "cluster_sizes": [11, 2, 3, 1, 9, 1, 11, 9], "heterogeneity": 0.21781551837921143, "quantization_error": 0.08530198782682419}
+{"episode_id": 582, "class_id": 76, "k_eff": 8, "foreground_patches": 179, "cluster_sizes": [69, 2, 4, 13, 12, 28, 16, 35], "heterogeneity": 0.17715537548065186, "quantization_error": 0.07508771866559982}
+{"episode_id": 583, "class_id": 69, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [20, 2, 4, 3, 3, 6, 4, 6], "heterogeneity": 0.10662871599197388, "quantization_error": 0.030946901068091393}
+{"episode_id": 584, "class_id": 24, "k_eff": 8, "foreground_patches": 45, "cluster_sizes": [10, 5, 3, 1, 7, 7, 1, 11], "heterogeneity": 0.13235515356063843, "quantization_error": 0.04002480208873749}
+{"episode_id": 585, "class_id": 52, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [8, 2], "heterogeneity": 0.10519081354141235, "quantization_error": 0.059641290456056595}
+{"episode_id": 586, "class_id": 51, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [19, 1, 1, 4, 1, 9, 4, 9], "heterogeneity": 0.059081315994262695, "quantization_error": 0.023870941251516342}
+{"episode_id": 587, "class_id": 53, "k_eff": 8, "foreground_patches": 495, "cluster_sizes": [108, 13, 38, 81, 102, 69, 82, 2], "heterogeneity": 0.17813211679458618, "quantization_error": 0.07826508581638336}
+{"episode_id": 588, "class_id": 57, "k_eff": 8, "foreground_patches": 121, "cluster_sizes": [31, 2, 5, 8, 4, 37, 9, 25], "heterogeneity": 0.12405204772949219, "quantization_error": 0.051635392010211945}
+{"episode_id": 589, "class_id": 12, "k_eff": 8, "foreground_patches": 263, "cluster_sizes": [71, 40, 35, 58, 14, 33, 6, 6], "heterogeneity": 0.12880325317382812, "quantization_error": 0.05425632745027542}
+{"episode_id": 590, "class_id": 19, "k_eff": 8, "foreground_patches": 309, "cluster_sizes": [120, 4, 3, 37, 41, 43, 50, 11], "heterogeneity": 0.23016422986984253, "quantization_error": 0.12644125521183014}
+{"episode_id": 591, "class_id": 47, "k_eff": 8, "foreground_patches": 260, "cluster_sizes": [93, 1, 5, 3, 56, 14, 25, 63], "heterogeneity": 0.08694922924041748, "quantization_error": 0.056448400020599365}
+{"episode_id": 592, "class_id": 51, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [12, 2, 1], "heterogeneity": 0.09901398420333862, "quantization_error": 0.0600091777741909}
+{"episode_id": 593, "class_id": 41, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [8, 5, 2, 2, 3], "heterogeneity": 0.1805381178855896, "quantization_error": 0.04961201176047325}
+{"episode_id": 594, "class_id": 75, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.13372188806533813, "quantization_error": 0.1337219476699829}
+{"episode_id": 595, "class_id": 74, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.0396694540977478, "quantization_error": 0.029944390058517456}
+{"episode_id": 596, "class_id": 72, "k_eff": 8, "foreground_patches": 81, "cluster_sizes": [20, 3, 3, 5, 6, 4, 26, 14], "heterogeneity": 0.15405982732772827, "quantization_error": 0.051408879458904266}
+{"episode_id": 597, "class_id": 70, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [11, 1, 3, 1], "heterogeneity": 0.09866106510162354, "quantization_error": 0.04669370502233505}
+{"episode_id": 598, "class_id": 49, "k_eff": 8, "foreground_patches": 97, "cluster_sizes": [56, 1, 1, 1, 1, 34, 2, 1], "heterogeneity": 0.08003336191177368, "quantization_error": 0.04463491216301918}
+{"episode_id": 599, "class_id": 37, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [8, 2], "heterogeneity": 0.07479369640350342, "quantization_error": 0.05893118306994438}
+{"episode_id": 600, "class_id": 49, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [5, 5], "heterogeneity": 0.16910940408706665, "quantization_error": 0.0489424429833889}
+{"episode_id": 601, "class_id": 44, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.11325562000274658, "quantization_error": 0.07305306941270828}
+{"episode_id": 602, "class_id": 51, "k_eff": 8, "foreground_patches": 35, "cluster_sizes": [14, 1, 2, 3, 1, 1, 2, 11], "heterogeneity": 0.07033443450927734, "quantization_error": 0.0217885822057724}
+{"episode_id": 603, "class_id": 45, "k_eff": 5, "foreground_patches": 21, "cluster_sizes": [12, 2, 5, 1, 1], "heterogeneity": 0.17841404676437378, "quantization_error": 0.033945806324481964}
+{"episode_id": 604, "class_id": 52, "k_eff": 8, "foreground_patches": 156, "cluster_sizes": [60, 32, 1, 7, 2, 11, 25, 18], "heterogeneity": 0.1934884786605835, "quantization_error": 0.061299704015254974}
+{"episode_id": 605, "class_id": 1, "k_eff": 8, "foreground_patches": 61, "cluster_sizes": [28, 2, 1, 6, 5, 2, 7, 10], "heterogeneity": 0.12151569128036499, "quantization_error": 0.0423487089574337}
+{"episode_id": 606, "class_id": 40, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [7, 2, 3, 3, 6, 2, 15, 10], "heterogeneity": 0.0633593201637268, "quantization_error": 0.02360108494758606}
+{"episode_id": 607, "class_id": 60, "k_eff": 8, "foreground_patches": 238, "cluster_sizes": [36, 20, 2, 25, 20, 56, 62, 17], "heterogeneity": 0.3733343482017517, "quantization_error": 0.15268152952194214}
+{"episode_id": 608, "class_id": 76, "k_eff": 8, "foreground_patches": 170, "cluster_sizes": [39, 2, 18, 22, 41, 25, 6, 17], "heterogeneity": 0.2830398678779602, "quantization_error": 0.08229590207338333}
+{"episode_id": 609, "class_id": 69, "k_eff": 8, "foreground_patches": 41, "cluster_sizes": [8, 1, 5, 9, 4, 1, 10, 3], "heterogeneity": 0.09375429153442383, "quantization_error": 0.03655480220913887}
+{"episode_id": 610, "class_id": 46, "k_eff": 8, "foreground_patches": 319, "cluster_sizes": [258, 1, 2, 10, 6, 6, 17, 19], "heterogeneity": 0.10817897319793701, "quantization_error": 0.07725241035223007}
+{"episode_id": 611, "class_id": 74, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [8, 3], "heterogeneity": 0.060270071029663086, "quantization_error": 0.0330975167453289}
+{"episode_id": 612, "class_id": 17, "k_eff": 8, "foreground_patches": 47, "cluster_sizes": [16, 4, 3, 5, 2, 8, 6, 3], "heterogeneity": 0.1825352907180786, "quantization_error": 0.06948872655630112}
+{"episode_id": 613, "class_id": 40, "k_eff": 8, "foreground_patches": 727, "cluster_sizes": [118, 76, 29, 72, 138, 133, 54, 107], "heterogeneity": 0.3049868941307068, "quantization_error": 0.15674516558647156}
+{"episode_id": 614, "class_id": 19, "k_eff": 8, "foreground_patches": 358, "cluster_sizes": [63, 10, 43, 48, 30, 29, 78, 57], "heterogeneity": 0.24762648344039917, "quantization_error": 0.11068160831928253}
+{"episode_id": 615, "class_id": 6, "k_eff": 8, "foreground_patches": 218, "cluster_sizes": [46, 33, 33, 19, 25, 12, 27, 23], "heterogeneity": 0.2537592053413391, "quantization_error": 0.09798341989517212}
+{"episode_id": 616, "class_id": 19, "k_eff": 8, "foreground_patches": 87, "cluster_sizes": [33, 5, 1, 4, 11, 10, 20, 3], "heterogeneity": 0.1613587737083435, "quantization_error": 0.0749981477856636}
+{"episode_id": 617, "class_id": 74, "k_eff": 8, "foreground_patches": 340, "cluster_sizes": [69, 34, 64, 55, 21, 22, 2, 73], "heterogeneity": 0.20031660795211792, "quantization_error": 0.09789938479661942}
+{"episode_id": 618, "class_id": 78, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [9, 1, 2, 7, 1], "heterogeneity": 0.06261169910430908, "quantization_error": 0.019822120666503906}
+{"episode_id": 619, "class_id": 16, "k_eff": 8, "foreground_patches": 113, "cluster_sizes": [24, 4, 14, 6, 16, 19, 15, 15], "heterogeneity": 0.18003559112548828, "quantization_error": 0.06344126164913177}
+{"episode_id": 620, "class_id": 29, "k_eff": 8, "foreground_patches": 37, "cluster_sizes": [12, 1, 1, 4, 4, 5, 8, 2], "heterogeneity": 0.054603755474090576, "quantization_error": 0.019914261996746063}
+{"episode_id": 621, "class_id": 65, "k_eff": 8, "foreground_patches": 351, "cluster_sizes": [37, 36, 22, 22, 59, 52, 77, 46], "heterogeneity": 0.24893969297409058, "quantization_error": 0.08308576047420502}
+{"episode_id": 622, "class_id": 37, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [12, 2, 1, 2, 8, 1, 4], "heterogeneity": 0.12637227773666382, "quantization_error": 0.05205381661653519}
+{"episode_id": 623, "class_id": 10, "k_eff": 8, "foreground_patches": 50, "cluster_sizes": [25, 1, 1, 6, 2, 4, 2, 9], "heterogeneity": 0.09105676412582397, "quantization_error": 0.03843557834625244}
+{"episode_id": 624, "class_id": 69, "k_eff": 8, "foreground_patches": 641, "cluster_sizes": [114, 113, 11, 52, 67, 93, 76, 115], "heterogeneity": 0.3094899654388428, "quantization_error": 0.09527277201414108}
+{"episode_id": 625, "class_id": 20, "k_eff": 8, "foreground_patches": 102, "cluster_sizes": [31, 16, 4, 4, 15, 19, 4, 9], "heterogeneity": 0.25306546688079834, "quantization_error": 0.09831640124320984}
+{"episode_id": 626, "class_id": 47, "k_eff": 8, "foreground_patches": 346, "cluster_sizes": [130, 1, 2, 31, 81, 26, 1, 74], "heterogeneity": 0.14073413610458374, "quantization_error": 0.08066815882921219}
+{"episode_id": 627, "class_id": 64, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.022912442684173584, "quantization_error": 0.022912483662366867}
+{"episode_id": 628, "class_id": 6, "k_eff": 8, "foreground_patches": 270, "cluster_sizes": [53, 13, 36, 25, 43, 56, 33, 11], "heterogeneity": 0.28698933124542236, "quantization_error": 0.14478640258312225}
+{"episode_id": 629, "class_id": 39, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.07711195945739746, "quantization_error": 0.0432562381029129}
+{"episode_id": 630, "class_id": 66, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [19, 6, 1, 2, 1, 1, 1, 8], "heterogeneity": 0.13514500856399536, "quantization_error": 0.023878222331404686}
+{"episode_id": 631, "class_id": 26, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [7, 2, 4, 3], "heterogeneity": 0.1169666051864624, "quantization_error": 0.03892132639884949}
+{"episode_id": 632, "class_id": 9, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [6, 3, 3], "heterogeneity": 0.05670350790023804, "quantization_error": 0.02246984839439392}
+{"episode_id": 633, "class_id": 16, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [7, 3], "heterogeneity": 0.1692829728126526, "quantization_error": 0.07632504403591156}
+{"episode_id": 634, "class_id": 4, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [10, 4, 3, 7, 2, 3, 5, 5], "heterogeneity": 0.17623311281204224, "quantization_error": 0.04030238091945648}
+{"episode_id": 635, "class_id": 30, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [11, 2, 1], "heterogeneity": 0.11718583106994629, "quantization_error": 0.05895756557583809}
+{"episode_id": 636, "class_id": 25, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [15, 1, 4, 1, 1], "heterogeneity": 0.07994979619979858, "quantization_error": 0.036219555884599686}
+{"episode_id": 637, "class_id": 34, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [10, 1, 6, 3, 2], "heterogeneity": 0.18088299036026, "quantization_error": 0.07972035557031631}
+{"episode_id": 638, "class_id": 2, "k_eff": 8, "foreground_patches": 165, "cluster_sizes": [44, 14, 1, 46, 4, 46, 5, 5], "heterogeneity": 0.2807372212409973, "quantization_error": 0.13795265555381775}
+{"episode_id": 639, "class_id": 8, "k_eff": 8, "foreground_patches": 527, "cluster_sizes": [153, 18, 79, 80, 14, 12, 80, 91], "heterogeneity": 0.3063631057739258, "quantization_error": 0.1769305020570755}
+{"episode_id": 640, "class_id": 44, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [9, 2], "heterogeneity": 0.045555055141448975, "quantization_error": 0.024795066565275192}
+{"episode_id": 641, "class_id": 30, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.04612678289413452, "quantization_error": 0.028026506304740906}
+{"episode_id": 642, "class_id": 41, "k_eff": 8, "foreground_patches": 500, "cluster_sizes": [110, 84, 23, 102, 28, 22, 79, 52], "heterogeneity": 0.25133460760116577, "quantization_error": 0.08809684962034225}
+{"episode_id": 643, "class_id": 73, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.054831624031066895, "quantization_error": 0.05483175441622734}
+{"episode_id": 644, "class_id": 7, "k_eff": 8, "foreground_patches": 236, "cluster_sizes": [69, 13, 7, 36, 17, 65, 7, 22], "heterogeneity": 0.191664457321167, "quantization_error": 0.07852888107299805}
+{"episode_id": 645, "class_id": 79, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.08382964134216309, "quantization_error": 0.08382978290319443}
+{"episode_id": 646, "class_id": 79, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.08382964134216309, "quantization_error": 0.08382978290319443}
+{"episode_id": 647, "class_id": 12, "k_eff": 8, "foreground_patches": 263, "cluster_sizes": [71, 40, 35, 58, 14, 33, 6, 6], "heterogeneity": 0.12880325317382812, "quantization_error": 0.05425632745027542}
+{"episode_id": 648, "class_id": 59, "k_eff": 8, "foreground_patches": 800, "cluster_sizes": [137, 19, 7, 153, 100, 77, 115, 192], "heterogeneity": 0.20715320110321045, "quantization_error": 0.12474536895751953}
+{"episode_id": 649, "class_id": 66, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [7, 3, 4], "heterogeneity": 0.028616011142730713, "quantization_error": 0.01234031654894352}
+{"episode_id": 650, "class_id": 55, "k_eff": 8, "foreground_patches": 591, "cluster_sizes": [248, 38, 55, 87, 72, 31, 35, 25], "heterogeneity": 0.3225574493408203, "quantization_error": 0.14201556146144867}
+{"episode_id": 651, "class_id": 6, "k_eff": 8, "foreground_patches": 1009, "cluster_sizes": [214, 127, 260, 156, 27, 59, 133, 33], "heterogeneity": 0.40699678659439087, "quantization_error": 0.2014685422182083}
+{"episode_id": 652, "class_id": 13, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [6, 3, 3], "heterogeneity": 0.0575215220451355, "quantization_error": 0.02801268920302391}
+{"episode_id": 653, "class_id": 41, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [8, 2], "heterogeneity": 0.18734228610992432, "quantization_error": 0.12166642397642136}
+{"episode_id": 654, "class_id": 10, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [4, 1, 5, 6], "heterogeneity": 0.1804184913635254, "quantization_error": 0.039603713899850845}
+{"episode_id": 655, "class_id": 75, "k_eff": 8, "foreground_patches": 169, "cluster_sizes": [68, 2, 2, 43, 10, 3, 39, 2], "heterogeneity": 0.19978350400924683, "quantization_error": 0.09113000333309174}
+{"episode_id": 656, "class_id": 53, "k_eff": 8, "foreground_patches": 260, "cluster_sizes": [83, 3, 62, 2, 12, 49, 10, 39], "heterogeneity": 0.1722232699394226, "quantization_error": 0.08592922240495682}
+{"episode_id": 657, "class_id": 34, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [10, 1, 1], "heterogeneity": 0.08097630739212036, "quantization_error": 0.041823383420705795}
+{"episode_id": 658, "class_id": 79, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [11, 4, 3, 1], "heterogeneity": 0.20380645990371704, "quantization_error": 0.0736825093626976}
+{"episode_id": 659, "class_id": 21, "k_eff": 8, "foreground_patches": 36, "cluster_sizes": [5, 4, 2, 3, 7, 8, 2, 5], "heterogeneity": 0.1745755672454834, "quantization_error": 0.04281214252114296}
+{"episode_id": 660, "class_id": 53, "k_eff": 8, "foreground_patches": 406, "cluster_sizes": [159, 2, 6, 2, 67, 57, 9, 104], "heterogeneity": 0.17076551914215088, "quantization_error": 0.07576111704111099}
+{"episode_id": 661, "class_id": 76, "k_eff": 8, "foreground_patches": 81, "cluster_sizes": [17, 2, 13, 4, 12, 13, 19, 1], "heterogeneity": 0.1699986457824707, "quantization_error": 0.045036133378744125}
+{"episode_id": 662, "class_id": 32, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [10, 1], "heterogeneity": 0.04221630096435547, "quantization_error": 0.02845355123281479}
+{"episode_id": 663, "class_id": 54, "k_eff": 8, "foreground_patches": 105, "cluster_sizes": [53, 1, 7, 10, 1, 2, 9, 22], "heterogeneity": 0.10212934017181396, "quantization_error": 0.05598245933651924}
+{"episode_id": 664, "class_id": 73, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [6, 4], "heterogeneity": 0.08980637788772583, "quantization_error": 0.04597719386219978}
+{"episode_id": 665, "class_id": 4, "k_eff": 8, "foreground_patches": 87, "cluster_sizes": [27, 5, 2, 7, 3, 15, 9, 19], "heterogeneity": 0.22801756858825684, "quantization_error": 0.0825277715921402}
+{"episode_id": 666, "class_id": 34, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [8, 2], "heterogeneity": 0.07909220457077026, "quantization_error": 0.05166146904230118}
+{"episode_id": 667, "class_id": 69, "k_eff": 8, "foreground_patches": 35, "cluster_sizes": [16, 3, 3, 3, 3, 4, 1, 2], "heterogeneity": 0.16227352619171143, "quantization_error": 0.02801385708153248}
+{"episode_id": 668, "class_id": 49, "k_eff": 8, "foreground_patches": 71, "cluster_sizes": [15, 1, 2, 5, 4, 17, 7, 20], "heterogeneity": 0.0586513876914978, "quantization_error": 0.027284447103738785}
+{"episode_id": 669, "class_id": 8, "k_eff": 8, "foreground_patches": 481, "cluster_sizes": [151, 12, 87, 62, 56, 16, 95, 2], "heterogeneity": 0.21203070878982544, "quantization_error": 0.09054873883724213}
+{"episode_id": 670, "class_id": 57, "k_eff": 8, "foreground_patches": 256, "cluster_sizes": [70, 4, 49, 23, 2, 42, 29, 37], "heterogeneity": 0.12678223848342896, "quantization_error": 0.06443193554878235}
+{"episode_id": 671, "class_id": 33, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [9, 2, 5, 1], "heterogeneity": 0.13548821210861206, "quantization_error": 0.043213821947574615}
+{"episode_id": 672, "class_id": 77, "k_eff": 8, "foreground_patches": 85, "cluster_sizes": [30, 4, 5, 6, 15, 18, 5, 2], "heterogeneity": 0.19119083881378174, "quantization_error": 0.0805027112364769}
+{"episode_id": 673, "class_id": 39, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [9, 2], "heterogeneity": 0.12146025896072388, "quantization_error": 0.07213888317346573}
+{"episode_id": 674, "class_id": 26, "k_eff": 8, "foreground_patches": 57, "cluster_sizes": [33, 2, 1, 7, 1, 2, 5, 6], "heterogeneity": 0.14040237665176392, "quantization_error": 0.05086614564061165}
+{"episode_id": 675, "class_id": 16, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [14, 1, 3, 1], "heterogeneity": 0.11959511041641235, "quantization_error": 0.06721058487892151}
+{"episode_id": 676, "class_id": 10, "k_eff": 8, "foreground_patches": 65, "cluster_sizes": [21, 2, 3, 1, 2, 11, 4, 21], "heterogeneity": 0.1155959963798523, "quantization_error": 0.041783202439546585}
+{"episode_id": 677, "class_id": 22, "k_eff": 8, "foreground_patches": 250, "cluster_sizes": [42, 11, 34, 32, 24, 61, 8, 38], "heterogeneity": 0.17976850271224976, "quantization_error": 0.07818140089511871}
+{"episode_id": 678, "class_id": 53, "k_eff": 8, "foreground_patches": 684, "cluster_sizes": [170, 24, 92, 57, 110, 55, 83, 93], "heterogeneity": 0.2545264959335327, "quantization_error": 0.0906090959906578}
+{"episode_id": 679, "class_id": 50, "k_eff": 8, "foreground_patches": 150, "cluster_sizes": [93, 1, 1, 5, 19, 1, 9, 21], "heterogeneity": 0.06844407320022583, "quantization_error": 0.03752552717924118}
+{"episode_id": 680, "class_id": 78, "k_eff": 8, "foreground_patches": 104, "cluster_sizes": [61, 6, 2, 2, 5, 1, 20, 7], "heterogeneity": 0.15553373098373413, "quantization_error": 0.05997572839260101}
+{"episode_id": 681, "class_id": 48, "k_eff": 6, "foreground_patches": 24, "cluster_sizes": [7, 3, 1, 2, 6, 5], "heterogeneity": 0.18214982748031616, "quantization_error": 0.054838936775922775}
+{"episode_id": 682, "class_id": 62, "k_eff": 8, "foreground_patches": 741, "cluster_sizes": [277, 14, 115, 20, 61, 59, 127, 68], "heterogeneity": 0.3796694874763489, "quantization_error": 0.1336480677127838}
+{"episode_id": 683, "class_id": 74, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [10, 2, 2], "heterogeneity": 0.06191098690032959, "quantization_error": 0.031406253576278687}
+{"episode_id": 684, "class_id": 33, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [8, 4, 1], "heterogeneity": 0.05841386318206787, "quantization_error": 0.0276107806712389}
+{"episode_id": 685, "class_id": 29, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [6, 3, 2, 6, 2, 6], "heterogeneity": 0.07102721929550171, "quantization_error": 0.021136747673153877}
+{"episode_id": 686, "class_id": 33, "k_eff": 8, "foreground_patches": 105, "cluster_sizes": [42, 6, 24, 2, 9, 8, 13, 1], "heterogeneity": 0.1491737961769104, "quantization_error": 0.06420362740755081}
+{"episode_id": 687, "class_id": 38, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [13, 1, 1], "heterogeneity": 0.05265575647354126, "quantization_error": 0.020994704216718674}
+{"episode_id": 688, "class_id": 4, "k_eff": 8, "foreground_patches": 34, "cluster_sizes": [9, 1, 5, 1, 10, 4, 2, 2], "heterogeneity": 0.23543459177017212, "quantization_error": 0.05214175209403038}
+{"episode_id": 689, "class_id": 7, "k_eff": 8, "foreground_patches": 493, "cluster_sizes": [197, 18, 41, 13, 36, 94, 29, 65], "heterogeneity": 0.23598533868789673, "quantization_error": 0.08952038735151291}
+{"episode_id": 690, "class_id": 1, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [10, 2, 2], "heterogeneity": 0.15737313032150269, "quantization_error": 0.07718020677566528}
+{"episode_id": 691, "class_id": 75, "k_eff": 8, "foreground_patches": 224, "cluster_sizes": [112, 16, 20, 3, 5, 17, 17, 34], "heterogeneity": 0.2627388834953308, "quantization_error": 0.09433095157146454}
+{"episode_id": 692, "class_id": 70, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [7, 3, 4], "heterogeneity": 0.07006579637527466, "quantization_error": 0.034680552780628204}
+{"episode_id": 693, "class_id": 38, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [6, 3, 6, 6, 4, 1], "heterogeneity": 0.135836660861969, "quantization_error": 0.044594574719667435}
+{"episode_id": 694, "class_id": 64, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [12, 1, 1], "heterogeneity": 0.052470505237579346, "quantization_error": 0.02716057375073433}
+{"episode_id": 695, "class_id": 24, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.03539836406707764, "quantization_error": 0.03539840504527092}
+{"episode_id": 696, "class_id": 50, "k_eff": 8, "foreground_patches": 105, "cluster_sizes": [85, 2, 1, 4, 2, 1, 7, 3], "heterogeneity": 0.08903801441192627, "quantization_error": 0.04786626994609833}
+{"episode_id": 697, "class_id": 35, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [15, 1, 2, 2, 2], "heterogeneity": 0.06757503747940063, "quantization_error": 0.028152769431471825}
+{"episode_id": 698, "class_id": 18, "k_eff": 8, "foreground_patches": 115, "cluster_sizes": [33, 5, 7, 9, 10, 8, 23, 20], "heterogeneity": 0.18996810913085938, "quantization_error": 0.0827978327870369}
+{"episode_id": 699, "class_id": 15, "k_eff": 8, "foreground_patches": 238, "cluster_sizes": [50, 13, 8, 58, 27, 37, 24, 21], "heterogeneity": 0.18770265579223633, "quantization_error": 0.07648829370737076}
+{"episode_id": 700, "class_id": 6, "k_eff": 8, "foreground_patches": 703, "cluster_sizes": [236, 50, 22, 72, 97, 9, 32, 185], "heterogeneity": 0.20289719104766846, "quantization_error": 0.08262959867715836}
+{"episode_id": 701, "class_id": 30, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [5, 4, 3], "heterogeneity": 0.081043541431427, "quantization_error": 0.04809117317199707}
+{"episode_id": 702, "class_id": 5, "k_eff": 8, "foreground_patches": 251, "cluster_sizes": [22, 38, 25, 36, 16, 42, 28, 44], "heterogeneity": 0.2280254364013672, "quantization_error": 0.10556428879499435}
+{"episode_id": 703, "class_id": 52, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [8, 1, 2, 3, 8], "heterogeneity": 0.15141475200653076, "quantization_error": 0.04961445927619934}
+{"episode_id": 704, "class_id": 7, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [6, 3], "heterogeneity": 0.11331057548522949, "quantization_error": 0.06624648720026016}
+{"episode_id": 705, "class_id": 9, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.10640311241149902, "quantization_error": 0.10640309751033783}
+{"episode_id": 706, "class_id": 17, "k_eff": 8, "foreground_patches": 461, "cluster_sizes": [167, 1, 53, 24, 20, 30, 79, 87], "heterogeneity": 0.2340984344482422, "quantization_error": 0.10422831028699875}
+{"episode_id": 707, "class_id": 14, "k_eff": 8, "foreground_patches": 37, "cluster_sizes": [8, 3, 3, 6, 2, 4, 7, 4], "heterogeneity": 0.19422292709350586, "quantization_error": 0.05589919537305832}
+{"episode_id": 708, "class_id": 17, "k_eff": 8, "foreground_patches": 282, "cluster_sizes": [54, 38, 39, 12, 108, 14, 8, 9], "heterogeneity": 0.15582489967346191, "quantization_error": 0.06790585815906525}
+{"episode_id": 709, "class_id": 67, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [10, 1, 3], "heterogeneity": 0.11429762840270996, "quantization_error": 0.05671904236078262}
+{"episode_id": 710, "class_id": 41, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [11, 1, 4, 1, 3], "heterogeneity": 0.04991847276687622, "quantization_error": 0.025216851383447647}
+{"episode_id": 711, "class_id": 50, "k_eff": 8, "foreground_patches": 38, "cluster_sizes": [21, 1, 1, 1, 3, 1, 7, 3], "heterogeneity": 0.04112130403518677, "quantization_error": 0.017400886863470078}
+{"episode_id": 712, "class_id": 16, "k_eff": 8, "foreground_patches": 113, "cluster_sizes": [29, 15, 10, 10, 7, 12, 17, 13], "heterogeneity": 0.2732963562011719, "quantization_error": 0.10828874260187149}
+{"episode_id": 713, "class_id": 47, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [19, 1, 2, 1, 4, 2, 7, 3], "heterogeneity": 0.05598729848861694, "quantization_error": 0.01680023968219757}
+{"episode_id": 714, "class_id": 62, "k_eff": 8, "foreground_patches": 74, "cluster_sizes": [8, 13, 12, 5, 2, 27, 3, 4], "heterogeneity": 0.24375778436660767, "quantization_error": 0.06384129077196121}
+{"episode_id": 715, "class_id": 19, "k_eff": 8, "foreground_patches": 138, "cluster_sizes": [46, 2, 3, 20, 4, 15, 23, 25], "heterogeneity": 0.2377697229385376, "quantization_error": 0.10465836524963379}
+{"episode_id": 716, "class_id": 64, "k_eff": 8, "foreground_patches": 73, "cluster_sizes": [16, 1, 3, 7, 14, 4, 12, 16], "heterogeneity": 0.06938129663467407, "quantization_error": 0.024933619424700737}
+{"episode_id": 717, "class_id": 73, "k_eff": 8, "foreground_patches": 384, "cluster_sizes": [150, 2, 84, 44, 30, 14, 58, 2], "heterogeneity": 0.21141421794891357, "quantization_error": 0.11649668216705322}
+{"episode_id": 718, "class_id": 68, "k_eff": 8, "foreground_patches": 71, "cluster_sizes": [31, 2, 2, 6, 12, 11, 2, 5], "heterogeneity": 0.09830361604690552, "quantization_error": 0.03902833163738251}
+{"episode_id": 719, "class_id": 62, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [8, 4, 3], "heterogeneity": 0.07027316093444824, "quantization_error": 0.03576711565256119}
+{"episode_id": 720, "class_id": 41, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [9, 2, 3, 4], "heterogeneity": 0.048957884311676025, "quantization_error": 0.02499203197658062}
+{"episode_id": 721, "class_id": 32, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.08786094188690186, "quantization_error": 0.04384912922978401}
+{"episode_id": 722, "class_id": 29, "k_eff": 8, "foreground_patches": 95, "cluster_sizes": [24, 2, 1, 2, 19, 2, 5, 40], "heterogeneity": 0.13627517223358154, "quantization_error": 0.06663326919078827}
+{"episode_id": 723, "class_id": 66, "k_eff": 8, "foreground_patches": 58, "cluster_sizes": [6, 2, 14, 2, 7, 7, 13, 7], "heterogeneity": 0.12290006875991821, "quantization_error": 0.02372075617313385}
+{"episode_id": 724, "class_id": 72, "k_eff": 8, "foreground_patches": 139, "cluster_sizes": [26, 15, 1, 23, 15, 42, 12, 5], "heterogeneity": 0.2060975432395935, "quantization_error": 0.08831354975700378}
+{"episode_id": 725, "class_id": 78, "k_eff": 5, "foreground_patches": 21, "cluster_sizes": [8, 2, 2, 3, 6], "heterogeneity": 0.15009796619415283, "quantization_error": 0.034746501594781876}
+{"episode_id": 726, "class_id": 38, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [6, 2, 3, 6], "heterogeneity": 0.07428282499313354, "quantization_error": 0.017455216497182846}
+{"episode_id": 727, "class_id": 33, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.05590355396270752, "quantization_error": 0.055903565138578415}
+{"episode_id": 728, "class_id": 17, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [6, 5, 2, 10, 4, 6, 3, 3], "heterogeneity": 0.16187256574630737, "quantization_error": 0.042347945272922516}
+{"episode_id": 729, "class_id": 36, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [8, 4, 4, 4, 3, 2], "heterogeneity": 0.15836840867996216, "quantization_error": 0.03706185147166252}
+{"episode_id": 730, "class_id": 47, "k_eff": 8, "foreground_patches": 73, "cluster_sizes": [15, 1, 1, 1, 3, 21, 15, 16], "heterogeneity": 0.07583898305892944, "quantization_error": 0.03090089000761509}
+{"episode_id": 731, "class_id": 5, "k_eff": 8, "foreground_patches": 381, "cluster_sizes": [95, 9, 66, 2, 27, 104, 42, 36], "heterogeneity": 0.23494112491607666, "quantization_error": 0.12715581059455872}
+{"episode_id": 732, "class_id": 14, "k_eff": 8, "foreground_patches": 130, "cluster_sizes": [23, 9, 8, 23, 15, 28, 7, 17], "heterogeneity": 0.22015559673309326, "quantization_error": 0.1261320859193802}
+{"episode_id": 733, "class_id": 66, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [9, 2], "heterogeneity": 0.044746339321136475, "quantization_error": 0.026969032362103462}
+{"episode_id": 734, "class_id": 5, "k_eff": 8, "foreground_patches": 456, "cluster_sizes": [100, 56, 48, 62, 23, 56, 49, 62], "heterogeneity": 0.2728692889213562, "quantization_error": 0.12779657542705536}
+{"episode_id": 735, "class_id": 8, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [5, 6, 3, 2, 10, 1], "heterogeneity": 0.2251267433166504, "quantization_error": 0.04038073495030403}
+{"episode_id": 736, "class_id": 71, "k_eff": 7, "foreground_patches": 31, "cluster_sizes": [14, 1, 2, 1, 3, 9, 1], "heterogeneity": 0.07366186380386353, "quantization_error": 0.024712856858968735}
+{"episode_id": 737, "class_id": 62, "k_eff": 8, "foreground_patches": 76, "cluster_sizes": [9, 13, 9, 4, 11, 6, 12, 12], "heterogeneity": 0.21396267414093018, "quantization_error": 0.07584820687770844}
+{"episode_id": 738, "class_id": 58, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [10, 5, 1, 1, 2, 3, 6], "heterogeneity": 0.15739160776138306, "quantization_error": 0.030332911759614944}
+{"episode_id": 739, "class_id": 34, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.06288754940032959, "quantization_error": 0.03776254504919052}
+{"episode_id": 740, "class_id": 72, "k_eff": 1, "foreground_patches": 5, "cluster_sizes": [5], "heterogeneity": 0.03208804130554199, "quantization_error": 0.0320880301296711}
+{"episode_id": 741, "class_id": 38, "k_eff": 5, "foreground_patches": 23, "cluster_sizes": [10, 2, 5, 4, 2], "heterogeneity": 0.07855367660522461, "quantization_error": 0.024712199345231056}
+{"episode_id": 742, "class_id": 37, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.075747549533844, "quantization_error": 0.04809084162116051}
+{"episode_id": 743, "class_id": 8, "k_eff": 8, "foreground_patches": 79, "cluster_sizes": [25, 2, 4, 1, 21, 1, 9, 16], "heterogeneity": 0.14393919706344604, "quantization_error": 0.058627527207136154}
+{"episode_id": 744, "class_id": 21, "k_eff": 8, "foreground_patches": 93, "cluster_sizes": [49, 6, 8, 3, 11, 10, 2, 4], "heterogeneity": 0.18045222759246826, "quantization_error": 0.05836718901991844}
+{"episode_id": 745, "class_id": 37, "k_eff": 5, "foreground_patches": 21, "cluster_sizes": [9, 5, 3, 1, 3], "heterogeneity": 0.13955068588256836, "quantization_error": 0.05493175610899925}
+{"episode_id": 746, "class_id": 15, "k_eff": 8, "foreground_patches": 194, "cluster_sizes": [65, 9, 16, 28, 7, 31, 19, 19], "heterogeneity": 0.185233473777771, "quantization_error": 0.06997551023960114}
+{"episode_id": 747, "class_id": 15, "k_eff": 8, "foreground_patches": 251, "cluster_sizes": [66, 17, 22, 24, 29, 20, 55, 18], "heterogeneity": 0.18013054132461548, "quantization_error": 0.07606445997953415}
+{"episode_id": 748, "class_id": 51, "k_eff": 8, "foreground_patches": 41, "cluster_sizes": [12, 1, 1, 2, 2, 6, 4, 13], "heterogeneity": 0.09073454141616821, "quantization_error": 0.03201693296432495}
+{"episode_id": 749, "class_id": 67, "k_eff": 8, "foreground_patches": 728, "cluster_sizes": [246, 60, 46, 5, 105, 121, 88, 57], "heterogeneity": 0.3424713611602783, "quantization_error": 0.14388784766197205}
+{"episode_id": 750, "class_id": 74, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [7, 4, 4, 3, 2, 4, 6], "heterogeneity": 0.050663769245147705, "quantization_error": 0.017460297793149948}
+{"episode_id": 751, "class_id": 2, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [11, 1, 2], "heterogeneity": 0.0845792293548584, "quantization_error": 0.05263514816761017}
+{"episode_id": 752, "class_id": 2, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.07564139366149902, "quantization_error": 0.0756414458155632}
+{"episode_id": 753, "class_id": 32, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.046726226806640625, "quantization_error": 0.046726252883672714}
+{"episode_id": 754, "class_id": 0, "k_eff": 8, "foreground_patches": 133, "cluster_sizes": [55, 1, 1, 17, 10, 35, 11, 3], "heterogeneity": 0.3359423279762268, "quantization_error": 0.15668685734272003}
+{"episode_id": 755, "class_id": 76, "k_eff": 8, "foreground_patches": 156, "cluster_sizes": [27, 1, 14, 3, 23, 20, 19, 49], "heterogeneity": 0.15018248558044434, "quantization_error": 0.04492105171084404}
+{"episode_id": 756, "class_id": 77, "k_eff": 8, "foreground_patches": 66, "cluster_sizes": [34, 1, 1, 1, 2, 19, 3, 5], "heterogeneity": 0.07837867736816406, "quantization_error": 0.03429010510444641}
+{"episode_id": 757, "class_id": 58, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [9, 1, 3], "heterogeneity": 0.1875200867652893, "quantization_error": 0.08136824518442154}
+{"episode_id": 758, "class_id": 71, "k_eff": 8, "foreground_patches": 280, "cluster_sizes": [59, 19, 2, 39, 22, 28, 64, 47], "heterogeneity": 0.12372183799743652, "quantization_error": 0.06501837074756622}
+{"episode_id": 759, "class_id": 68, "k_eff": 8, "foreground_patches": 127, "cluster_sizes": [26, 28, 3, 3, 21, 21, 7, 18], "heterogeneity": 0.17727267742156982, "quantization_error": 0.0746569111943245}
+{"episode_id": 760, "class_id": 59, "k_eff": 8, "foreground_patches": 487, "cluster_sizes": [95, 9, 68, 81, 8, 100, 120, 6], "heterogeneity": 0.2589681148529053, "quantization_error": 0.1017783060669899}
+{"episode_id": 761, "class_id": 16, "k_eff": 8, "foreground_patches": 86, "cluster_sizes": [43, 2, 3, 4, 10, 9, 6, 9], "heterogeneity": 0.21370065212249756, "quantization_error": 0.10606086254119873}
+{"episode_id": 762, "class_id": 15, "k_eff": 8, "foreground_patches": 398, "cluster_sizes": [122, 23, 1, 69, 22, 62, 50, 49], "heterogeneity": 0.2334049940109253, "quantization_error": 0.100800059735775}
+{"episode_id": 763, "class_id": 18, "k_eff": 8, "foreground_patches": 203, "cluster_sizes": [51, 13, 5, 9, 18, 41, 30, 36], "heterogeneity": 0.19512939453125, "quantization_error": 0.0884823426604271}
+{"episode_id": 764, "class_id": 61, "k_eff": 8, "foreground_patches": 445, "cluster_sizes": [105, 8, 41, 16, 5, 78, 106, 86], "heterogeneity": 0.24315834045410156, "quantization_error": 0.12031395733356476}
+{"episode_id": 765, "class_id": 15, "k_eff": 8, "foreground_patches": 272, "cluster_sizes": [65, 1, 41, 17, 1, 84, 24, 39], "heterogeneity": 0.18967121839523315, "quantization_error": 0.09628692269325256}
+{"episode_id": 766, "class_id": 66, "k_eff": 8, "foreground_patches": 107, "cluster_sizes": [43, 2, 14, 9, 10, 3, 14, 12], "heterogeneity": 0.07162940502166748, "quantization_error": 0.03495180979371071}
+{"episode_id": 767, "class_id": 35, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.026802420616149902, "quantization_error": 0.02680233120918274}
+{"episode_id": 768, "class_id": 73, "k_eff": 8, "foreground_patches": 42, "cluster_sizes": [13, 1, 4, 1, 12, 1, 5, 5], "heterogeneity": 0.06717544794082642, "quantization_error": 0.022822894155979156}
+{"episode_id": 769, "class_id": 31, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [9, 4, 2], "heterogeneity": 0.0553169846534729, "quantization_error": 0.03429345414042473}
+{"episode_id": 770, "class_id": 27, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [13, 1, 2, 3, 7, 2, 2], "heterogeneity": 0.06651687622070312, "quantization_error": 0.021846815943717957}
+{"episode_id": 771, "class_id": 12, "k_eff": 8, "foreground_patches": 92, "cluster_sizes": [38, 1, 2, 6, 5, 16, 21, 3], "heterogeneity": 0.08091235160827637, "quantization_error": 0.0330408550798893}
+{"episode_id": 772, "class_id": 56, "k_eff": 8, "foreground_patches": 139, "cluster_sizes": [43, 22, 9, 8, 21, 5, 5, 26], "heterogeneity": 0.31696808338165283, "quantization_error": 0.113490991294384}
+{"episode_id": 773, "class_id": 66, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [7, 3, 4], "heterogeneity": 0.028616011142730713, "quantization_error": 0.01234031654894352}
+{"episode_id": 774, "class_id": 7, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [7, 6, 6, 1, 2, 3], "heterogeneity": 0.19461292028427124, "quantization_error": 0.04204694554209709}
+{"episode_id": 775, "class_id": 61, "k_eff": 8, "foreground_patches": 79, "cluster_sizes": [10, 3, 8, 8, 3, 18, 19, 10], "heterogeneity": 0.18435871601104736, "quantization_error": 0.049549002200365067}
+{"episode_id": 776, "class_id": 63, "k_eff": 8, "foreground_patches": 200, "cluster_sizes": [68, 13, 30, 15, 17, 20, 21, 16], "heterogeneity": 0.17434924840927124, "quantization_error": 0.04684242606163025}
+{"episode_id": 777, "class_id": 41, "k_eff": 8, "foreground_patches": 32, "cluster_sizes": [10, 2, 3, 6, 3, 2, 4, 2], "heterogeneity": 0.15146410465240479, "quantization_error": 0.05077643692493439}
+{"episode_id": 778, "class_id": 23, "k_eff": 8, "foreground_patches": 47, "cluster_sizes": [20, 3, 3, 7, 3, 6, 2, 3], "heterogeneity": 0.11879175901412964, "quantization_error": 0.03791111335158348}
+{"episode_id": 779, "class_id": 22, "k_eff": 8, "foreground_patches": 494, "cluster_sizes": [70, 10, 46, 42, 52, 133, 107, 34], "heterogeneity": 0.2133486270904541, "quantization_error": 0.10129892081022263}
+{"episode_id": 780, "class_id": 47, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [23, 3, 4, 1, 3, 4, 5, 5], "heterogeneity": 0.09014302492141724, "quantization_error": 0.0374608039855957}
+{"episode_id": 781, "class_id": 20, "k_eff": 8, "foreground_patches": 83, "cluster_sizes": [12, 9, 8, 17, 5, 12, 13, 7], "heterogeneity": 0.1516602635383606, "quantization_error": 0.06220227852463722}
+{"episode_id": 782, "class_id": 78, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [11, 2, 2, 2], "heterogeneity": 0.09850776195526123, "quantization_error": 0.047479771077632904}
+{"episode_id": 783, "class_id": 73, "k_eff": 8, "foreground_patches": 70, "cluster_sizes": [28, 1, 7, 1, 24, 2, 2, 5], "heterogeneity": 0.09994238615036011, "quantization_error": 0.02988828904926777}
+{"episode_id": 784, "class_id": 59, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [28, 2, 1, 2, 7, 1, 2, 5], "heterogeneity": 0.1615544557571411, "quantization_error": 0.05170191824436188}
+{"episode_id": 785, "class_id": 23, "k_eff": 8, "foreground_patches": 226, "cluster_sizes": [78, 8, 7, 17, 4, 62, 6, 44], "heterogeneity": 0.20079511404037476, "quantization_error": 0.10338547825813293}
+{"episode_id": 786, "class_id": 66, "k_eff": 8, "foreground_patches": 77, "cluster_sizes": [16, 1, 9, 4, 23, 5, 8, 11], "heterogeneity": 0.07087337970733643, "quantization_error": 0.022365283221006393}
+{"episode_id": 787, "class_id": 11, "k_eff": 8, "foreground_patches": 51, "cluster_sizes": [8, 4, 5, 6, 10, 10, 3, 5], "heterogeneity": 0.15758395195007324, "quantization_error": 0.04861585050821304}
+{"episode_id": 788, "class_id": 17, "k_eff": 8, "foreground_patches": 57, "cluster_sizes": [33, 5, 3, 5, 4, 2, 2, 3], "heterogeneity": 0.21207720041275024, "quantization_error": 0.09262191504240036}
+{"episode_id": 789, "class_id": 16, "k_eff": 6, "foreground_patches": 24, "cluster_sizes": [9, 1, 4, 8, 1, 1], "heterogeneity": 0.13692176342010498, "quantization_error": 0.05884461849927902}
+{"episode_id": 790, "class_id": 7, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [9, 1, 2], "heterogeneity": 0.1405625343322754, "quantization_error": 0.0796087384223938}
+{"episode_id": 791, "class_id": 48, "k_eff": 8, "foreground_patches": 561, "cluster_sizes": [395, 4, 86, 5, 5, 3, 57, 6], "heterogeneity": 0.2352699637413025, "quantization_error": 0.1082998737692833}
+{"episode_id": 792, "class_id": 33, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [8, 2, 5], "heterogeneity": 0.085784912109375, "quantization_error": 0.04586761072278023}
+{"episode_id": 793, "class_id": 30, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [9, 1], "heterogeneity": 0.07739108800888062, "quantization_error": 0.062439318746328354}
+{"episode_id": 794, "class_id": 52, "k_eff": 8, "foreground_patches": 249, "cluster_sizes": [25, 17, 22, 5, 17, 72, 15, 76], "heterogeneity": 0.2159549593925476, "quantization_error": 0.06873160600662231}
+{"episode_id": 795, "class_id": 40, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [8, 1, 2, 5], "heterogeneity": 0.09238791465759277, "quantization_error": 0.030042562633752823}
+{"episode_id": 796, "class_id": 50, "k_eff": 8, "foreground_patches": 129, "cluster_sizes": [66, 1, 3, 10, 9, 4, 4, 32], "heterogeneity": 0.10904675722122192, "quantization_error": 0.05493868514895439}
+{"episode_id": 797, "class_id": 69, "k_eff": 8, "foreground_patches": 61, "cluster_sizes": [33, 2, 1, 3, 4, 3, 7, 8], "heterogeneity": 0.19122856855392456, "quantization_error": 0.05829327553510666}
+{"episode_id": 798, "class_id": 50, "k_eff": 8, "foreground_patches": 163, "cluster_sizes": [70, 1, 5, 11, 27, 21, 2, 26], "heterogeneity": 0.11630213260650635, "quantization_error": 0.06247565895318985}
+{"episode_id": 799, "class_id": 66, "k_eff": 8, "foreground_patches": 64, "cluster_sizes": [18, 13, 2, 5, 4, 3, 9, 10], "heterogeneity": 0.1780151128768921, "quantization_error": 0.02693246491253376}
+{"episode_id": 800, "class_id": 79, "k_eff": 8, "foreground_patches": 160, "cluster_sizes": [36, 5, 18, 43, 16, 32, 2, 8], "heterogeneity": 0.21010822057724, "quantization_error": 0.08081751316785812}
+{"episode_id": 801, "class_id": 13, "k_eff": 8, "foreground_patches": 116, "cluster_sizes": [55, 15, 1, 1, 12, 5, 5, 22], "heterogeneity": 0.1268424391746521, "quantization_error": 0.051096294075250626}
+{"episode_id": 802, "class_id": 14, "k_eff": 8, "foreground_patches": 124, "cluster_sizes": [53, 1, 11, 19, 6, 6, 21, 7], "heterogeneity": 0.19430023431777954, "quantization_error": 0.08124073594808578}
+{"episode_id": 803, "class_id": 54, "k_eff": 8, "foreground_patches": 162, "cluster_sizes": [102, 1, 4, 32, 3, 1, 16, 3], "heterogeneity": 0.09613931179046631, "quantization_error": 0.06770993024110794}
+{"episode_id": 804, "class_id": 78, "k_eff": 8, "foreground_patches": 87, "cluster_sizes": [46, 1, 10, 6, 4, 1, 3, 16], "heterogeneity": 0.17132419347763062, "quantization_error": 0.06147183105349541}
+{"episode_id": 805, "class_id": 10, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [9, 2, 2, 4], "heterogeneity": 0.09641128778457642, "quantization_error": 0.03222893178462982}
+{"episode_id": 806, "class_id": 71, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [10, 1], "heterogeneity": 0.049003005027770996, "quantization_error": 0.03996825963258743}
+{"episode_id": 807, "class_id": 8, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [12, 5, 2, 3, 4, 8, 1, 4], "heterogeneity": 0.18094605207443237, "quantization_error": 0.062471903860569}
+{"episode_id": 808, "class_id": 31, "k_eff": 8, "foreground_patches": 33, "cluster_sizes": [9, 1, 2, 5, 6, 1, 5, 4], "heterogeneity": 0.13579398393630981, "quantization_error": 0.04284930229187012}
+{"episode_id": 809, "class_id": 33, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [4, 4], "heterogeneity": 0.10613363981246948, "quantization_error": 0.05222993344068527}
+{"episode_id": 810, "class_id": 77, "k_eff": 8, "foreground_patches": 38, "cluster_sizes": [15, 1, 2, 1, 1, 3, 9, 6], "heterogeneity": 0.07970207929611206, "quantization_error": 0.02973926067352295}
+{"episode_id": 811, "class_id": 14, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [13, 3, 2, 5, 1, 1], "heterogeneity": 0.2017025351524353, "quantization_error": 0.06472811847925186}
+{"episode_id": 812, "class_id": 17, "k_eff": 8, "foreground_patches": 119, "cluster_sizes": [52, 4, 3, 10, 11, 8, 9, 22], "heterogeneity": 0.15753662586212158, "quantization_error": 0.0690867006778717}
+{"episode_id": 813, "class_id": 57, "k_eff": 8, "foreground_patches": 231, "cluster_sizes": [113, 21, 1, 19, 41, 3, 14, 19], "heterogeneity": 0.20604461431503296, "quantization_error": 0.08405085653066635}
+{"episode_id": 814, "class_id": 23, "k_eff": 8, "foreground_patches": 59, "cluster_sizes": [20, 4, 1, 7, 8, 4, 6, 9], "heterogeneity": 0.15568870306015015, "quantization_error": 0.05067497491836548}
+{"episode_id": 815, "class_id": 76, "k_eff": 8, "foreground_patches": 232, "cluster_sizes": [43, 21, 6, 19, 60, 10, 38, 35], "heterogeneity": 0.2113153338432312, "quantization_error": 0.06641826033592224}
+{"episode_id": 816, "class_id": 70, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [9, 1], "heterogeneity": 0.1445813775062561, "quantization_error": 0.10660380125045776}
+{"episode_id": 817, "class_id": 58, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [11, 9, 3, 1, 5, 2, 3, 5], "heterogeneity": 0.20041769742965698, "quantization_error": 0.0396404042840004}
+{"episode_id": 818, "class_id": 9, "k_eff": 8, "foreground_patches": 35, "cluster_sizes": [12, 2, 1, 5, 10, 1, 3, 1], "heterogeneity": 0.09574681520462036, "quantization_error": 0.027491040527820587}
+{"episode_id": 819, "class_id": 37, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [9, 1], "heterogeneity": 0.10297214984893799, "quantization_error": 0.07100621610879898}
+{"episode_id": 820, "class_id": 61, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [7, 1, 6, 2, 5, 6], "heterogeneity": 0.15343427658081055, "quantization_error": 0.033942099660634995}
+{"episode_id": 821, "class_id": 31, "k_eff": 8, "foreground_patches": 121, "cluster_sizes": [27, 3, 22, 24, 5, 4, 11, 25], "heterogeneity": 0.11494189500808716, "quantization_error": 0.045506980270147324}
+{"episode_id": 822, "class_id": 57, "k_eff": 8, "foreground_patches": 125, "cluster_sizes": [31, 7, 6, 6, 14, 31, 15, 15], "heterogeneity": 0.28014856576919556, "quantization_error": 0.09252319484949112}
+{"episode_id": 823, "class_id": 62, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [4, 3, 2, 7], "heterogeneity": 0.13826674222946167, "quantization_error": 0.042918816208839417}
+{"episode_id": 824, "class_id": 54, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [11, 1, 1], "heterogeneity": 0.1025037169456482, "quantization_error": 0.061250459402799606}
+{"episode_id": 825, "class_id": 40, "k_eff": 8, "foreground_patches": 43, "cluster_sizes": [16, 3, 1, 4, 6, 5, 2, 6], "heterogeneity": 0.20840340852737427, "quantization_error": 0.04508262872695923}
+{"episode_id": 826, "class_id": 9, "k_eff": 8, "foreground_patches": 98, "cluster_sizes": [32, 1, 1, 15, 1, 2, 18, 28], "heterogeneity": 0.13496524095535278, "quantization_error": 0.05001138895750046}
+{"episode_id": 827, "class_id": 51, "k_eff": 1, "foreground_patches": 5, "cluster_sizes": [5], "heterogeneity": 0.0242423415184021, "quantization_error": 0.024242354556918144}
+{"episode_id": 828, "class_id": 73, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [10, 2, 2, 2], "heterogeneity": 0.05446213483810425, "quantization_error": 0.02639104053378105}
+{"episode_id": 829, "class_id": 57, "k_eff": 8, "foreground_patches": 519, "cluster_sizes": [158, 4, 1, 15, 12, 82, 114, 133], "heterogeneity": 0.11964672803878784, "quantization_error": 0.07686717808246613}
+{"episode_id": 830, "class_id": 79, "k_eff": 8, "foreground_patches": 147, "cluster_sizes": [45, 3, 15, 2, 22, 19, 32, 9], "heterogeneity": 0.20284771919250488, "quantization_error": 0.0475609265267849}
+{"episode_id": 831, "class_id": 60, "k_eff": 7, "foreground_patches": 29, "cluster_sizes": [6, 6, 1, 1, 2, 7, 6], "heterogeneity": 0.24780327081680298, "quantization_error": 0.07609451562166214}
+{"episode_id": 832, "class_id": 65, "k_eff": 8, "foreground_patches": 48, "cluster_sizes": [10, 2, 1, 3, 15, 12, 1, 4], "heterogeneity": 0.12543118000030518, "quantization_error": 0.04131590574979782}
+{"episode_id": 833, "class_id": 46, "k_eff": 8, "foreground_patches": 379, "cluster_sizes": [99, 20, 9, 18, 85, 45, 83, 20], "heterogeneity": 0.17274057865142822, "quantization_error": 0.06831273436546326}
+{"episode_id": 834, "class_id": 22, "k_eff": 8, "foreground_patches": 271, "cluster_sizes": [73, 10, 23, 43, 7, 23, 28, 64], "heterogeneity": 0.20960724353790283, "quantization_error": 0.0917975977063179}
+{"episode_id": 835, "class_id": 63, "k_eff": 4, "foreground_patches": 17, "cluster_sizes": [11, 2, 1, 3], "heterogeneity": 0.08388739824295044, "quantization_error": 0.03243938833475113}
+{"episode_id": 836, "class_id": 31, "k_eff": 8, "foreground_patches": 153, "cluster_sizes": [49, 22, 11, 5, 7, 14, 39, 6], "heterogeneity": 0.15261727571487427, "quantization_error": 0.06715845316648483}
+{"episode_id": 837, "class_id": 61, "k_eff": 8, "foreground_patches": 42, "cluster_sizes": [10, 6, 3, 6, 1, 6, 9, 1], "heterogeneity": 0.14411550760269165, "quantization_error": 0.02858276665210724}
+{"episode_id": 838, "class_id": 13, "k_eff": 1, "foreground_patches": 7, "cluster_sizes": [7], "heterogeneity": 0.05647110939025879, "quantization_error": 0.05647115409374237}
+{"episode_id": 839, "class_id": 48, "k_eff": 8, "foreground_patches": 287, "cluster_sizes": [69, 24, 6, 54, 18, 20, 61, 35], "heterogeneity": 0.2693808078765869, "quantization_error": 0.10991820693016052}
+{"episode_id": 840, "class_id": 16, "k_eff": 8, "foreground_patches": 115, "cluster_sizes": [36, 16, 1, 18, 15, 2, 11, 16], "heterogeneity": 0.20376700162887573, "quantization_error": 0.06645266711711884}
+{"episode_id": 841, "class_id": 17, "k_eff": 8, "foreground_patches": 177, "cluster_sizes": [57, 4, 8, 27, 13, 36, 31, 1], "heterogeneity": 0.26885730028152466, "quantization_error": 0.13057681918144226}
+{"episode_id": 842, "class_id": 21, "k_eff": 8, "foreground_patches": 412, "cluster_sizes": [56, 35, 61, 39, 72, 49, 74, 26], "heterogeneity": 0.18601983785629272, "quantization_error": 0.08517400920391083}
+{"episode_id": 843, "class_id": 70, "k_eff": 8, "foreground_patches": 55, "cluster_sizes": [10, 3, 11, 1, 3, 6, 3, 18], "heterogeneity": 0.11300939321517944, "quantization_error": 0.036265429109334946}
+{"episode_id": 844, "class_id": 36, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [11, 1, 1], "heterogeneity": 0.07927107810974121, "quantization_error": 0.0401039682328701}
+{"episode_id": 845, "class_id": 33, "k_eff": 8, "foreground_patches": 189, "cluster_sizes": [122, 2, 1, 16, 8, 24, 13, 3], "heterogeneity": 0.19183701276779175, "quantization_error": 0.10208304226398468}
+{"episode_id": 846, "class_id": 72, "k_eff": 8, "foreground_patches": 141, "cluster_sizes": [39, 5, 2, 7, 17, 18, 30, 23], "heterogeneity": 0.15995264053344727, "quantization_error": 0.0659792348742485}
+{"episode_id": 847, "class_id": 77, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [6, 1, 1, 3, 5, 8, 12, 3], "heterogeneity": 0.12450110912322998, "quantization_error": 0.05004536733031273}
+{"episode_id": 848, "class_id": 15, "k_eff": 8, "foreground_patches": 304, "cluster_sizes": [96, 9, 23, 14, 63, 51, 25, 23], "heterogeneity": 0.22726166248321533, "quantization_error": 0.10198666900396347}
+{"episode_id": 849, "class_id": 69, "k_eff": 8, "foreground_patches": 45, "cluster_sizes": [8, 2, 10, 7, 4, 4, 5, 5], "heterogeneity": 0.11875730752944946, "quantization_error": 0.029164722189307213}
+{"episode_id": 850, "class_id": 66, "k_eff": 8, "foreground_patches": 77, "cluster_sizes": [40, 2, 4, 9, 6, 1, 14, 1], "heterogeneity": 0.15732884407043457, "quantization_error": 0.04394708201289177}
+{"episode_id": 851, "class_id": 54, "k_eff": 8, "foreground_patches": 498, "cluster_sizes": [127, 4, 72, 71, 96, 1, 61, 66], "heterogeneity": 0.22005605697631836, "quantization_error": 0.09318473190069199}
+{"episode_id": 852, "class_id": 23, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [9, 1, 3], "heterogeneity": 0.12745869159698486, "quantization_error": 0.07215698808431625}
+{"episode_id": 853, "class_id": 15, "k_eff": 8, "foreground_patches": 115, "cluster_sizes": [32, 1, 12, 12, 5, 22, 2, 29], "heterogeneity": 0.16074663400650024, "quantization_error": 0.06789927184581757}
+{"episode_id": 854, "class_id": 66, "k_eff": 8, "foreground_patches": 110, "cluster_sizes": [37, 1, 1, 7, 19, 12, 17, 16], "heterogeneity": 0.08623164892196655, "quantization_error": 0.03749143332242966}
+{"episode_id": 855, "class_id": 44, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.1225929856300354, "quantization_error": 0.07383500784635544}
+{"episode_id": 856, "class_id": 52, "k_eff": 8, "foreground_patches": 34, "cluster_sizes": [2, 4, 2, 7, 2, 9, 4, 4], "heterogeneity": 0.12595480680465698, "quantization_error": 0.026334112510085106}
+{"episode_id": 857, "class_id": 60, "k_eff": 8, "foreground_patches": 42, "cluster_sizes": [8, 5, 1, 1, 1, 4, 17, 5], "heterogeneity": 0.15929806232452393, "quantization_error": 0.037562720477581024}
+{"episode_id": 858, "class_id": 57, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [6, 2], "heterogeneity": 0.08575326204299927, "quantization_error": 0.05157814174890518}
+{"episode_id": 859, "class_id": 29, "k_eff": 8, "foreground_patches": 53, "cluster_sizes": [10, 1, 3, 6, 10, 10, 7, 6], "heterogeneity": 0.06850361824035645, "quantization_error": 0.026416849344968796}
+{"episode_id": 860, "class_id": 59, "k_eff": 8, "foreground_patches": 350, "cluster_sizes": [82, 19, 1, 6, 39, 80, 74, 49], "heterogeneity": 0.1404169797897339, "quantization_error": 0.04681688919663429}
+{"episode_id": 861, "class_id": 2, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [9, 2, 1, 4], "heterogeneity": 0.16231906414031982, "quantization_error": 0.08629793673753738}
+{"episode_id": 862, "class_id": 69, "k_eff": 8, "foreground_patches": 101, "cluster_sizes": [59, 2, 5, 9, 9, 13, 3, 1], "heterogeneity": 0.18361854553222656, "quantization_error": 0.06315436959266663}
+{"episode_id": 863, "class_id": 75, "k_eff": 8, "foreground_patches": 270, "cluster_sizes": [105, 11, 3, 36, 41, 47, 20, 7], "heterogeneity": 0.2947123646736145, "quantization_error": 0.1510736495256424}
+{"episode_id": 864, "class_id": 62, "k_eff": 8, "foreground_patches": 100, "cluster_sizes": [25, 2, 3, 1, 7, 25, 11, 26], "heterogeneity": 0.10753262042999268, "quantization_error": 0.04225108027458191}
+{"episode_id": 865, "class_id": 61, "k_eff": 8, "foreground_patches": 267, "cluster_sizes": [120, 53, 15, 17, 21, 24, 9, 8], "heterogeneity": 0.2950480580329895, "quantization_error": 0.09965472668409348}
+{"episode_id": 866, "class_id": 79, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [6, 6, 2], "heterogeneity": 0.300378680229187, "quantization_error": 0.0926332101225853}
+{"episode_id": 867, "class_id": 46, "k_eff": 2, "foreground_patches": 10, "cluster_sizes": [7, 3], "heterogeneity": 0.14217281341552734, "quantization_error": 0.06700307130813599}
+{"episode_id": 868, "class_id": 47, "k_eff": 6, "foreground_patches": 24, "cluster_sizes": [11, 1, 3, 3, 3, 3], "heterogeneity": 0.07918983697891235, "quantization_error": 0.024416442960500717}
+{"episode_id": 869, "class_id": 72, "k_eff": 8, "foreground_patches": 45, "cluster_sizes": [8, 2, 1, 6, 4, 6, 9, 9], "heterogeneity": 0.11263322830200195, "quantization_error": 0.028776319697499275}
+{"episode_id": 870, "class_id": 43, "k_eff": 3, "foreground_patches": 15, "cluster_sizes": [9, 2, 4], "heterogeneity": 0.08344417810440063, "quantization_error": 0.04351915791630745}
+{"episode_id": 871, "class_id": 74, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [14, 2, 3, 2, 3, 3], "heterogeneity": 0.0943416953086853, "quantization_error": 0.028630319982767105}
+{"episode_id": 872, "class_id": 58, "k_eff": 8, "foreground_patches": 73, "cluster_sizes": [38, 4, 1, 4, 6, 6, 10, 4], "heterogeneity": 0.17615127563476562, "quantization_error": 0.07201819121837616}
+{"episode_id": 873, "class_id": 65, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.027337968349456787, "quantization_error": 0.02733805775642395}
+{"episode_id": 874, "class_id": 77, "k_eff": 8, "foreground_patches": 210, "cluster_sizes": [55, 1, 2, 3, 67, 20, 24, 38], "heterogeneity": 0.1123650074005127, "quantization_error": 0.057515136897563934}
+{"episode_id": 875, "class_id": 35, "k_eff": 8, "foreground_patches": 313, "cluster_sizes": [104, 20, 7, 8, 52, 44, 60, 18], "heterogeneity": 0.12678122520446777, "quantization_error": 0.05805235356092453}
+{"episode_id": 876, "class_id": 70, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [6, 1, 5], "heterogeneity": 0.06855159997940063, "quantization_error": 0.0293719619512558}
+{"episode_id": 877, "class_id": 43, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [10, 2, 1], "heterogeneity": 0.046007513999938965, "quantization_error": 0.026489749550819397}
+{"episode_id": 878, "class_id": 47, "k_eff": 8, "foreground_patches": 109, "cluster_sizes": [59, 4, 1, 4, 3, 8, 16, 14], "heterogeneity": 0.11120349168777466, "quantization_error": 0.04999365285038948}
+{"episode_id": 879, "class_id": 56, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [7, 2, 5], "heterogeneity": 0.16502583026885986, "quantization_error": 0.08090028166770935}
+{"episode_id": 880, "class_id": 45, "k_eff": 8, "foreground_patches": 913, "cluster_sizes": [153, 87, 93, 59, 150, 141, 173, 57], "heterogeneity": 0.33393025398254395, "quantization_error": 0.09374187886714935}
+{"episode_id": 881, "class_id": 33, "k_eff": 8, "foreground_patches": 317, "cluster_sizes": [97, 4, 39, 8, 88, 7, 36, 38], "heterogeneity": 0.23138213157653809, "quantization_error": 0.09907539188861847}
+{"episode_id": 882, "class_id": 77, "k_eff": 8, "foreground_patches": 366, "cluster_sizes": [267, 1, 3, 35, 18, 12, 9, 21], "heterogeneity": 0.20291119813919067, "quantization_error": 0.12884129583835602}
+{"episode_id": 883, "class_id": 48, "k_eff": 8, "foreground_patches": 310, "cluster_sizes": [57, 2, 3, 37, 80, 38, 21, 72], "heterogeneity": 0.21716761589050293, "quantization_error": 0.08443953096866608}
+{"episode_id": 884, "class_id": 46, "k_eff": 8, "foreground_patches": 246, "cluster_sizes": [75, 3, 16, 30, 10, 60, 5, 47], "heterogeneity": 0.10021549463272095, "quantization_error": 0.044234566390514374}
+{"episode_id": 885, "class_id": 28, "k_eff": 8, "foreground_patches": 103, "cluster_sizes": [26, 9, 4, 8, 11, 18, 10, 17], "heterogeneity": 0.0886719822883606, "quantization_error": 0.03630368784070015}
+{"episode_id": 886, "class_id": 78, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [17, 1, 1, 3, 4, 1, 1], "heterogeneity": 0.0762556791305542, "quantization_error": 0.019585808739066124}
+{"episode_id": 887, "class_id": 47, "k_eff": 8, "foreground_patches": 76, "cluster_sizes": [11, 5, 4, 2, 13, 3, 9, 29], "heterogeneity": 0.11821603775024414, "quantization_error": 0.04238263517618179}
+{"episode_id": 888, "class_id": 73, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [6, 5, 1], "heterogeneity": 0.15924042463302612, "quantization_error": 0.051821157336235046}
+{"episode_id": 889, "class_id": 39, "k_eff": 8, "foreground_patches": 56, "cluster_sizes": [17, 3, 5, 2, 3, 1, 12, 13], "heterogeneity": 0.13841378688812256, "quantization_error": 0.04577432572841644}
+{"episode_id": 890, "class_id": 31, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [10, 1, 3, 2], "heterogeneity": 0.06108194589614868, "quantization_error": 0.03005702793598175}
+{"episode_id": 891, "class_id": 16, "k_eff": 8, "foreground_patches": 52, "cluster_sizes": [10, 5, 2, 6, 7, 3, 7, 12], "heterogeneity": 0.16842585802078247, "quantization_error": 0.06475543975830078}
+{"episode_id": 892, "class_id": 54, "k_eff": 8, "foreground_patches": 147, "cluster_sizes": [40, 2, 3, 2, 19, 43, 20, 18], "heterogeneity": 0.15251904726028442, "quantization_error": 0.07150351256132126}
+{"episode_id": 893, "class_id": 56, "k_eff": 8, "foreground_patches": 78, "cluster_sizes": [22, 5, 1, 2, 8, 8, 18, 14], "heterogeneity": 0.10681909322738647, "quantization_error": 0.04063164070248604}
+{"episode_id": 894, "class_id": 9, "k_eff": 5, "foreground_patches": 22, "cluster_sizes": [14, 1, 3, 1, 3], "heterogeneity": 0.122825026512146, "quantization_error": 0.038578253239393234}
+{"episode_id": 895, "class_id": 55, "k_eff": 8, "foreground_patches": 115, "cluster_sizes": [71, 2, 8, 17, 5, 5, 2, 5], "heterogeneity": 0.15272873640060425, "quantization_error": 0.05749775841832161}
+{"episode_id": 896, "class_id": 76, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [5, 3], "heterogeneity": 0.05344921350479126, "quantization_error": 0.02879108488559723}
+{"episode_id": 897, "class_id": 57, "k_eff": 8, "foreground_patches": 59, "cluster_sizes": [10, 1, 3, 11, 14, 12, 7, 1], "heterogeneity": 0.11819946765899658, "quantization_error": 0.04123120382428169}
+{"episode_id": 898, "class_id": 57, "k_eff": 8, "foreground_patches": 213, "cluster_sizes": [107, 6, 42, 7, 3, 9, 28, 11], "heterogeneity": 0.21021127700805664, "quantization_error": 0.07974302023649216}
+{"episode_id": 899, "class_id": 14, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [10, 1, 2], "heterogeneity": 0.07530319690704346, "quantization_error": 0.03638181462883949}
+{"episode_id": 900, "class_id": 28, "k_eff": 8, "foreground_patches": 456, "cluster_sizes": [191, 33, 78, 4, 6, 136, 2, 6], "heterogeneity": 0.250396192073822, "quantization_error": 0.14451074600219727}
+{"episode_id": 901, "class_id": 66, "k_eff": 6, "foreground_patches": 26, "cluster_sizes": [9, 7, 3, 1, 3, 3], "heterogeneity": 0.1345919966697693, "quantization_error": 0.01969130150973797}
+{"episode_id": 902, "class_id": 4, "k_eff": 8, "foreground_patches": 146, "cluster_sizes": [62, 1, 16, 1, 22, 5, 2, 37], "heterogeneity": 0.08283257484436035, "quantization_error": 0.034695740789175034}
+{"episode_id": 903, "class_id": 23, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [15, 1, 2, 4, 3, 9, 2, 3], "heterogeneity": 0.16663742065429688, "quantization_error": 0.050140246748924255}
+{"episode_id": 904, "class_id": 22, "k_eff": 8, "foreground_patches": 119, "cluster_sizes": [41, 10, 3, 1, 4, 14, 41, 5], "heterogeneity": 0.1491760015487671, "quantization_error": 0.06497164815664291}
+{"episode_id": 905, "class_id": 46, "k_eff": 8, "foreground_patches": 36, "cluster_sizes": [7, 1, 1, 2, 3, 4, 9, 9], "heterogeneity": 0.059607088565826416, "quantization_error": 0.018672846257686615}
+{"episode_id": 906, "class_id": 3, "k_eff": 8, "foreground_patches": 471, "cluster_sizes": [59, 35, 58, 54, 83, 79, 51, 52], "heterogeneity": 0.2780182361602783, "quantization_error": 0.14725133776664734}
+{"episode_id": 907, "class_id": 29, "k_eff": 8, "foreground_patches": 44, "cluster_sizes": [16, 2, 3, 3, 5, 6, 4, 5], "heterogeneity": 0.132285475730896, "quantization_error": 0.031326621770858765}
+{"episode_id": 908, "class_id": 55, "k_eff": 8, "foreground_patches": 148, "cluster_sizes": [79, 3, 8, 1, 23, 2, 17, 15], "heterogeneity": 0.11903005838394165, "quantization_error": 0.0590425580739975}
+{"episode_id": 909, "class_id": 65, "k_eff": 8, "foreground_patches": 87, "cluster_sizes": [17, 6, 4, 2, 17, 14, 24, 3], "heterogeneity": 0.16851305961608887, "quantization_error": 0.0572701059281826}
+{"episode_id": 910, "class_id": 25, "k_eff": 8, "foreground_patches": 36, "cluster_sizes": [12, 2, 2, 5, 4, 3, 5, 3], "heterogeneity": 0.07425171136856079, "quantization_error": 0.02265872433781624}
+{"episode_id": 911, "class_id": 73, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [12, 1, 1, 2], "heterogeneity": 0.07568162679672241, "quantization_error": 0.03580052778124809}
+{"episode_id": 912, "class_id": 4, "k_eff": 8, "foreground_patches": 53, "cluster_sizes": [18, 2, 1, 8, 2, 11, 3, 8], "heterogeneity": 0.1129608154296875, "quantization_error": 0.04486437141895294}
+{"episode_id": 913, "class_id": 76, "k_eff": 8, "foreground_patches": 179, "cluster_sizes": [69, 2, 4, 13, 12, 28, 16, 35], "heterogeneity": 0.17715537548065186, "quantization_error": 0.07508771866559982}
+{"episode_id": 914, "class_id": 50, "k_eff": 8, "foreground_patches": 338, "cluster_sizes": [127, 14, 25, 65, 5, 61, 2, 39], "heterogeneity": 0.15626227855682373, "quantization_error": 0.06994260102510452}
+{"episode_id": 915, "class_id": 53, "k_eff": 8, "foreground_patches": 429, "cluster_sizes": [139, 11, 29, 23, 151, 21, 37, 18], "heterogeneity": 0.18365997076034546, "quantization_error": 0.09025122970342636}
+{"episode_id": 916, "class_id": 75, "k_eff": 8, "foreground_patches": 45, "cluster_sizes": [26, 3, 1, 2, 4, 2, 2, 5], "heterogeneity": 0.15545964241027832, "quantization_error": 0.05006590113043785}
+{"episode_id": 917, "class_id": 39, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [10, 1, 6, 2], "heterogeneity": 0.14868170022964478, "quantization_error": 0.06198345869779587}
+{"episode_id": 918, "class_id": 77, "k_eff": 8, "foreground_patches": 61, "cluster_sizes": [19, 2, 2, 8, 2, 9, 1, 18], "heterogeneity": 0.09399884939193726, "quantization_error": 0.039942141622304916}
+{"episode_id": 919, "class_id": 5, "k_eff": 8, "foreground_patches": 354, "cluster_sizes": [80, 16, 26, 20, 47, 46, 68, 51], "heterogeneity": 0.26010072231292725, "quantization_error": 0.14389009773731232}
+{"episode_id": 920, "class_id": 77, "k_eff": 8, "foreground_patches": 49, "cluster_sizes": [23, 1, 5, 4, 1, 4, 4, 7], "heterogeneity": 0.1240772008895874, "quantization_error": 0.0454501211643219}
+{"episode_id": 921, "class_id": 50, "k_eff": 8, "foreground_patches": 65, "cluster_sizes": [35, 2, 1, 10, 4, 8, 1, 4], "heterogeneity": 0.057333171367645264, "quantization_error": 0.026882095262408257}
+{"episode_id": 922, "class_id": 14, "k_eff": 8, "foreground_patches": 69, "cluster_sizes": [16, 3, 3, 3, 4, 10, 15, 15], "heterogeneity": 0.14196014404296875, "quantization_error": 0.060161493718624115}
+{"episode_id": 923, "class_id": 23, "k_eff": 8, "foreground_patches": 454, "cluster_sizes": [74, 33, 42, 48, 84, 68, 82, 23], "heterogeneity": 0.20715880393981934, "quantization_error": 0.09109273552894592}
+{"episode_id": 924, "class_id": 19, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [7, 1, 5], "heterogeneity": 0.1330428123474121, "quantization_error": 0.0664694681763649}
+{"episode_id": 925, "class_id": 76, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [6, 5, 2], "heterogeneity": 0.09705764055252075, "quantization_error": 0.042005863040685654}
+{"episode_id": 926, "class_id": 49, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [11, 1, 1], "heterogeneity": 0.08616131544113159, "quantization_error": 0.05370252579450607}
+{"episode_id": 927, "class_id": 26, "k_eff": 5, "foreground_patches": 21, "cluster_sizes": [12, 1, 3, 1, 4], "heterogeneity": 0.04995441436767578, "quantization_error": 0.022433148697018623}
+{"episode_id": 928, "class_id": 29, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [8, 1, 3, 7], "heterogeneity": 0.07150769233703613, "quantization_error": 0.025100236758589745}
+{"episode_id": 929, "class_id": 45, "k_eff": 8, "foreground_patches": 432, "cluster_sizes": [115, 92, 37, 23, 31, 65, 30, 39], "heterogeneity": 0.3229173421859741, "quantization_error": 0.10019257664680481}
+{"episode_id": 930, "class_id": 68, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [5, 4], "heterogeneity": 0.11659747362136841, "quantization_error": 0.06042279675602913}
+{"episode_id": 931, "class_id": 10, "k_eff": 8, "foreground_patches": 137, "cluster_sizes": [28, 2, 32, 4, 14, 14, 11, 32], "heterogeneity": 0.1593313217163086, "quantization_error": 0.06408485025167465}
+{"episode_id": 932, "class_id": 19, "k_eff": 8, "foreground_patches": 290, "cluster_sizes": [89, 4, 14, 24, 24, 50, 55, 30], "heterogeneity": 0.26173096895217896, "quantization_error": 0.1335589736700058}
+{"episode_id": 933, "class_id": 7, "k_eff": 8, "foreground_patches": 147, "cluster_sizes": [62, 8, 12, 23, 14, 7, 7, 14], "heterogeneity": 0.18253254890441895, "quantization_error": 0.06042926758527756}
+{"episode_id": 934, "class_id": 55, "k_eff": 8, "foreground_patches": 266, "cluster_sizes": [155, 15, 2, 8, 13, 34, 38, 1], "heterogeneity": 0.19688284397125244, "quantization_error": 0.09616829454898834}
+{"episode_id": 935, "class_id": 77, "k_eff": 8, "foreground_patches": 158, "cluster_sizes": [49, 1, 9, 3, 5, 36, 38, 17], "heterogeneity": 0.16813379526138306, "quantization_error": 0.07384562492370605}
+{"episode_id": 936, "class_id": 25, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [6, 2, 3, 9, 4, 3], "heterogeneity": 0.08589088916778564, "quantization_error": 0.030823398381471634}
+{"episode_id": 937, "class_id": 78, "k_eff": 8, "foreground_patches": 87, "cluster_sizes": [46, 1, 10, 6, 4, 1, 3, 16], "heterogeneity": 0.17132419347763062, "quantization_error": 0.06147183105349541}
+{"episode_id": 938, "class_id": 18, "k_eff": 8, "foreground_patches": 60, "cluster_sizes": [21, 1, 4, 2, 7, 15, 8, 2], "heterogeneity": 0.1308971643447876, "quantization_error": 0.0591183640062809}
+{"episode_id": 939, "class_id": 60, "k_eff": 8, "foreground_patches": 986, "cluster_sizes": [247, 74, 28, 143, 265, 31, 104, 94], "heterogeneity": 0.391890287399292, "quantization_error": 0.1440815031528473}
+{"episode_id": 940, "class_id": 71, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [7, 5, 4, 3], "heterogeneity": 0.12741392850875854, "quantization_error": 0.04103032127022743}
+{"episode_id": 941, "class_id": 11, "k_eff": 8, "foreground_patches": 54, "cluster_sizes": [12, 2, 6, 5, 6, 4, 6, 13], "heterogeneity": 0.09568750858306885, "quantization_error": 0.03597085922956467}
+{"episode_id": 942, "class_id": 67, "k_eff": 8, "foreground_patches": 462, "cluster_sizes": [64, 39, 91, 36, 34, 94, 46, 58], "heterogeneity": 0.2390139102935791, "quantization_error": 0.09047537297010422}
+{"episode_id": 943, "class_id": 16, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [9, 2, 3, 2, 4], "heterogeneity": 0.1396309733390808, "quantization_error": 0.06285186856985092}
+{"episode_id": 944, "class_id": 68, "k_eff": 8, "foreground_patches": 38, "cluster_sizes": [8, 1, 3, 4, 2, 13, 4, 3], "heterogeneity": 0.08722138404846191, "quantization_error": 0.026705609634518623}
+{"episode_id": 945, "class_id": 34, "k_eff": 7, "foreground_patches": 29, "cluster_sizes": [15, 1, 6, 2, 2, 2, 1], "heterogeneity": 0.09812134504318237, "quantization_error": 0.03048129752278328}
+{"episode_id": 946, "class_id": 78, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [7, 2, 3], "heterogeneity": 0.05488163232803345, "quantization_error": 0.026561787351965904}
+{"episode_id": 947, "class_id": 59, "k_eff": 8, "foreground_patches": 95, "cluster_sizes": [32, 4, 15, 1, 11, 8, 8, 16], "heterogeneity": 0.22700375318527222, "quantization_error": 0.08769655972719193}
+{"episode_id": 948, "class_id": 30, "k_eff": 7, "foreground_patches": 30, "cluster_sizes": [8, 2, 3, 3, 5, 3, 6], "heterogeneity": 0.14210039377212524, "quantization_error": 0.04914608970284462}
+{"episode_id": 949, "class_id": 63, "k_eff": 2, "foreground_patches": 9, "cluster_sizes": [8, 1], "heterogeneity": 0.044075965881347656, "quantization_error": 0.03374083340167999}
+{"episode_id": 950, "class_id": 50, "k_eff": 8, "foreground_patches": 87, "cluster_sizes": [29, 1, 1, 5, 2, 4, 19, 26], "heterogeneity": 0.03495234251022339, "quantization_error": 0.01617787405848503}
+{"episode_id": 951, "class_id": 55, "k_eff": 8, "foreground_patches": 198, "cluster_sizes": [28, 5, 46, 11, 23, 10, 46, 29], "heterogeneity": 0.29040539264678955, "quantization_error": 0.08699917048215866}
+{"episode_id": 952, "class_id": 55, "k_eff": 8, "foreground_patches": 41, "cluster_sizes": [6, 1, 6, 9, 2, 9, 1, 7], "heterogeneity": 0.0722513198852539, "quantization_error": 0.021805185824632645}
+{"episode_id": 953, "class_id": 57, "k_eff": 8, "foreground_patches": 77, "cluster_sizes": [35, 1, 1, 13, 4, 9, 12, 2], "heterogeneity": 0.06583595275878906, "quantization_error": 0.029015308246016502}
+{"episode_id": 954, "class_id": 47, "k_eff": 8, "foreground_patches": 108, "cluster_sizes": [84, 1, 6, 3, 8, 1, 2, 3], "heterogeneity": 0.09507066011428833, "quantization_error": 0.04668954759836197}
+{"episode_id": 955, "class_id": 55, "k_eff": 6, "foreground_patches": 27, "cluster_sizes": [19, 1, 2, 3, 1, 1], "heterogeneity": 0.09473782777786255, "quantization_error": 0.03165261447429657}
+{"episode_id": 956, "class_id": 14, "k_eff": 8, "foreground_patches": 133, "cluster_sizes": [40, 2, 18, 13, 31, 5, 21, 3], "heterogeneity": 0.23595690727233887, "quantization_error": 0.08898455649614334}
+{"episode_id": 957, "class_id": 53, "k_eff": 8, "foreground_patches": 364, "cluster_sizes": [107, 3, 49, 29, 68, 22, 50, 36], "heterogeneity": 0.2366146445274353, "quantization_error": 0.09573023021221161}
+{"episode_id": 958, "class_id": 25, "k_eff": 8, "foreground_patches": 117, "cluster_sizes": [34, 4, 3, 22, 13, 17, 11, 13], "heterogeneity": 0.09045463800430298, "quantization_error": 0.05178709700703621}
+{"episode_id": 959, "class_id": 17, "k_eff": 8, "foreground_patches": 85, "cluster_sizes": [33, 5, 12, 7, 12, 7, 1, 8], "heterogeneity": 0.20214420557022095, "quantization_error": 0.07680826634168625}
+{"episode_id": 960, "class_id": 33, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [8, 2, 2], "heterogeneity": 0.06072109937667847, "quantization_error": 0.03296419233083725}
+{"episode_id": 961, "class_id": 43, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [9, 3, 1], "heterogeneity": 0.06257939338684082, "quantization_error": 0.03708933666348457}
+{"episode_id": 962, "class_id": 68, "k_eff": 8, "foreground_patches": 36, "cluster_sizes": [9, 1, 3, 5, 6, 3, 7, 2], "heterogeneity": 0.09948348999023438, "quantization_error": 0.02457987703382969}
+{"episode_id": 963, "class_id": 61, "k_eff": 8, "foreground_patches": 253, "cluster_sizes": [89, 6, 11, 44, 11, 25, 5, 62], "heterogeneity": 0.16263794898986816, "quantization_error": 0.07353604584932327}
+{"episode_id": 964, "class_id": 52, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [10, 1], "heterogeneity": 0.06474262475967407, "quantization_error": 0.044254884123802185}
+{"episode_id": 965, "class_id": 11, "k_eff": 6, "foreground_patches": 25, "cluster_sizes": [6, 1, 4, 6, 2, 6], "heterogeneity": 0.06239151954650879, "quantization_error": 0.01894792728126049}
+{"episode_id": 966, "class_id": 66, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [14, 9, 2, 1, 1, 4, 3, 5], "heterogeneity": 0.17355209589004517, "quantization_error": 0.026262443512678146}
+{"episode_id": 967, "class_id": 76, "k_eff": 8, "foreground_patches": 304, "cluster_sizes": [58, 5, 34, 51, 39, 52, 52, 13], "heterogeneity": 0.19812315702438354, "quantization_error": 0.07138843089342117}
+{"episode_id": 968, "class_id": 22, "k_eff": 8, "foreground_patches": 243, "cluster_sizes": [53, 13, 7, 28, 27, 14, 65, 36], "heterogeneity": 0.1613195538520813, "quantization_error": 0.06105939298868179}
+{"episode_id": 969, "class_id": 54, "k_eff": 8, "foreground_patches": 111, "cluster_sizes": [19, 24, 2, 14, 12, 15, 6, 19], "heterogeneity": 0.2150011658668518, "quantization_error": 0.07663379609584808}
+{"episode_id": 970, "class_id": 45, "k_eff": 2, "foreground_patches": 8, "cluster_sizes": [7, 1], "heterogeneity": 0.048110365867614746, "quantization_error": 0.025826305150985718}
+{"episode_id": 971, "class_id": 4, "k_eff": 8, "foreground_patches": 314, "cluster_sizes": [88, 41, 56, 41, 10, 66, 6, 6], "heterogeneity": 0.28493034839630127, "quantization_error": 0.13960924744606018}
+{"episode_id": 972, "class_id": 70, "k_eff": 3, "foreground_patches": 12, "cluster_sizes": [7, 2, 3], "heterogeneity": 0.0549890398979187, "quantization_error": 0.02343401312828064}
+{"episode_id": 973, "class_id": 32, "k_eff": 1, "foreground_patches": 6, "cluster_sizes": [6], "heterogeneity": 0.040760040283203125, "quantization_error": 0.04075997322797775}
+{"episode_id": 974, "class_id": 46, "k_eff": 8, "foreground_patches": 39, "cluster_sizes": [6, 4, 2, 3, 1, 3, 3, 17], "heterogeneity": 0.0746113657951355, "quantization_error": 0.02124943397939205}
+{"episode_id": 975, "class_id": 9, "k_eff": 4, "foreground_patches": 16, "cluster_sizes": [9, 2, 2, 3], "heterogeneity": 0.11425983905792236, "quantization_error": 0.03708686679601669}
+{"episode_id": 976, "class_id": 29, "k_eff": 8, "foreground_patches": 37, "cluster_sizes": [22, 1, 1, 2, 1, 5, 1, 4], "heterogeneity": 0.07156461477279663, "quantization_error": 0.024707553908228874}
+{"episode_id": 977, "class_id": 61, "k_eff": 8, "foreground_patches": 125, "cluster_sizes": [48, 1, 16, 7, 11, 2, 3, 37], "heterogeneity": 0.1432030200958252, "quantization_error": 0.04915934056043625}
+{"episode_id": 978, "class_id": 31, "k_eff": 8, "foreground_patches": 33, "cluster_sizes": [15, 1, 1, 5, 5, 1, 3, 2], "heterogeneity": 0.10202533006668091, "quantization_error": 0.023739062249660492}
+{"episode_id": 979, "class_id": 49, "k_eff": 8, "foreground_patches": 365, "cluster_sizes": [79, 2, 36, 34, 53, 66, 43, 52], "heterogeneity": 0.11436259746551514, "quantization_error": 0.06784487515687943}
+{"episode_id": 980, "class_id": 45, "k_eff": 8, "foreground_patches": 130, "cluster_sizes": [30, 1, 7, 10, 20, 3, 31, 28], "heterogeneity": 0.26479583978652954, "quantization_error": 0.08957609534263611}
+{"episode_id": 981, "class_id": 23, "k_eff": 8, "foreground_patches": 322, "cluster_sizes": [90, 10, 1, 16, 66, 10, 60, 69], "heterogeneity": 0.228573739528656, "quantization_error": 0.11208630353212357}
+{"episode_id": 982, "class_id": 6, "k_eff": 8, "foreground_patches": 313, "cluster_sizes": [59, 42, 26, 2, 51, 25, 51, 57], "heterogeneity": 0.2734944224357605, "quantization_error": 0.13446643948554993}
+{"episode_id": 983, "class_id": 42, "k_eff": 8, "foreground_patches": 42, "cluster_sizes": [6, 1, 9, 5, 3, 5, 4, 9], "heterogeneity": 0.12083244323730469, "quantization_error": 0.019203025847673416}
+{"episode_id": 984, "class_id": 37, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [9, 1, 4], "heterogeneity": 0.05174893140792847, "quantization_error": 0.024325720965862274}
+{"episode_id": 985, "class_id": 60, "k_eff": 8, "foreground_patches": 253, "cluster_sizes": [67, 10, 10, 53, 50, 1, 27, 35], "heterogeneity": 0.17880427837371826, "quantization_error": 0.08050084859132767}
+{"episode_id": 986, "class_id": 66, "k_eff": 8, "foreground_patches": 305, "cluster_sizes": [84, 1, 6, 13, 35, 48, 55, 63], "heterogeneity": 0.061244428157806396, "quantization_error": 0.03553606942296028}
+{"episode_id": 987, "class_id": 79, "k_eff": 3, "foreground_patches": 13, "cluster_sizes": [8, 2, 3], "heterogeneity": 0.06758451461791992, "quantization_error": 0.025134148076176643}
+{"episode_id": 988, "class_id": 12, "k_eff": 8, "foreground_patches": 72, "cluster_sizes": [11, 1, 2, 4, 4, 23, 3, 24], "heterogeneity": 0.06270313262939453, "quantization_error": 0.018913069739937782}
+{"episode_id": 989, "class_id": 47, "k_eff": 3, "foreground_patches": 14, "cluster_sizes": [8, 2, 4], "heterogeneity": 0.09500300884246826, "quantization_error": 0.034042228013277054}
+{"episode_id": 990, "class_id": 29, "k_eff": 8, "foreground_patches": 32, "cluster_sizes": [5, 1, 4, 1, 2, 11, 1, 7], "heterogeneity": 0.1592642068862915, "quantization_error": 0.03598108887672424}
+{"episode_id": 991, "class_id": 10, "k_eff": 5, "foreground_patches": 20, "cluster_sizes": [10, 1, 2, 1, 6], "heterogeneity": 0.11338275671005249, "quantization_error": 0.04143589735031128}
+{"episode_id": 992, "class_id": 49, "k_eff": 8, "foreground_patches": 55, "cluster_sizes": [13, 2, 4, 1, 4, 4, 16, 11], "heterogeneity": 0.08553147315979004, "quantization_error": 0.04227340593934059}
+{"episode_id": 993, "class_id": 9, "k_eff": 7, "foreground_patches": 28, "cluster_sizes": [13, 2, 1, 1, 3, 3, 5], "heterogeneity": 0.08959817886352539, "quantization_error": 0.035161342471838}
+{"episode_id": 994, "class_id": 71, "k_eff": 8, "foreground_patches": 421, "cluster_sizes": [106, 41, 3, 41, 56, 52, 97, 25], "heterogeneity": 0.3306545615196228, "quantization_error": 0.10017169266939163}
+{"episode_id": 995, "class_id": 11, "k_eff": 8, "foreground_patches": 70, "cluster_sizes": [15, 5, 5, 3, 8, 4, 13, 17], "heterogeneity": 0.04560977220535278, "quantization_error": 0.0190731193870306}
+{"episode_id": 996, "class_id": 10, "k_eff": 8, "foreground_patches": 73, "cluster_sizes": [29, 2, 6, 10, 2, 3, 18, 3], "heterogeneity": 0.1638486385345459, "quantization_error": 0.06004955247044563}
+{"episode_id": 997, "class_id": 34, "k_eff": 4, "foreground_patches": 18, "cluster_sizes": [13, 1, 2, 2], "heterogeneity": 0.06485307216644287, "quantization_error": 0.033804479986429214}
+{"episode_id": 998, "class_id": 76, "k_eff": 2, "foreground_patches": 11, "cluster_sizes": [6, 5], "heterogeneity": 0.13908427953720093, "quantization_error": 0.057559605687856674}
+{"episode_id": 999, "class_id": 61, "k_eff": 4, "foreground_patches": 19, "cluster_sizes": [7, 6, 2, 4], "heterogeneity": 0.10313832759857178, "quantization_error": 0.034454718232154846}

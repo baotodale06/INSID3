@@ -1,0 +1,4 @@
+inference_segmentation.py --dataset coco --data-root data --fold -1 --image-size 512 --shots 1 --seed 42 --experiment B1 --exp-name coco-fold-1-B1
+{'model_size': 'large', 'image_size': 512, 'crf_mask_refinement': False, 'crf_size': 640, 'shots': 1, 'svd_comps': 500, 'tau': 0.6, 'merge_thresh': 0.2, 'dataset': 'coco', 'data_root': 'data', 'fold': -1, 'output_dir': 'output/coco-fold-1-B1_1222_0347', 'exp_name': 'coco-fold-1-B1', 'device': 'cuda', 'seed': 42, 'num_workers': 0, 'experiment': 'B1'}
+
+mIoU = 52.7
