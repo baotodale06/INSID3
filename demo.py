@@ -16,6 +16,14 @@ import torch.nn.functional as F
 
 ROOT = Path(__file__).resolve().parent
 IMAGE_SIZE = 512
+PREVIEW_HEIGHT = 360
+PREVIEW_CSS = """
+.segmentation-preview .image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain !important;
+}
+"""
 CASES = json.loads((ROOT / "assets/demo_cases.json").read_text(encoding="utf-8"))
 
 
@@ -25,10 +33,7 @@ def case_key(case: dict) -> str:
 
 def case_label(case: dict) -> str:
     dataset = "COCO" if case["dataset"] == "coco" else "PASCAL-Part"
-    return (
-        f"{dataset} · Fold {case['fold']} · Episode {case['episode_id']} · "
-        f"IoU {case['baseline_iou']:.1%} → {case['g4_iou']:.1%}"
-    )
+    return f"{dataset} · Fold {case['fold']} · Episode {case['episode_id']}"
 
 
 def binary_image(mask) -> Image.Image:
@@ -183,12 +188,7 @@ def build_demo(data_root: Path, device: str):
         except (OSError, ValueError) as exc:
             raise gr.Error(str(exc)) from exc
 
-        info = (
-            f"**Logged benchmark IoU:** B0 {case['baseline_iou']:.2%} · "
-            f"G4-025 {case['g4_iou']:.2%} · "
-            f"Δ {(case['g4_iou'] - case['baseline_iou']) * 100:+.2f} pp"
-        )
-        return target, reference, mask, None, None, info
+        return target, reference, mask, None, None
 
     with gr.Blocks(title="INSID3 | Global-local comparison", analytics_enabled=False) as demo:
         gr.Markdown(
@@ -196,47 +196,40 @@ def build_demo(data_root: Path, device: str):
             "Give the models a reference image and binary mask, then compare how they "
             "segment the same target. Green highlights the predicted foreground."
         )
+        preview_options = dict(
+            type="pil", format="png", height=PREVIEW_HEIGHT,
+            min_width=250, elem_classes=["segmentation-preview"],
+        )
+        gr.Markdown("### Inputs")
         with gr.Row():
-            with gr.Column(scale=1):
-                gr.Markdown("### Inputs")
-                target = gr.Image(
-                    label="Target", type="pil", format="png", height=260,
-                    value=str(ROOT / "assets/target_cat_image.jpg"), sources=["upload"],
-                )
-                with gr.Row():
-                    reference = gr.Image(
-                        label="Reference", type="pil", format="png", height=220,
-                        value=str(ROOT / "assets/ref_cat_image.jpg"), sources=["upload"],
-                    )
-                    mask = gr.Image(
-                        label="Reference mask", type="pil", image_mode="L",
-                        format="png", height=220, sources=["upload"],
-                        value=str(ROOT / "assets/ref_cat_mask.png"),
-                    )
-                gr.Markdown("Mask: black background (0), white foreground (255 or 1).")
-                run = gr.Button("Segment with both models", variant="primary")
-                with gr.Accordion("Benchmark cases improved by G4-025", open=False):
-                    choices = [(case_label(case), key) for key, case in cases.items()]
-                    case_choice = gr.Dropdown(choices=choices, label="Episode")
-                    load_button = gr.Button("Load episode")
-                    case_info = gr.Markdown(
-                        "Requires original COCO or PASCAL-Part files in the configured data root."
-                    )
-            with gr.Column(scale=2):
-                gr.Markdown("### Segmentation results")
-                with gr.Row():
-                    baseline_output = gr.Image(
-                        label="Baseline · B0", type="pil", format="png",
-                        interactive=False, height=480,
-                    )
-                    improved_output = gr.Image(
-                        label="Global-local · G4-025", type="pil", format="png",
-                        interactive=False, height=480,
-                    )
-                gr.Markdown(
-                    "DINOv3-Large · 512 × 512 inference · one-shot · CRF off  \n"
-                    "Both outputs use the original target image size."
-                )
+            target = gr.Image(
+                label="Target", value=str(ROOT / "assets/target_cat_image.jpg"),
+                sources=["upload"], **preview_options,
+            )
+            reference = gr.Image(
+                label="Reference", value=str(ROOT / "assets/ref_cat_image.jpg"),
+                sources=["upload"], **preview_options,
+            )
+            mask = gr.Image(
+                label="Reference mask", image_mode="L",
+                value=str(ROOT / "assets/ref_cat_mask.png"),
+                sources=["upload"], **preview_options,
+            )
+        with gr.Row():
+            run = gr.Button("Segment with both models", variant="primary", scale=1)
+            with gr.Accordion("Example inputs", open=False):
+                choices = [(case_label(case), key) for key, case in cases.items()]
+                case_choice = gr.Dropdown(choices=choices, label="Episode")
+                load_button = gr.Button("Load episode")
+
+        gr.Markdown("### Segmentation results")
+        with gr.Row():
+            baseline_output = gr.Image(
+                label="Baseline · B0", interactive=False, **preview_options,
+            )
+            improved_output = gr.Image(
+                label="Global-local · G4-025", interactive=False, **preview_options,
+            )
 
         run.click(
             runner.compare,
@@ -248,14 +241,14 @@ def build_demo(data_root: Path, device: str):
         load_button.click(
             load_example,
             inputs=[case_choice],
-            outputs=[target, reference, mask, baseline_output, improved_output, case_info],
+            outputs=[target, reference, mask, baseline_output, improved_output],
             concurrency_limit=1,
             concurrency_id="segmentation",
         )
         for image in (target, reference, mask):
             image.upload(
-                lambda: (None, None, ""),
-                outputs=[baseline_output, improved_output, case_info],
+                lambda: (None, None),
+                outputs=[baseline_output, improved_output],
                 queue=False,
             )
     return demo.queue(default_concurrency_limit=1)
@@ -297,6 +290,7 @@ def main():
         server_name=args.host,
         server_port=args.port,
         theme=theme,
+        css=PREVIEW_CSS,
         show_error=True,
         share=False,
     )
