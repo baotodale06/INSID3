@@ -43,10 +43,12 @@ def build_insid3(
     resize_to_orig_size: bool = True,
     device: str = "cuda",
     experiment: str = "B0",
+    encoder: torch.nn.Module | None = None,
 ):
     if experiment not in EXPERIMENTS:
         raise ValueError(f"Unknown experiment: {experiment}")
-    encoder = _build_encoder(model_size)
+    if encoder is None:
+        encoder = _build_encoder(model_size)
     if experiment in GLOBAL_LOCAL_WEIGHTS:
         model_class = GLINSID3
         prototype_args = {"prototype_count": 4, "local_weight": GLOBAL_LOCAL_WEIGHTS[experiment]}
