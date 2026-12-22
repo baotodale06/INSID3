@@ -72,7 +72,7 @@ class DatasetPASCALPart(Dataset):
 
         return batch
 
-    def sample_episode(self, idx: int):
+    def sample_episode(self, idx: int, *, load_images: bool = True):
         class_sample = self.cat_part_name[idx]
         obj_n, part_n = class_sample.split('+')
 
@@ -100,8 +100,6 @@ class DatasetPASCALPart(Dataset):
             if part_mask.size > 0:
                 break
 
-        tgt_img = Image.open(self.img_file.format(query_img_id)).convert('RGB')
-        org_tgt_imsize = tgt_img.size
         tgt_mask = part_mask
         query_obj_box = [int(sel_obj['bndbox'][b]) for b in sel_obj['bndbox']]
 
@@ -138,13 +136,18 @@ class DatasetPASCALPart(Dataset):
             support_masks.append(part_mask)
             support_boxes.append([int(sel_obj['bndbox'][b]) for b in sel_obj['bndbox']])
 
+        # During replay, sampling only advances the same NumPy RNG sequence.
+        # JPEG decoding and object crops do not affect the selected episode.
+        if not load_images:
+            return
+
+        tgt_img = Image.open(self.img_file.format(query_img_id)).convert('RGB')
         ref_imgs = [Image.open(self.img_file.format(sid)).convert('RGB') for sid in support_img_ids]
 
         if self.box_crop:
             tgt_img = np.asarray(tgt_img)
             tgt_img = tgt_img[query_obj_box[1]:query_obj_box[3], query_obj_box[0]:query_obj_box[2]]
             tgt_img = Image.fromarray(np.uint8(tgt_img))
-            org_tgt_imsize = tgt_img.size
             tgt_mask = tgt_mask[query_obj_box[1]:query_obj_box[3], query_obj_box[0]:query_obj_box[2]]
 
             new_ref_imgs = []
