@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from functools import lru_cache
 import json
 import os
 from pathlib import Path
@@ -80,8 +81,9 @@ def load_case_data(case: dict, data_root: Path):
     previous_state = np.random.get_state()
     try:
         np.random.seed(case["seed"])
-        for index in range(case["episode_id"] + 1):
-            episode = dataset[index]
+        for index in range(case["episode_id"]):
+            dataset.sample_episode(index % len(dataset.class_ids), load_images=False)
+        episode = dataset[case["episode_id"]]
     finally:
         np.random.set_state(previous_state)
 
@@ -177,12 +179,15 @@ def build_demo(data_root: Path, device: str):
     runner = SegmentationDemo(device)
     cases = {case_key(case): case for case in CASES}
 
+    @lru_cache(maxsize=len(cases))
+    def load_cached_case(key):
+        return load_case_data(cases[key], data_root)
+
     def load_example(key):
         if key is None:
             raise gr.Error("Choose a benchmark episode first.")
-        case = cases[key]
         try:
-            target, reference, mask = load_case_data(case, data_root)
+            target, reference, mask = load_cached_case(key)
         except FileNotFoundError as exc:
             raise gr.Error(f"Dataset file missing: {exc.filename}. Check --data-root.") from exc
         except (OSError, ValueError) as exc:
