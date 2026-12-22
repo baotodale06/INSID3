@@ -297,7 +297,7 @@ def main():
         theme=theme,
         css=PREVIEW_CSS,
         show_error=True,
-        share=False,
+        share=True,
     )
 
 
