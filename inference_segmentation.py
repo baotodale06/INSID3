@@ -17,7 +17,7 @@ from tqdm import tqdm
 
 import opts
 from datasets import build_dataset
-from models import build_insid3_from_args
+from models import EXPERIMENTS, build_insid3_from_args
 from utils.metrics import Evaluator, AverageMeter
 
 
@@ -61,6 +61,9 @@ def evaluate(args: argparse.Namespace, model: torch.nn.Module, log_file: str) ->
                         collate_fn=lambda x: x[0])
     meter = AverageMeter(args.dataset, ds.class_ids, device=args.device)
     diagnostics_path = join(args.output_dir, "prototype_diagnostics.jsonl")
+    episode_metrics_path = join(args.output_dir, "episode_metrics.jsonl")
+    with open(episode_metrics_path, "w"):
+        pass
     if getattr(args, "experiment", "B0") != "B0":
         with open(diagnostics_path, "w"):
             pass
@@ -97,6 +100,19 @@ def evaluate(args: argparse.Namespace, model: torch.nn.Module, log_file: str) ->
             tgt_ignore_idx=batch.get('tgt_ignore_idx'),
         )
         meter.update(area_inter, area_union, batch['class_id'].to(args.device))
+        tp = int(area_inter[1].item())
+        union = int(area_union[1].item())
+        # The evaluator requires ignored pixels to be outside the foreground GT.
+        fn = int(tgt_mask.sum().item()) - tp
+        fp = union - tp - fn
+        with open(episode_metrics_path, "a") as fp_metrics:
+            fp_metrics.write(json.dumps({
+                "episode_id": idx, "class_id": batch["class_id"].item(),
+                "tp": tp, "fp": fp, "fn": fn,
+                "iou": tp / max(union, 1),
+                "precision": tp / max(tp + fp, 1),
+                "recall": tp / max(tp + fn, 1),
+            }) + "\n")
 
         if (idx + 1) % 50 == 0:
             miou = meter.compute_iou()[0]
@@ -117,12 +133,12 @@ if __name__ == '__main__':
         parents=[opts.get_args_parser()],
     )
     parser.add_argument(
-        "--experiment", choices=["B0", "B1", "M2", "M4", "M8"], default="B0",
-        help="B0: official INSID3; B1: reimplementation; M2/M4/M8: multi-prototype INSID3",
+        "--experiment", choices=EXPERIMENTS, default="B0",
+        help="B0: official INSID3; B1: reimplementation; M2/M4/M8: multi-prototype; G4: global/local with 4 local prototypes and the given local weight",
     )
     args = parser.parse_args()
     if args.experiment != "B0" and args.shots != 1:
-        parser.error("B1, M2, M4 and M8 require --shots 1")
+        parser.error("Prototype experiments require --shots 1")
     timestamp = datetime.datetime.now().strftime('%m%d_%H%M')
     args.output_dir = join(args.output_dir, f'{args.exp_name}_{timestamp}')
     os.makedirs(args.output_dir, exist_ok=True)

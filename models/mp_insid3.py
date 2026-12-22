@@ -70,9 +70,19 @@ def forward_candidates(patch_scores: torch.Tensor) -> torch.Tensor:
     return mask
 
 
+def pool_prototype_scores(scores: torch.Tensor, local_weight: float | None = None) -> torch.Tensor:
+    """Pool local similarities, optionally blending a final global prototype column."""
+    if local_weight is None:
+        return scores.max(dim=-1).values
+    local = scores[..., :-1].max(dim=-1).values
+    global_score = scores[..., -1]
+    return (1.0 - local_weight) * global_score + local_weight * local
+
+
 def aggregate_clusters(original: torch.Tensor, debiased: torch.Tensor,
                        labels: torch.Tensor, candidates: torch.Tensor,
-                       prototypes: torch.Tensor, threshold: float) -> torch.Tensor:
+                       prototypes: torch.Tensor, threshold: float,
+                       local_weight: float | None = None) -> torch.Tensor:
     """Select a single seed and merge clusters using max-of-mean cross scores."""
     matched = candidates & (labels >= 0)
     if not matched.any():
@@ -86,7 +96,7 @@ def aggregate_clusters(original: torch.Tensor, debiased: torch.Tensor,
     matched_ids = torch.where(votes > 0)[0]
 
     cluster_protos = compute_cluster_prototypes(debiased, labels, num_clusters)
-    seed_scores = (cluster_protos[matched_ids] @ prototypes.T).max(dim=1).values
+    seed_scores = pool_prototype_scores(cluster_protos[matched_ids] @ prototypes.T, local_weight)
     seed = matched_ids[seed_scores.argmax()]
 
     original_protos = compute_cluster_prototypes(original, labels, num_clusters)
@@ -96,7 +106,7 @@ def aggregate_clusters(original: torch.Tensor, debiased: torch.Tensor,
     patch_scores = debiased @ prototypes.T
     cross = patch_scores.new_zeros(num_clusters)
     for cluster in torch.where(sizes > 0)[0]:
-        cross[cluster] = patch_scores[labels == cluster].mean(dim=0).max()
+        cross[cluster] = pool_prototype_scores(patch_scores[labels == cluster].mean(dim=0), local_weight)
 
     area_weights[seed] = 1.0
     combined = cross * intra
@@ -114,7 +124,14 @@ class MPINSID3(INSID3):
             raise ValueError('prototype_count must be 1, 2, 4 or 8')
         super().__init__(*args, **kwargs)
         self.prototype_count = prototype_count
+        self.local_weight = None
         self.last_diagnostics = {}
+
+    def _fit_prototypes(self, foreground: torch.Tensor) -> torch.Tensor:
+        return spherical_prototypes(foreground, self.prototype_count)
+
+    def _scoring_prototypes(self, foreground: torch.Tensor, local: torch.Tensor) -> torch.Tensor:
+        return local
 
     @torch.no_grad()
     def predict_mask(self, ref_images: torch.Tensor, ref_masks: torch.Tensor,
@@ -139,7 +156,7 @@ class MPINSID3(INSID3):
         query = debiased[0, 1].reshape(dim, -1).T
         original = features[0, 1].reshape(dim, -1).T
         foreground = reference[ref_mask]
-        prototypes = spherical_prototypes(foreground, self.prototype_count)
+        prototypes = self._fit_prototypes(foreground)
         support_scores = foreground.float() @ prototypes.float().T
         best_scores, assignments = support_scores.max(dim=1)
         self.last_diagnostics = {
@@ -150,13 +167,22 @@ class MPINSID3(INSID3):
             'quantization_error': (1 - best_scores).mean().item(),
         }
 
-        patch_scores = (query @ prototypes.T).max(dim=1).values
+        scoring_prototypes = self._scoring_prototypes(foreground, prototypes)
+        if self.local_weight is not None:
+            self.last_diagnostics['local_weight'] = self.local_weight
+            blended_support = pool_prototype_scores(
+                foreground.float() @ scoring_prototypes.float().T, self.local_weight,
+            )
+            self.last_diagnostics['blended_quantization_error'] = (1 - blended_support).mean().item()
+
+        patch_scores = pool_prototype_scores(query @ scoring_prototypes.T, self.local_weight)
         candidates = forward_candidates(patch_scores) & backward_candidates(query, reference, ref_mask)
         if not candidates.any():
             return self._finalize_mask(candidates.reshape(h, w), tgt_image)
 
         labels = agglomerative_clustering(original, self.tau)
         prediction = aggregate_clusters(
-            original, query, labels, candidates, prototypes, self.merge_threshold,
+            original, query, labels, candidates, scoring_prototypes, self.merge_threshold,
+            self.local_weight,
         )
         return self._finalize_mask(prediction.reshape(h, w), tgt_image)

@@ -3,7 +3,64 @@
 > Research proposal & implementation plan — CS406 (Xử lý ảnh và ứng dụng)  
 > Base paper: INSID3, CVPR 2026 Oral  
 > Phạm vi: 5 ngày, 1 GPU 32 GB VRAM, frozen DINOv3-L/16, không huấn luyện neural network.  
-> Trạng thái: đề xuất nghiên cứu; chưa có kết quả thực nghiệm.
+> Trạng thái: đã hoàn thành ablation MP trên COCO; đang kiểm chứng global-local prototypes.
+
+## Cập nhật hướng nghiên cứu sau thực nghiệm COCO
+
+### Kết quả MP-INSID3 ban đầu
+
+Đã đánh giá 1.000 episodes trên COCO (80 classes, `fold=-1`), 1-shot, DINOv3-L/16, input 512, seed 42, SVD rank 500, `tau=0.6`, `merge-thresh=0.2`, bilinear refinement. Log và diagnostics nằm trong [`outputs/`](../outputs/), commit `54f98e7` trên nhánh `mp_insid3`.
+
+| Experiment | mIoU (%) | Quantization error trung bình | Episodes có local cluster ≤3 patches |
+|---|---:|---:|---:|
+| B0 | 52.7 | — | — |
+| B1 | 52.7 | 0.1453 | 0.0% |
+| M2 | 52.1 | 0.1094 | 31.7% |
+| M4 | 51.6 | 0.0808 | 59.4% |
+| M8 | 51.6 | 0.0609 | 78.5% |
+
+B0 và B1 khớp mIoU ở độ chính xác báo cáo. K tăng giúp giảm lỗi biểu diễn trên reference nhưng mIoU giảm trên target. M8 có 493/1.000 episodes chứa ít nhất một singleton cluster. Đây là cơ sở để kiểm chứng giả thuyết local prototype ít patch dễ đặc thù hóa ngoại hình của reference, đồng thời max matching có thể làm nhiễu seed selection hoặc tăng false positive. Diagnostics hiện tại chưa đủ để xác định nguyên nhân trực tiếp.
+
+### Phương pháp mới: global-local INSID3
+
+Giữ prototype toàn cục $p_g=\operatorname{norm}(\frac{1}{n_f}\sum_i x_i)$ và xây dựng tối đa bốn local prototypes bằng spherical K-means như M4. Gán các foreground patches về centroid cosine gần nhất, loại centroid có ít hơn 4 patches. Nếu không còn centroid hợp lệ, dùng $p_g$ làm local prototype dự phòng. Với reference mask rỗng, model trả empty mask như MP-INSID3. K_eff và cluster sizes trong diagnostics được tính trên local prototypes còn lại sau khi lọc và gán lại patches.
+
+Với embedding chuẩn hóa $q$, điểm matching được tính bằng
+
+$$s_\lambda(q)=(1-\lambda)q^\top p_g+\lambda\max_k q^\top p_k.$$
+
+Áp dụng tại forward gate và seed selection (với normalized query cluster centroid). Với query cluster $G_j$, giữ nguyên max-of-mean cho local scoring:
+
+$$s_\lambda(G_j)=(1-\lambda)\frac{1}{|G_j|}\sum_{i\in G_j}z_i^\top p_g+\lambda\max_k\frac{1}{|G_j|}\sum_{i\in G_j}z_i^\top p_k.$$
+
+Backward NN gate, query clustering, single-seed self-similarity, area weighting, merge threshold và mask refinement dùng chung với MP-INSID3. Khi $\lambda=0$ công thức trở về global scoring; khi $\lambda=1$ chỉ dùng local scoring đã lọc. G4-100 kiểm tra ảnh hưởng riêng của lọc cluster nhỏ khi so với M4; G4-025/050/075 kiểm tra việc pha trộn global và local khi cùng áp dụng filter.
+
+| Experiment | Phương pháp | Local weight |
+|---|---|---:|
+| B0 | Official INSID3 | — |
+| M4 | MP-INSID3 trước khi lọc | — |
+| G4-100 | Bốn local prototypes, lọc cluster nhỏ | 1.00 |
+| G4-025 | Global + filtered local | 0.25 |
+| G4-050 | Global + filtered local | 0.50 |
+| G4-075 | Global + filtered local | 0.75 |
+
+### Thực nghiệm tiếp theo
+
+Implementation nằm tại [`models/gl_insid3.py`](../models/gl_insid3.py), kế thừa MPINSID3. Trên server, chạy từ root repository:
+
+```bash
+bash scripts/experiment_global_local.bash
+```
+
+Mặc định script chạy sáu experiments trong bảng trên với cấu hình COCO của lần trước. Có thể thay `DATA_ROOT`, `FOLD`, `IMAGE_SIZE`, `SEED`, `OUTPUT_DIR` và `EXPERIMENTS` qua environment variables. Ví dụ chạy riêng G4-050:
+
+```bash
+EXPERIMENTS=G4-050 bash scripts/experiment_global_local.bash
+```
+
+Mỗi lần chạy lưu `log.txt`, `episode_metrics.jsonl` gồm TP, FP, FN, IoU, precision và recall (mẫu số rỗng dùng 0), và prototype diagnostics đối với các biến thể prototype. `iou` trong JSONL là tỉ lệ từ 0 đến 1; mIoU trong log vẫn dùng evaluator class-wise gốc. So sánh paired episodes theo episode ID và class ID với cùng seed và dữ liệu; khi chọn trọng số trên lần chạy development, đánh giá lại trên tập held-out trước khi kết luận cải thiện. Không thay CRF, image size, shots hay threshold giữa các biến thể trong cùng phép so sánh. Nếu mIoU tăng, phân tích nhóm foreground nhỏ, mức heterogeneity và thay đổi precision/recall để kiểm chứng cơ chế.
+
+Các mục phía dưới mô tả thiết kế MP ban đầu và là tài liệu tham chiếu cho baseline.
 
 ## 0. Executive summary
 

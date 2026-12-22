@@ -4,8 +4,11 @@ import torch
 
 from models.insid3 import INSID3
 from models.mp_insid3 import MPINSID3
+from models.gl_insid3 import GLINSID3
 
 EXPERIMENT_PROTOTYPES = {"B1": 1, "M2": 2, "M4": 4, "M8": 8}
+GLOBAL_LOCAL_WEIGHTS = {"G4-025": 0.25, "G4-050": 0.5, "G4-075": 0.75, "G4-100": 1.0}
+EXPERIMENTS = ("B0", *EXPERIMENT_PROTOTYPES, *GLOBAL_LOCAL_WEIGHTS)
 
 _HUB_NAMES = {
     "small": "dinov3_vits16",
@@ -41,11 +44,18 @@ def build_insid3(
     device: str = "cuda",
     experiment: str = "B0",
 ):
-    if experiment != "B0" and experiment not in EXPERIMENT_PROTOTYPES:
+    if experiment not in EXPERIMENTS:
         raise ValueError(f"Unknown experiment: {experiment}")
     encoder = _build_encoder(model_size)
-    model_class = INSID3 if experiment == "B0" else MPINSID3
-    prototype_args = {} if experiment == "B0" else {"prototype_count": EXPERIMENT_PROTOTYPES[experiment]}
+    if experiment in GLOBAL_LOCAL_WEIGHTS:
+        model_class = GLINSID3
+        prototype_args = {"prototype_count": 4, "local_weight": GLOBAL_LOCAL_WEIGHTS[experiment]}
+    elif experiment in EXPERIMENT_PROTOTYPES:
+        model_class = MPINSID3
+        prototype_args = {"prototype_count": EXPERIMENT_PROTOTYPES[experiment]}
+    else:
+        model_class = INSID3
+        prototype_args = {}
     model = model_class(
         encoder=encoder,
         image_size=image_size,
@@ -66,7 +76,7 @@ def build_insid3(
 def build_insid3_from_args(args):
     experiment = getattr(args, "experiment", "B0")
     if experiment != "B0" and getattr(args, "shots", 1) != 1:
-        raise ValueError("B1, M2, M4 and M8 require --shots 1")
+        raise ValueError("Prototype experiments require --shots 1")
     return build_insid3(
         model_size=args.model_size,
         image_size=args.image_size,
